@@ -1,0 +1,3298 @@
+[
+{
+"key": "h1.mean",
+"value": 0.0029,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.low",
+"value": -0.0041,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.high",
+"value": 0.0102,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.families",
+"value": 15,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.five",
+"value": 0,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.n",
+"value": 0.5267,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.o",
+"value": 0.5296,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.p_holm",
+"value": 0.001,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.verdict",
+"value": "held",
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.ratio",
+"value": 3.0964,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.low",
+"value": 2.2005,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.high",
+"value": 4.6225,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.nearer",
+"value": 18,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.common",
+"value": 4.0851,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.own",
+"value": 1.3193,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.same",
+"value": 1.3,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.p_holm",
+"value": 0.001,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.verdict",
+"value": "held",
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.all_types.ratio",
+"value": 3.2566,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.all_types.low",
+"value": 2.4335,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.all_types.high",
+"value": 4.6068,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.all_types.types",
+"value": 24,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without HGST.ratio",
+"value": 2.8292,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without HGST.low",
+"value": 1.9421,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without HGST.high",
+"value": 4.6728,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without HGST.types",
+"value": 16,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Seagate.ratio",
+"value": 4.9311,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Seagate.low",
+"value": 3.1981,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Seagate.high",
+"value": 8.0389,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Seagate.types",
+"value": 9,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Toshiba.ratio",
+"value": 2.792,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Toshiba.low",
+"value": 1.9389,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Toshiba.high",
+"value": 4.253,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without Toshiba.types",
+"value": 17,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without WDC.ratio",
+"value": 2.9314,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without WDC.low",
+"value": 2.0578,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without WDC.high",
+"value": 4.3856,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h2.without WDC.types",
+"value": 18,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.all types, with those tested in the open months.mean",
+"value": 0.0034,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.all types, with those tested in the open months.low",
+"value": -0.0017,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.all types, with those tested in the open months.high",
+"value": 0.0097,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.all types, with those tested in the open months.types",
+"value": 24,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.test year without a single open day.mean",
+"value": 0.0031,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.test year without a single open day.low",
+"value": -0.0044,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.test year without a single open day.high",
+"value": 0.0107,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.test year without a single open day.types",
+"value": 19,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without HGST.mean",
+"value": 0.0032,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without HGST.low",
+"value": -0.0058,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without HGST.high",
+"value": 0.0118,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without HGST.types",
+"value": 16,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Seagate.mean",
+"value": -0.0029,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Seagate.low",
+"value": -0.0116,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Seagate.high",
+"value": 0.0015,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Seagate.types",
+"value": 9,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Toshiba.mean",
+"value": 0.0054,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Toshiba.low",
+"value": -0.001,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Toshiba.high",
+"value": 0.013,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without Toshiba.types",
+"value": 17,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without WDC.mean",
+"value": 0.0033,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without WDC.low",
+"value": -0.0048,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without WDC.high",
+"value": 0.0115,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.without WDC.types",
+"value": 18,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types tested in the pilots.mean",
+"value": 0.0038,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types tested in the pilots.low",
+"value": -0.0053,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types tested in the pilots.high",
+"value": 0.0127,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types tested in the pilots.types",
+"value": 16,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types not tested in the pilots.mean",
+"value": -0.0004,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types not tested in the pilots.low",
+"value": -0.0043,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types not tested in the pilots.high",
+"value": 0.003,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.types not tested in the pilots.types",
+"value": 4,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the family of the type, both sides.mean",
+"value": 0.0012,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the family of the type, both sides.low",
+"value": -0.0057,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the family of the type, both sides.high",
+"value": 0.0096,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the family of the type, both sides.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its family, minus N.mean",
+"value": 0.0,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its family, minus N.low",
+"value": 0.0,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its family, minus N.high",
+"value": 0.0,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its family, minus N.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the maker of the type, both sides.mean",
+"value": 0.0125,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the maker of the type, both sides.low",
+"value": -0.0116,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the maker of the type, both sides.high",
+"value": 0.0343,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.lenders without the maker of the type, both sides.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its maker, minus N.mean",
+"value": -0.0171,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its maker, minus N.low",
+"value": -0.0376,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its maker, minus N.high",
+"value": 0.0011,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.N with lenders without its maker, minus N.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 5 failures minus N.mean",
+"value": 0.0017,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 5 failures minus N.low",
+"value": -0.0057,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 5 failures minus N.high",
+"value": 0.0111,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 5 failures minus N.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 10 failures minus N.mean",
+"value": -0.0006,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 10 failures minus N.low",
+"value": -0.0062,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 10 failures minus N.high",
+"value": 0.0053,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 10 failures minus N.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 20 failures minus N.mean",
+"value": 0.0037,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 20 failures minus N.low",
+"value": -0.0038,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 20 failures minus N.high",
+"value": 0.0135,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 20 failures minus N.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 50 failures minus N.mean",
+"value": 0.0029,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 50 failures minus N.low",
+"value": -0.0041,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 50 failures minus N.high",
+"value": 0.0102,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.O with 50 failures minus N.types",
+"value": 20,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.one of 1,000.mean",
+"value": 0.0068,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.one of 1,000.low",
+"value": -0.0027,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.one of 1,000.high",
+"value": 0.0162,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "h1.beside.one of 1,000.types",
+"value": 18,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "failures.silent.failures",
+"value": 354,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "failures.silent.found",
+"value": 0.4733,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "failures.full.failures",
+"value": 2820,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "failures.full.found",
+"value": 0.5344,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "false_calls_for_each_right_one.median",
+"value": 44.8122,
+"file": "results/tables/verdicts.json"
+},
+{
+"key": "method.N.0.found",
+"value": 0.5267,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N.0.minus_N",
+"value": 0.0,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N.0.low",
+"value": 0.0,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N.0.high",
+"value": 0.0,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.5.found",
+"value": 0.5284,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.5.minus_N",
+"value": 0.0017,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.5.low",
+"value": -0.0057,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.5.high",
+"value": 0.0111,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.10.found",
+"value": 0.526,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.10.minus_N",
+"value": -0.0006,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.10.low",
+"value": -0.0062,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.10.high",
+"value": 0.0053,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.20.found",
+"value": 0.5304,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.20.minus_N",
+"value": 0.0037,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.20.low",
+"value": -0.0038,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.20.high",
+"value": 0.0135,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.50.found",
+"value": 0.5296,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.50.minus_N",
+"value": 0.0029,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.50.low",
+"value": -0.0041,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O.50.high",
+"value": 0.0102,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.counters above zero.0.found",
+"value": 0.458,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.counters above zero.0.minus_N",
+"value": -0.0687,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.counters above zero.0.low",
+"value": -0.1143,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.counters above zero.0.high",
+"value": -0.0355,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: equal weights.0.found",
+"value": 0.5063,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: equal weights.0.minus_N",
+"value": -0.0204,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: equal weights.0.low",
+"value": -0.0626,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: equal weights.0.high",
+"value": 0.0011,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: trees 15 150 1 1.0.found",
+"value": 0.5329,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: trees 15 150 1 1.0.minus_N",
+"value": 0.0062,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: trees 15 150 1 1.0.low",
+"value": 0.0003,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.N: trees 15 150 1 1.0.high",
+"value": 0.0148,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.5.found",
+"value": 0.4039,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.5.minus_N",
+"value": -0.1228,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.5.low",
+"value": -0.226,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.5.high",
+"value": -0.031,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.5.found",
+"value": 0.3975,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.5.minus_N",
+"value": -0.1292,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.5.low",
+"value": -0.2342,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.5.high",
+"value": -0.0281,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.5.found",
+"value": 0.4096,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.5.minus_N",
+"value": -0.117,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.5.low",
+"value": -0.2226,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.5.high",
+"value": -0.015,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.5.found",
+"value": 0.2412,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.5.minus_N",
+"value": -0.2854,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.5.low",
+"value": -0.4035,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.5.high",
+"value": -0.1698,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.10.found",
+"value": 0.4984,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.10.minus_N",
+"value": -0.0282,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.10.low",
+"value": -0.0516,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.10.high",
+"value": -0.0061,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.10.found",
+"value": 0.4975,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.10.minus_N",
+"value": -0.0292,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.10.low",
+"value": -0.0733,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.10.high",
+"value": -0.0029,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.10.found",
+"value": 0.499,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.10.minus_N",
+"value": -0.0277,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.10.low",
+"value": -0.0501,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.10.high",
+"value": -0.0054,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.10.found",
+"value": 0.3003,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.10.minus_N",
+"value": -0.2263,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.10.low",
+"value": -0.3206,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.10.high",
+"value": -0.1353,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.20.found",
+"value": 0.5131,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.20.minus_N",
+"value": -0.0136,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.20.low",
+"value": -0.0237,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.20.high",
+"value": -0.0018,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.20.found",
+"value": 0.4978,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.20.minus_N",
+"value": -0.0289,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.20.low",
+"value": -0.0738,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.20.high",
+"value": -0.0036,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.20.found",
+"value": 0.5162,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.20.minus_N",
+"value": -0.0105,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.20.low",
+"value": -0.0264,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.20.high",
+"value": 0.0001,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.20.found",
+"value": 0.4027,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.20.minus_N",
+"value": -0.124,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.20.low",
+"value": -0.2144,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.20.high",
+"value": -0.0404,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.50.found",
+"value": 0.5236,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.50.minus_N",
+"value": -0.0031,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.50.low",
+"value": -0.0099,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to zero 100.50.high",
+"value": 0.0043,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.50.found",
+"value": 0.5083,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.50.minus_N",
+"value": -0.0184,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.50.low",
+"value": -0.0611,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to equal 10.50.high",
+"value": 0.0039,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.50.found",
+"value": 0.5243,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.50.minus_N",
+"value": -0.0024,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.50.low",
+"value": -0.0106,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own ridge to borrowed 10.50.high",
+"value": 0.0043,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.50.found",
+"value": 0.4989,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.50.minus_N",
+"value": -0.0278,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.50.low",
+"value": -0.0493,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: own trees 15 150 1 20.50.high",
+"value": -0.0105,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: both ridge to zero 0.01 all.50.found",
+"value": 0.5248,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: both ridge to zero 0.01 all.50.minus_N",
+"value": -0.0018,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: both ridge to zero 0.01 all.50.low",
+"value": -0.0086,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.O: both ridge to zero 0.01 all.50.high",
+"value": 0.004,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.transfer by weights.50.found",
+"value": 0.5167,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.transfer by weights.50.minus_N",
+"value": -0.01,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.transfer by weights.50.low",
+"value": -0.0191,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "method.transfer by weights.50.high",
+"value": -0.0,
+"file": "results/tables/rivals.csv"
+},
+{
+"key": "limit.all other types.types",
+"value": 20.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.all other types.miss",
+"value": 4.0851,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.other types of the same maker.types",
+"value": 19.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.other types of the same maker.miss",
+"value": 3.8136,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.other types of the same family.types",
+"value": 10.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.other types of the same family.miss",
+"value": 2.8337,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.types",
+"value": 20.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.miss",
+"value": 1.3193,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, same quarter.types",
+"value": 20.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, same quarter.miss",
+"value": 1.3,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.100.types",
+"value": 17.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.100.miss",
+"value": 1.9476,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.100.within_1.5",
+"value": 0.2858,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.200.types",
+"value": 17.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.200.miss",
+"value": 1.7,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.200.within_1.5",
+"value": 0.4172,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.500.types",
+"value": 17.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.500.miss",
+"value": 1.5055,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.500.within_1.5",
+"value": 0.5231,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.1000.types",
+"value": 17.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.1000.miss",
+"value": 1.4001,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.1000.within_1.5",
+"value": 0.6351,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.2000.types",
+"value": 17.0,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.2000.miss",
+"value": 1.3338,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "limit.its own, quarter before.2000.within_1.5",
+"value": 0.7231,
+"file": "results/tables/limits.csv"
+},
+{
+"key": "first_days.1.every type.any count.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.any count.failures",
+"value": 47.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.any count.found",
+"value": 0.2766,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.any count.false_calls_mean",
+"value": 0.0069,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.any count.false_calls_median",
+"value": 0.0025,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.any count.miss",
+"value": 6.058,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of all other types.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of all other types.failures",
+"value": 47.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of all other types.found",
+"value": 0.2128,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of all other types.false_calls_mean",
+"value": 0.0024,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of all other types.false_calls_median",
+"value": 0.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of all other types.miss",
+"value": 8.4615,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of other types in their first year.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of other types in their first year.failures",
+"value": 47.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of other types in their first year.found",
+"value": 0.2766,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of other types in their first year.false_calls_mean",
+"value": 0.007,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of other types in their first year.false_calls_median",
+"value": 0.0025,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.every type.limit of other types in their first year.miss",
+"value": 6.1657,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.any count.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.any count.failures",
+"value": 47.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.any count.found",
+"value": 0.2766,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.any count.false_calls_mean",
+"value": 0.0069,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.any count.false_calls_median",
+"value": 0.0025,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.any count.miss",
+"value": 6.058,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of all other types.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of all other types.failures",
+"value": 47.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of all other types.found",
+"value": 0.2128,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of all other types.false_calls_mean",
+"value": 0.0024,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of all other types.false_calls_median",
+"value": 0.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of all other types.miss",
+"value": 8.4615,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of other types in their first year.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of other types in their first year.failures",
+"value": 47.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of other types in their first year.found",
+"value": 0.2766,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of other types in their first year.false_calls_mean",
+"value": 0.007,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of other types in their first year.false_calls_median",
+"value": 0.0025,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.1.same types.limit of other types in their first year.miss",
+"value": 6.1657,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.any count.types",
+"value": 30.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.any count.failures",
+"value": 153.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.any count.found",
+"value": 0.3529,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.any count.false_calls_mean",
+"value": 0.0101,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.any count.false_calls_median",
+"value": 0.0042,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.any count.miss",
+"value": 3.7792,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of all other types.types",
+"value": 30.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of all other types.failures",
+"value": 153.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of all other types.found",
+"value": 0.3072,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of all other types.false_calls_mean",
+"value": 0.0033,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of all other types.false_calls_median",
+"value": 0.0009,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of all other types.miss",
+"value": 8.8185,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of other types in their first year.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of other types in their first year.failures",
+"value": 148.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of other types in their first year.found",
+"value": 0.3784,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of other types in their first year.false_calls_mean",
+"value": 0.009,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of other types in their first year.false_calls_median",
+"value": 0.0034,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of other types in their first year.miss",
+"value": 3.4929,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of its own healthy disks so far.types",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of its own healthy disks so far.failures",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of its own healthy disks so far.found",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.007,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of its own healthy disks so far.false_calls_median",
+"value": 0.007,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.every type.limit of its own healthy disks so far.miss",
+"value": 1.4318,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.any count.types",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.any count.failures",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.any count.found",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.any count.false_calls_mean",
+"value": 0.0185,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.any count.false_calls_median",
+"value": 0.0185,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.any count.miss",
+"value": 1.8519,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of all other types.types",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of all other types.failures",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of all other types.found",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of all other types.false_calls_mean",
+"value": 0.0026,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of all other types.false_calls_median",
+"value": 0.0026,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of all other types.miss",
+"value": 3.78,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of other types in their first year.types",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of other types in their first year.failures",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of other types in their first year.found",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of other types in their first year.false_calls_mean",
+"value": 0.0159,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of other types in their first year.false_calls_median",
+"value": 0.0159,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of other types in their first year.miss",
+"value": 1.5873,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of its own healthy disks so far.types",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of its own healthy disks so far.failures",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of its own healthy disks so far.found",
+"value": 1.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.007,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of its own healthy disks so far.false_calls_median",
+"value": 0.007,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.30.same types.limit of its own healthy disks so far.miss",
+"value": 1.4318,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.any count.types",
+"value": 30.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.any count.failures",
+"value": 333.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.any count.found",
+"value": 0.3994,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.any count.false_calls_mean",
+"value": 0.0161,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.any count.false_calls_median",
+"value": 0.0064,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.any count.miss",
+"value": 3.1748,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of all other types.types",
+"value": 30.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of all other types.failures",
+"value": 333.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of all other types.found",
+"value": 0.3514,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of all other types.false_calls_mean",
+"value": 0.0042,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of all other types.false_calls_median",
+"value": 0.0015,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of all other types.miss",
+"value": 6.856,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of other types in their first year.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of other types in their first year.failures",
+"value": 307.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of other types in their first year.found",
+"value": 0.4219,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of other types in their first year.false_calls_mean",
+"value": 0.0132,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of other types in their first year.false_calls_median",
+"value": 0.0055,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of other types in their first year.miss",
+"value": 2.8105,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of its own healthy disks so far.types",
+"value": 30.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of its own healthy disks so far.failures",
+"value": 333.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of its own healthy disks so far.found",
+"value": 0.4222,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.0126,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of its own healthy disks so far.false_calls_median",
+"value": 0.0119,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.every type.limit of its own healthy disks so far.miss",
+"value": 1.5144,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.any count.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.any count.failures",
+"value": 307.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.any count.found",
+"value": 0.4169,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.any count.false_calls_mean",
+"value": 0.0165,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.any count.false_calls_median",
+"value": 0.0064,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.any count.miss",
+"value": 3.202,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of all other types.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of all other types.failures",
+"value": 307.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of all other types.found",
+"value": 0.3681,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of all other types.false_calls_mean",
+"value": 0.0043,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of all other types.false_calls_median",
+"value": 0.0015,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of all other types.miss",
+"value": 6.8574,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of other types in their first year.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of other types in their first year.failures",
+"value": 307.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of other types in their first year.found",
+"value": 0.4219,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of other types in their first year.false_calls_mean",
+"value": 0.0132,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of other types in their first year.false_calls_median",
+"value": 0.0055,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of other types in their first year.miss",
+"value": 2.8105,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of its own healthy disks so far.types",
+"value": 29.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of its own healthy disks so far.failures",
+"value": 307.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of its own healthy disks so far.found",
+"value": 0.4416,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.0128,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of its own healthy disks so far.false_calls_median",
+"value": 0.012,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.90.same types.limit of its own healthy disks so far.miss",
+"value": 1.5046,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.any count.types",
+"value": 28.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.any count.failures",
+"value": 1033.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.any count.found",
+"value": 0.5373,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.any count.false_calls_mean",
+"value": 0.025,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.any count.false_calls_median",
+"value": 0.01,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.any count.miss",
+"value": 3.0314,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of all other types.types",
+"value": 28.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of all other types.failures",
+"value": 1033.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of all other types.found",
+"value": 0.4555,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of all other types.false_calls_mean",
+"value": 0.0067,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of all other types.false_calls_median",
+"value": 0.002,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of all other types.miss",
+"value": 5.4946,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of other types in their first year.types",
+"value": 27.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of other types in their first year.failures",
+"value": 923.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of other types in their first year.found",
+"value": 0.5394,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of other types in their first year.false_calls_mean",
+"value": 0.0191,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of other types in their first year.false_calls_median",
+"value": 0.008,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of other types in their first year.miss",
+"value": 2.5992,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of its own healthy disks so far.types",
+"value": 28.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of its own healthy disks so far.failures",
+"value": 1033.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of its own healthy disks so far.found",
+"value": 0.5237,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.014,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of its own healthy disks so far.false_calls_median",
+"value": 0.0137,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.every type.limit of its own healthy disks so far.miss",
+"value": 1.5085,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.any count.types",
+"value": 27.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.any count.failures",
+"value": 923.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.any count.found",
+"value": 0.5406,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.any count.false_calls_mean",
+"value": 0.0237,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.any count.false_calls_median",
+"value": 0.0092,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.any count.miss",
+"value": 2.9547,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of all other types.types",
+"value": 27.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of all other types.failures",
+"value": 923.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of all other types.found",
+"value": 0.4724,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of all other types.false_calls_mean",
+"value": 0.0069,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of all other types.false_calls_median",
+"value": 0.0023,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of all other types.miss",
+"value": 5.4731,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of other types in their first year.types",
+"value": 27.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of other types in their first year.failures",
+"value": 923.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of other types in their first year.found",
+"value": 0.5394,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of other types in their first year.false_calls_mean",
+"value": 0.0191,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of other types in their first year.false_calls_median",
+"value": 0.008,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of other types in their first year.miss",
+"value": 2.5992,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of its own healthy disks so far.types",
+"value": 27.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of its own healthy disks so far.failures",
+"value": 923.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of its own healthy disks so far.found",
+"value": 0.5391,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.014,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of its own healthy disks so far.false_calls_median",
+"value": 0.0143,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.180.same types.limit of its own healthy disks so far.miss",
+"value": 1.5241,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.any count.types",
+"value": 26.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.any count.failures",
+"value": 3294.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.any count.found",
+"value": 0.6609,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.any count.false_calls_mean",
+"value": 0.0371,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.any count.false_calls_median",
+"value": 0.02,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.any count.miss",
+"value": 3.2099,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of all other types.types",
+"value": 26.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of all other types.failures",
+"value": 3294.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of all other types.found",
+"value": 0.5499,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of all other types.false_calls_mean",
+"value": 0.0096,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of all other types.false_calls_median",
+"value": 0.0025,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of all other types.miss",
+"value": 4.3397,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of other types in their first year.types",
+"value": 25.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of other types in their first year.failures",
+"value": 2907.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of other types in their first year.found",
+"value": 0.6567,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of other types in their first year.false_calls_mean",
+"value": 0.0284,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of other types in their first year.false_calls_median",
+"value": 0.012,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of other types in their first year.miss",
+"value": 2.6926,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of its own healthy disks so far.types",
+"value": 26.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of its own healthy disks so far.failures",
+"value": 3294.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of its own healthy disks so far.found",
+"value": 0.6509,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.0151,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of its own healthy disks so far.false_calls_median",
+"value": 0.0131,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.every type.limit of its own healthy disks so far.miss",
+"value": 1.4912,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.any count.types",
+"value": 25.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.any count.failures",
+"value": 2907.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.any count.found",
+"value": 0.6639,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.any count.false_calls_mean",
+"value": 0.0342,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.any count.false_calls_median",
+"value": 0.0186,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.any count.miss",
+"value": 3.0584,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of all other types.types",
+"value": 25.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of all other types.failures",
+"value": 2907.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of all other types.found",
+"value": 0.5684,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of all other types.false_calls_mean",
+"value": 0.0099,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of all other types.false_calls_median",
+"value": 0.0026,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of all other types.miss",
+"value": 4.2356,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of other types in their first year.types",
+"value": 25.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of other types in their first year.failures",
+"value": 2907.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of other types in their first year.found",
+"value": 0.6567,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of other types in their first year.false_calls_mean",
+"value": 0.0284,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of other types in their first year.false_calls_median",
+"value": 0.012,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of other types in their first year.miss",
+"value": 2.6926,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of its own healthy disks so far.types",
+"value": 25.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of its own healthy disks so far.failures",
+"value": 2907.0,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of its own healthy disks so far.found",
+"value": 0.6578,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of its own healthy disks so far.false_calls_mean",
+"value": 0.0152,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of its own healthy disks so far.false_calls_median",
+"value": 0.0133,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "first_days.365.same types.limit of its own healthy disks so far.miss",
+"value": 1.5,
+"file": "results/tables/first_days.csv"
+},
+{
+"key": "age.1.types",
+"value": 24.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.1.once",
+"value": 0.0126,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.1.yearly",
+"value": 0.0126,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.1.quarterly",
+"value": 0.0126,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.2.types",
+"value": 24.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.2.once",
+"value": 0.0155,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.2.yearly",
+"value": 0.0155,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.2.quarterly",
+"value": 0.0128,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.3.types",
+"value": 24.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.3.once",
+"value": 0.0176,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.3.yearly",
+"value": 0.0176,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.3.quarterly",
+"value": 0.0124,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.4.types",
+"value": 24.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.4.once",
+"value": 0.0202,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.4.yearly",
+"value": 0.0202,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.4.quarterly",
+"value": 0.0116,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.5.types",
+"value": 22.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.5.once",
+"value": 0.0224,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.5.yearly",
+"value": 0.0115,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.5.quarterly",
+"value": 0.0115,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.6.types",
+"value": 22.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.6.once",
+"value": 0.0268,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.6.yearly",
+"value": 0.0141,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.6.quarterly",
+"value": 0.0135,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.7.types",
+"value": 21.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.7.once",
+"value": 0.0267,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.7.yearly",
+"value": 0.0153,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.7.quarterly",
+"value": 0.0118,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.8.types",
+"value": 21.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.8.once",
+"value": 0.0307,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.8.yearly",
+"value": 0.0185,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.8.quarterly",
+"value": 0.0135,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.9.types",
+"value": 20.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.9.once",
+"value": 0.0376,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.9.yearly",
+"value": 0.012,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.9.quarterly",
+"value": 0.012,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.10.types",
+"value": 20.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.10.once",
+"value": 0.0425,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.10.yearly",
+"value": 0.0145,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.10.quarterly",
+"value": 0.0125,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.11.types",
+"value": 19.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.11.once",
+"value": 0.048,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.11.yearly",
+"value": 0.0155,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.11.quarterly",
+"value": 0.0123,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.12.types",
+"value": 18.0,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.12.once",
+"value": 0.0479,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.12.yearly",
+"value": 0.0163,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "age.12.quarterly",
+"value": 0.0115,
+"file": "results/tables/age_of_a_limit.csv"
+},
+{
+"key": "record.days",
+"value": 4919,
+"file": "results/note.json"
+},
+{
+"key": "record.fortnights",
+"value": 3152144,
+"file": "results/note.json"
+},
+{
+"key": "record.failing",
+"value": 31832,
+"file": "results/note.json"
+},
+{
+"key": "record.stored_rows",
+"value": 4010831,
+"file": "results/note.json"
+},
+{
+"key": "record.all_zero",
+"value": 0.9065,
+"file": "results/note.json"
+},
+{
+"key": "record.first_day",
+"value": "2013-04-10",
+"file": "results/note.json"
+},
+{
+"key": "record.last_day",
+"value": "2026-09-30",
+"file": "results/note.json"
+},
+{
+"key": "record.archives",
+"value": 46,
+"file": "results/note.json"
+},
+{
+"key": "record.bytes",
+"value": 36959173489,
+"file": "results/note.json"
+},
+{
+"key": "record.rows",
+"value": 762928504,
+"file": "data/count.json"
+},
+{
+"key": "types.visible_beginning",
+"value": 30,
+"file": "results/waiting.csv"
+},
+{
+"key": "types.main",
+"value": 24,
+"file": "data/count.json"
+},
+{
+"key": "families.main",
+"value": 16,
+"file": "data/count.json"
+},
+{
+"key": "waiting.days_to_failure_5.median",
+"value": 62.5,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_5.min",
+"value": -174.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_5.max",
+"value": 682.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_10.median",
+"value": 113.5,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_10.min",
+"value": 19.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_10.max",
+"value": 961.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_20.median",
+"value": 190.5,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_20.min",
+"value": 79.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_20.max",
+"value": 1087.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_50.median",
+"value": 352.5,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_50.min",
+"value": 164.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "waiting.days_to_failure_50.max",
+"value": 1836.0,
+"file": "results/waiting.csv"
+},
+{
+"key": "range_of_the_difference.low",
+"value": -0.0303,
+"file": "results/main.json"
+},
+{
+"key": "range_of_the_difference.high",
+"value": 0.046,
+"file": "results/main.json"
+},
+{
+"key": "types_with_less_than_a_third_found",
+"value": [
+"HMS5C4040ALE640",
+"HMS5C4040BLE640",
+"HUH721212ALE604",
+"MG07ACA14TA",
+"ST24000NM002H"
+],
+"file": "results/main.json"
+},
+{
+"key": "types_with_less_than_a_third_found.gain",
+"value": 0.001,
+"file": "results/main.json"
+},
+{
+"key": "equal_weights_minus_N.without_ST4000DM000",
+"value": -0.0032,
+"file": "results/main.json"
+},
+{
+"key": "equal_weights_minus_N.ST4000DM000",
+"value": -0.3477,
+"file": "results/main.json"
+},
+{
+"key": "lenders_of_other_makers.Seagate_types.O_minus_N",
+"value": 0.0244,
+"file": "results/main.json"
+},
+{
+"key": "lenders_of_other_makers.Seagate_types.gain_of_four_points_or_more",
+"value": 5,
+"file": "results/main.json"
+},
+{
+"key": "lenders_of_other_makers.other_types.O_minus_N",
+"value": -0.0021,
+"file": "results/main.json"
+},
+{
+"key": "lenders_of_other_makers.other_types.gain_of_four_points_or_more",
+"value": 0,
+"file": "results/main.json"
+},
+{
+"key": "same_trees.O_minus_borrowed_trees",
+"value": -0.0033,
+"file": "results/main.json"
+},
+{
+"key": "false_common.min",
+"value": 0.0004,
+"file": "results/tables/types.csv"
+},
+{
+"key": "false_common.max",
+"value": 0.1149,
+"file": "results/tables/types.csv"
+},
+{
+"key": "false_common.mean",
+"value": 0.0115,
+"file": "results/tables/types.csv"
+},
+{
+"key": "false_own.min",
+"value": 0.0093,
+"file": "results/tables/types.csv"
+},
+{
+"key": "false_own.max",
+"value": 0.0167,
+"file": "results/tables/types.csv"
+},
+{
+"key": "false_own.mean",
+"value": 0.0127,
+"file": "results/tables/types.csv"
+},
+{
+"key": "found_common.mean",
+"value": 0.5124,
+"file": "results/tables/types.csv"
+},
+{
+"key": "found_own.mean",
+"value": 0.5453,
+"file": "results/tables/types.csv"
+},
+{
+"key": "failures_tested",
+"value": 2591,
+"file": "results/tables/types.csv"
+},
+{
+"key": "healthy_fortnights_tested",
+"value": 339760,
+"file": "results/tables/types.csv"
+},
+{
+"key": "false_calls_for_each_right_one.median_20_types",
+"value": 44.8122,
+"file": "results/main.json"
+},
+{
+"key": "false_calls_for_each_right_one.one_per_1000.median",
+"value": 6.4958,
+"file": "results/main.json"
+},
+{
+"key": "waiting.failures_until_the_50th",
+"value": 1021,
+"file": "results/cost_of_waiting.csv"
+},
+{
+"key": "waiting.called_of_them",
+"value": 0.4288,
+"file": "results/cost_of_waiting.csv"
+},
+{
+"key": "waiting.types",
+"value": 23,
+"file": "results/cost_of_waiting.csv"
+},
+{
+"key": "case.any count.found",
+"value": 0.7465,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.any count.false_calls",
+"value": 0.0019,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.limit of all other types.found",
+"value": 0.691,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.limit of all other types.false_calls",
+"value": 0.0009,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.limit of other types in their first year.found",
+"value": 0.7465,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.limit of other types in their first year.false_calls",
+"value": 0.0018,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.limit of its own healthy disks so far.found",
+"value": 0.7503,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.limit of its own healthy disks so far.false_calls",
+"value": 0.0109,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.wait for 50 failures of its own.found",
+"value": 0.6061,
+"file": "results/case_rules.csv"
+},
+{
+"key": "case.wait for 50 failures of its own.false_calls",
+"value": 0.0108,
+"file": "results/case_rules.csv"
+},
+{
+"key": "simplest_rule.equal_found",
+"value": 0.5237,
+"file": "results/simplest_rule.csv"
+},
+{
+"key": "simplest_rule.borrowed_found",
+"value": 0.5453,
+"file": "results/simplest_rule.csv"
+},
+{
+"key": "simplest_rule.equal_false_calls",
+"value": 0.013,
+"file": "results/simplest_rule.csv"
+},
+{
+"key": "simplest_rule.borrowed_false_calls",
+"value": 0.0127,
+"file": "results/simplest_rule.csv"
+},
+{
+"key": "days_of_warning.called_two_days_before_or_more",
+"value": 0.504,
+"file": "results/days_of_warning.csv"
+},
+{
+"key": "days_of_warning.called_seven_days_before_or_more",
+"value": 0.422,
+"file": "results/days_of_warning.csv"
+},
+{
+"key": "days_of_warning.median_of_the_medians",
+"value": 14.0,
+"file": "results/days_of_warning.csv"
+},
+{
+"key": "rule.plain.types",
+"value": 20,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.found",
+"value": 60.2268,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.middle",
+"value": 2.2139,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.low",
+"value": 0.2002,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.high",
+"value": 53.9034,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.false_for_each_right_one",
+"value": 134.4169,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.types_below_half",
+"value": 3,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.types_near",
+"value": 5,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.plain.types_above_twice",
+"value": 12,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.types",
+"value": 10,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.found",
+"value": 54.7136,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.middle",
+"value": 0.5832,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.low",
+"value": 0.2503,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.high",
+"value": 5.2632,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.false_for_each_right_one",
+"value": 49.9622,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.types_below_half",
+"value": 5,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.types_near",
+"value": 3,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.family.types_above_twice",
+"value": 2,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.types",
+"value": 20,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.found",
+"value": 54.5335,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.middle",
+"value": 1.279,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.low",
+"value": 0.9255,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.high",
+"value": 1.6704,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.false_for_each_right_one",
+"value": 59.9776,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.types_below_half",
+"value": 0,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.types_near",
+"value": 20,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.own.types_above_twice",
+"value": 0,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.types",
+"value": 20,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.found",
+"value": 54.4025,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.middle",
+"value": 1.1983,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.low",
+"value": 0.2802,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.high",
+"value": 1.5569,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.false_for_each_right_one",
+"value": 51.0445,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.types_below_half",
+"value": 1,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.types_near",
+"value": 19,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.package.types_above_twice",
+"value": 0,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.types",
+"value": 20,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.found",
+"value": 52.3749,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.middle",
+"value": 1.2779,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.low",
+"value": 0.928,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.high",
+"value": 1.8733,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.false_for_each_right_one",
+"value": 62.5029,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.types_below_half",
+"value": 0,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.types_near",
+"value": 20,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.equal.types_above_twice",
+"value": 0,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.types",
+"value": 20,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.found",
+"value": 51.2393,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.middle",
+"value": 0.3266,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.low",
+"value": 0.035,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.high",
+"value": 11.4934,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.false_for_each_right_one",
+"value": 21.2985,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.types_below_half",
+"value": 13,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.types_near",
+"value": 4,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "rule.others.types_above_twice",
+"value": 3,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.plain.found",
+"value": 58.4433,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.plain.false",
+"value": 2.8669,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.own.found",
+"value": 54.703,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.own.false",
+"value": 1.2624,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.others.found",
+"value": 49.5179,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.others.false",
+"value": 0.4276,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.own_third.found",
+"value": 47.0811,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "fleet.own_third.false",
+"value": 0.4438,
+"file": "results/rule_rows.csv"
+},
+{
+"key": "two_years.plain.types",
+"value": 30,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.plain.failures",
+"value": 4860,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.plain.found",
+"value": 60.3292,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.plain.highest",
+"value": 20.2335,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.plain.types_above_twice",
+"value": 13,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.package.types",
+"value": 30,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.package.failures",
+"value": 4860,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.package.found",
+"value": 59.3621,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.package.highest",
+"value": 2.4058,
+"file": "results/two_years.csv"
+},
+{
+"key": "two_years.package.types_above_twice",
+"value": 2,
+"file": "results/two_years.csv"
+}
+]

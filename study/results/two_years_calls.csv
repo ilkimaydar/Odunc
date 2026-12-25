@@ -1,0 +1,3265 @@
+type,rule,day,found
+ST4000DM000,borrowed limit,61,0
+ST4000DM000,borrowed limit,62,0
+ST4000DM000,borrowed limit,68,0
+ST4000DM000,borrowed limit,68,1
+ST4000DM000,borrowed limit,89,0
+ST4000DM000,borrowed limit,94,0
+ST4000DM000,borrowed limit,96,0
+ST4000DM000,borrowed limit,96,0
+ST4000DM000,borrowed limit,104,0
+ST4000DM000,borrowed limit,109,0
+ST4000DM000,borrowed limit,109,0
+ST4000DM000,borrowed limit,111,0
+ST4000DM000,borrowed limit,123,0
+ST4000DM000,borrowed limit,124,0
+ST4000DM000,borrowed limit,137,0
+ST4000DM000,borrowed limit,138,0
+ST4000DM000,borrowed limit,147,0
+ST4000DM000,borrowed limit,147,0
+ST4000DM000,borrowed limit,152,0
+ST4000DM000,borrowed limit,152,1
+ST4000DM000,borrowed limit,158,0
+ST4000DM000,borrowed limit,158,0
+ST4000DM000,borrowed limit,158,1
+ST4000DM000,borrowed limit,160,0
+ST4000DM000,borrowed limit,160,1
+ST4000DM000,borrowed limit,167,1
+ST4000DM000,borrowed limit,172,0
+ST4000DM000,borrowed limit,172,0
+ST4000DM000,borrowed limit,173,0
+ST4000DM000,borrowed limit,174,0
+ST4000DM000,borrowed limit,174,0
+ST4000DM000,borrowed limit,185,1
+ST4000DM000,borrowed limit,186,0
+ST4000DM000,borrowed limit,188,0
+ST4000DM000,borrowed limit,188,1
+ST4000DM000,borrowed limit,188,1
+ST4000DM000,borrowed limit,193,0
+ST4000DM000,borrowed limit,193,1
+ST4000DM000,borrowed limit,195,0
+ST4000DM000,borrowed limit,198,0
+ST4000DM000,borrowed limit,200,0
+ST4000DM000,borrowed limit,200,0
+ST4000DM000,borrowed limit,200,1
+ST4000DM000,borrowed limit,200,1
+ST4000DM000,borrowed limit,201,0
+ST4000DM000,borrowed limit,203,0
+ST4000DM000,borrowed limit,207,0
+ST4000DM000,borrowed limit,207,0
+ST4000DM000,borrowed limit,207,1
+ST4000DM000,borrowed limit,214,0
+ST4000DM000,borrowed limit,214,0
+ST4000DM000,borrowed limit,214,0
+ST4000DM000,borrowed limit,214,1
+ST4000DM000,borrowed limit,214,1
+ST4000DM000,borrowed limit,215,0
+ST4000DM000,borrowed limit,215,0
+ST4000DM000,borrowed limit,215,0
+ST4000DM000,borrowed limit,215,0
+ST4000DM000,borrowed limit,215,1
+ST4000DM000,borrowed limit,217,0
+ST4000DM000,borrowed limit,217,0
+ST4000DM000,borrowed limit,228,0
+ST4000DM000,borrowed limit,229,0
+ST4000DM000,borrowed limit,229,0
+ST4000DM000,borrowed limit,229,1
+ST4000DM000,borrowed limit,229,1
+ST4000DM000,borrowed limit,229,1
+ST4000DM000,borrowed limit,237,0
+ST4000DM000,borrowed limit,237,0
+ST4000DM000,borrowed limit,238,0
+ST4000DM000,borrowed limit,238,0
+ST4000DM000,borrowed limit,243,0
+ST4000DM000,borrowed limit,243,0
+ST4000DM000,borrowed limit,243,0
+ST4000DM000,borrowed limit,248,0
+ST4000DM000,borrowed limit,250,1
+ST4000DM000,borrowed limit,251,0
+ST4000DM000,borrowed limit,251,1
+ST4000DM000,borrowed limit,252,0
+ST4000DM000,borrowed limit,253,0
+ST4000DM000,borrowed limit,256,0
+ST4000DM000,borrowed limit,256,0
+ST4000DM000,borrowed limit,262,0
+ST4000DM000,borrowed limit,262,0
+ST4000DM000,borrowed limit,263,0
+ST4000DM000,borrowed limit,264,1
+ST4000DM000,borrowed limit,264,1
+ST4000DM000,borrowed limit,266,0
+ST4000DM000,borrowed limit,266,0
+ST4000DM000,borrowed limit,269,0
+ST4000DM000,borrowed limit,269,0
+ST4000DM000,borrowed limit,272,0
+ST4000DM000,borrowed limit,272,0
+ST4000DM000,borrowed limit,273,0
+ST4000DM000,borrowed limit,277,0
+ST4000DM000,borrowed limit,277,0
+ST4000DM000,borrowed limit,278,1
+ST4000DM000,borrowed limit,279,0
+ST4000DM000,borrowed limit,279,0
+ST4000DM000,borrowed limit,280,1
+ST4000DM000,borrowed limit,284,0
+ST4000DM000,borrowed limit,284,0
+ST4000DM000,borrowed limit,284,1
+ST4000DM000,borrowed limit,285,0
+ST4000DM000,borrowed limit,287,0
+ST4000DM000,borrowed limit,292,0
+ST4000DM000,borrowed limit,292,0
+ST4000DM000,borrowed limit,292,0
+ST4000DM000,borrowed limit,292,0
+ST4000DM000,borrowed limit,294,0
+ST4000DM000,borrowed limit,299,0
+ST4000DM000,borrowed limit,300,0
+ST4000DM000,borrowed limit,300,1
+ST4000DM000,borrowed limit,300,1
+ST4000DM000,borrowed limit,304,0
+ST4000DM000,borrowed limit,307,0
+ST4000DM000,borrowed limit,307,0
+ST4000DM000,borrowed limit,307,1
+ST4000DM000,borrowed limit,310,0
+ST4000DM000,borrowed limit,310,0
+ST4000DM000,borrowed limit,313,1
+ST4000DM000,borrowed limit,318,1
+ST4000DM000,borrowed limit,321,1
+ST4000DM000,borrowed limit,321,1
+ST4000DM000,borrowed limit,321,1
+ST4000DM000,borrowed limit,324,0
+ST4000DM000,borrowed limit,329,0
+ST4000DM000,borrowed limit,335,0
+ST4000DM000,borrowed limit,335,0
+ST4000DM000,borrowed limit,335,1
+ST4000DM000,borrowed limit,336,0
+ST4000DM000,borrowed limit,336,0
+ST4000DM000,borrowed limit,336,1
+ST4000DM000,borrowed limit,336,1
+ST4000DM000,borrowed limit,341,1
+ST4000DM000,borrowed limit,346,0
+ST4000DM000,borrowed limit,350,0
+ST4000DM000,borrowed limit,354,1
+ST4000DM000,borrowed limit,360,0
+ST4000DM000,borrowed limit,361,1
+ST4000DM000,borrowed limit,362,0
+ST4000DM000,borrowed limit,368,0
+ST4000DM000,borrowed limit,368,0
+ST4000DM000,borrowed limit,383,1
+ST4000DM000,borrowed limit,385,1
+ST4000DM000,borrowed limit,388,0
+ST4000DM000,borrowed limit,388,0
+ST4000DM000,borrowed limit,390,1
+ST4000DM000,borrowed limit,390,1
+ST4000DM000,borrowed limit,391,0
+ST4000DM000,borrowed limit,391,1
+ST4000DM000,borrowed limit,392,1
+ST4000DM000,borrowed limit,396,1
+ST4000DM000,borrowed limit,397,1
+ST4000DM000,borrowed limit,397,1
+ST4000DM000,borrowed limit,397,1
+ST4000DM000,borrowed limit,397,1
+ST4000DM000,borrowed limit,404,0
+ST4000DM000,borrowed limit,404,0
+ST4000DM000,borrowed limit,406,1
+ST4000DM000,borrowed limit,406,1
+ST4000DM000,borrowed limit,411,0
+ST4000DM000,borrowed limit,412,0
+ST4000DM000,borrowed limit,415,0
+ST4000DM000,borrowed limit,417,1
+ST4000DM000,borrowed limit,418,0
+ST4000DM000,borrowed limit,423,0
+ST4000DM000,borrowed limit,423,0
+ST4000DM000,borrowed limit,423,0
+ST4000DM000,borrowed limit,423,0
+ST4000DM000,borrowed limit,425,1
+ST4000DM000,borrowed limit,426,0
+ST4000DM000,borrowed limit,431,1
+ST4000DM000,borrowed limit,432,0
+ST4000DM000,borrowed limit,435,0
+ST4000DM000,borrowed limit,437,1
+ST4000DM000,borrowed limit,439,0
+ST4000DM000,borrowed limit,440,0
+ST4000DM000,borrowed limit,444,1
+ST4000DM000,borrowed limit,444,1
+ST4000DM000,borrowed limit,445,0
+ST4000DM000,borrowed limit,446,0
+ST4000DM000,borrowed limit,448,1
+ST4000DM000,borrowed limit,451,0
+ST4000DM000,borrowed limit,451,1
+ST4000DM000,borrowed limit,453,0
+ST4000DM000,borrowed limit,456,1
+ST4000DM000,borrowed limit,457,0
+ST4000DM000,borrowed limit,458,0
+ST4000DM000,borrowed limit,458,1
+ST4000DM000,borrowed limit,458,1
+ST4000DM000,borrowed limit,460,0
+ST4000DM000,borrowed limit,460,1
+ST4000DM000,borrowed limit,465,1
+ST4000DM000,borrowed limit,470,0
+ST4000DM000,borrowed limit,472,0
+ST4000DM000,borrowed limit,473,0
+ST4000DM000,borrowed limit,476,0
+ST4000DM000,borrowed limit,479,0
+ST4000DM000,borrowed limit,479,0
+ST4000DM000,borrowed limit,479,1
+ST4000DM000,borrowed limit,479,1
+ST4000DM000,borrowed limit,479,1
+ST4000DM000,borrowed limit,479,1
+ST4000DM000,borrowed limit,480,0
+ST4000DM000,borrowed limit,480,0
+ST4000DM000,borrowed limit,480,0
+ST4000DM000,borrowed limit,482,0
+ST4000DM000,borrowed limit,482,1
+ST4000DM000,borrowed limit,482,1
+ST4000DM000,borrowed limit,485,0
+ST4000DM000,borrowed limit,486,0
+ST4000DM000,borrowed limit,486,1
+ST4000DM000,borrowed limit,488,0
+ST4000DM000,borrowed limit,493,0
+ST4000DM000,borrowed limit,494,0
+ST4000DM000,borrowed limit,499,0
+ST4000DM000,borrowed limit,499,0
+ST4000DM000,borrowed limit,500,0
+ST4000DM000,borrowed limit,500,0
+ST4000DM000,borrowed limit,500,0
+ST4000DM000,borrowed limit,502,0
+ST4000DM000,borrowed limit,502,1
+ST4000DM000,borrowed limit,502,1
+ST4000DM000,borrowed limit,502,1
+ST4000DM000,borrowed limit,504,0
+ST4000DM000,borrowed limit,507,0
+ST4000DM000,borrowed limit,507,0
+ST4000DM000,borrowed limit,507,1
+ST4000DM000,borrowed limit,507,1
+ST4000DM000,borrowed limit,508,0
+ST4000DM000,borrowed limit,508,0
+ST4000DM000,borrowed limit,508,0
+ST4000DM000,borrowed limit,508,0
+ST4000DM000,borrowed limit,508,1
+ST4000DM000,borrowed limit,508,1
+ST4000DM000,borrowed limit,508,1
+ST4000DM000,borrowed limit,510,0
+ST4000DM000,borrowed limit,510,0
+ST4000DM000,borrowed limit,510,1
+ST4000DM000,borrowed limit,511,0
+ST4000DM000,borrowed limit,513,0
+ST4000DM000,borrowed limit,514,1
+ST4000DM000,borrowed limit,515,0
+ST4000DM000,borrowed limit,515,0
+ST4000DM000,borrowed limit,515,0
+ST4000DM000,borrowed limit,515,1
+ST4000DM000,borrowed limit,515,1
+ST4000DM000,borrowed limit,520,1
+ST4000DM000,borrowed limit,521,0
+ST4000DM000,borrowed limit,521,0
+ST4000DM000,borrowed limit,521,0
+ST4000DM000,borrowed limit,521,0
+ST4000DM000,borrowed limit,522,1
+ST4000DM000,borrowed limit,523,0
+ST4000DM000,borrowed limit,523,1
+ST4000DM000,borrowed limit,523,1
+ST4000DM000,borrowed limit,523,1
+ST4000DM000,borrowed limit,525,0
+ST4000DM000,borrowed limit,525,1
+ST4000DM000,borrowed limit,525,1
+ST4000DM000,borrowed limit,527,0
+ST4000DM000,borrowed limit,532,1
+ST4000DM000,borrowed limit,539,1
+ST4000DM000,borrowed limit,539,1
+ST4000DM000,borrowed limit,539,1
+ST4000DM000,borrowed limit,541,0
+ST4000DM000,borrowed limit,542,0
+ST4000DM000,borrowed limit,542,1
+ST4000DM000,borrowed limit,542,1
+ST4000DM000,borrowed limit,553,0
+ST4000DM000,borrowed limit,553,0
+ST4000DM000,borrowed limit,553,0
+ST4000DM000,borrowed limit,554,0
+ST4000DM000,borrowed limit,556,0
+ST4000DM000,borrowed limit,556,0
+ST4000DM000,borrowed limit,556,0
+ST4000DM000,borrowed limit,556,0
+ST4000DM000,borrowed limit,557,1
+ST4000DM000,borrowed limit,557,1
+ST4000DM000,borrowed limit,558,0
+ST4000DM000,borrowed limit,558,0
+ST4000DM000,borrowed limit,558,1
+ST4000DM000,borrowed limit,560,0
+ST4000DM000,borrowed limit,563,0
+ST4000DM000,borrowed limit,563,0
+ST4000DM000,borrowed limit,563,1
+ST4000DM000,borrowed limit,564,0
+ST4000DM000,borrowed limit,564,0
+ST4000DM000,borrowed limit,564,0
+ST4000DM000,borrowed limit,564,0
+ST4000DM000,borrowed limit,564,1
+ST4000DM000,borrowed limit,564,1
+ST4000DM000,borrowed limit,564,1
+ST4000DM000,borrowed limit,564,1
+ST4000DM000,borrowed limit,565,1
+ST4000DM000,borrowed limit,567,0
+ST4000DM000,borrowed limit,570,0
+ST4000DM000,borrowed limit,570,0
+ST4000DM000,borrowed limit,570,0
+ST4000DM000,borrowed limit,570,0
+ST4000DM000,borrowed limit,571,0
+ST4000DM000,borrowed limit,572,0
+ST4000DM000,borrowed limit,572,0
+ST4000DM000,borrowed limit,572,0
+ST4000DM000,borrowed limit,572,1
+ST4000DM000,borrowed limit,572,1
+ST4000DM000,borrowed limit,574,0
+ST4000DM000,borrowed limit,574,1
+ST4000DM000,borrowed limit,574,1
+ST4000DM000,borrowed limit,574,1
+ST4000DM000,borrowed limit,577,0
+ST4000DM000,borrowed limit,577,0
+ST4000DM000,borrowed limit,577,1
+ST4000DM000,borrowed limit,578,1
+ST4000DM000,borrowed limit,581,0
+ST4000DM000,borrowed limit,584,0
+ST4000DM000,borrowed limit,584,0
+ST4000DM000,borrowed limit,585,1
+ST4000DM000,borrowed limit,586,0
+ST4000DM000,borrowed limit,587,1
+ST4000DM000,borrowed limit,590,0
+ST4000DM000,borrowed limit,591,1
+ST4000DM000,borrowed limit,592,1
+ST4000DM000,borrowed limit,595,1
+ST4000DM000,borrowed limit,596,0
+ST4000DM000,borrowed limit,599,1
+ST4000DM000,borrowed limit,599,1
+ST4000DM000,borrowed limit,600,0
+ST4000DM000,borrowed limit,600,0
+ST4000DM000,borrowed limit,601,1
+ST4000DM000,borrowed limit,601,1
+ST4000DM000,borrowed limit,602,1
+ST4000DM000,borrowed limit,602,1
+ST4000DM000,borrowed limit,606,1
+ST4000DM000,borrowed limit,607,0
+ST4000DM000,borrowed limit,607,1
+ST4000DM000,borrowed limit,608,1
+ST4000DM000,borrowed limit,608,1
+ST4000DM000,borrowed limit,608,1
+ST4000DM000,borrowed limit,611,0
+ST4000DM000,borrowed limit,611,0
+ST4000DM000,borrowed limit,612,0
+ST4000DM000,borrowed limit,612,1
+ST4000DM000,borrowed limit,612,1
+ST4000DM000,borrowed limit,613,1
+ST4000DM000,borrowed limit,615,0
+ST4000DM000,borrowed limit,616,0
+ST4000DM000,borrowed limit,618,0
+ST4000DM000,borrowed limit,618,0
+ST4000DM000,borrowed limit,619,1
+ST4000DM000,borrowed limit,620,1
+ST4000DM000,borrowed limit,620,1
+ST4000DM000,borrowed limit,620,1
+ST4000DM000,borrowed limit,621,0
+ST4000DM000,borrowed limit,622,1
+ST4000DM000,borrowed limit,624,1
+ST4000DM000,borrowed limit,625,0
+ST4000DM000,borrowed limit,627,1
+ST4000DM000,borrowed limit,627,1
+ST4000DM000,borrowed limit,628,1
+ST4000DM000,borrowed limit,629,0
+ST4000DM000,borrowed limit,629,0
+ST4000DM000,borrowed limit,630,0
+ST4000DM000,borrowed limit,630,1
+ST4000DM000,borrowed limit,633,0
+ST4000DM000,borrowed limit,633,0
+ST4000DM000,borrowed limit,633,0
+ST4000DM000,borrowed limit,633,1
+ST4000DM000,borrowed limit,633,1
+ST4000DM000,borrowed limit,633,1
+ST4000DM000,borrowed limit,640,0
+ST4000DM000,borrowed limit,640,1
+ST4000DM000,borrowed limit,640,1
+ST4000DM000,borrowed limit,640,1
+ST4000DM000,borrowed limit,642,0
+ST4000DM000,borrowed limit,642,1
+ST4000DM000,borrowed limit,643,1
+ST4000DM000,borrowed limit,644,0
+ST4000DM000,borrowed limit,644,1
+ST4000DM000,borrowed limit,644,1
+ST4000DM000,borrowed limit,647,0
+ST4000DM000,borrowed limit,647,1
+ST4000DM000,borrowed limit,648,1
+ST4000DM000,borrowed limit,648,1
+ST4000DM000,borrowed limit,649,0
+ST4000DM000,borrowed limit,649,0
+ST4000DM000,borrowed limit,649,0
+ST4000DM000,borrowed limit,649,1
+ST4000DM000,borrowed limit,649,1
+ST4000DM000,borrowed limit,650,0
+ST4000DM000,borrowed limit,650,1
+ST4000DM000,borrowed limit,651,0
+ST4000DM000,borrowed limit,651,1
+ST4000DM000,borrowed limit,654,0
+ST4000DM000,borrowed limit,654,0
+ST4000DM000,borrowed limit,654,0
+ST4000DM000,borrowed limit,654,0
+ST4000DM000,borrowed limit,654,1
+ST4000DM000,borrowed limit,654,1
+ST4000DM000,borrowed limit,654,1
+ST4000DM000,borrowed limit,654,1
+ST4000DM000,borrowed limit,655,0
+ST4000DM000,borrowed limit,656,0
+ST4000DM000,borrowed limit,656,1
+ST4000DM000,borrowed limit,657,1
+ST4000DM000,borrowed limit,662,1
+ST4000DM000,borrowed limit,663,0
+ST4000DM000,borrowed limit,663,0
+ST4000DM000,borrowed limit,664,0
+ST4000DM000,borrowed limit,664,0
+ST4000DM000,borrowed limit,664,1
+ST4000DM000,borrowed limit,665,0
+ST4000DM000,borrowed limit,668,0
+ST4000DM000,borrowed limit,668,0
+ST4000DM000,borrowed limit,668,0
+ST4000DM000,borrowed limit,668,0
+ST4000DM000,borrowed limit,668,1
+ST4000DM000,borrowed limit,669,0
+ST4000DM000,borrowed limit,669,0
+ST4000DM000,borrowed limit,669,1
+ST4000DM000,borrowed limit,670,1
+ST4000DM000,borrowed limit,671,0
+ST4000DM000,borrowed limit,671,0
+ST4000DM000,borrowed limit,674,0
+ST4000DM000,borrowed limit,675,0
+ST4000DM000,borrowed limit,675,0
+ST4000DM000,borrowed limit,675,0
+ST4000DM000,borrowed limit,676,0
+ST4000DM000,borrowed limit,676,0
+ST4000DM000,borrowed limit,676,1
+ST4000DM000,borrowed limit,677,0
+ST4000DM000,borrowed limit,677,0
+ST4000DM000,borrowed limit,677,1
+ST4000DM000,borrowed limit,677,1
+ST4000DM000,borrowed limit,679,0
+ST4000DM000,borrowed limit,679,0
+ST4000DM000,borrowed limit,679,0
+ST4000DM000,borrowed limit,679,0
+ST4000DM000,borrowed limit,682,0
+ST4000DM000,borrowed limit,682,0
+ST4000DM000,borrowed limit,683,0
+ST4000DM000,borrowed limit,683,0
+ST4000DM000,borrowed limit,683,0
+ST4000DM000,borrowed limit,684,0
+ST4000DM000,borrowed limit,684,0
+ST4000DM000,borrowed limit,684,1
+ST4000DM000,borrowed limit,684,1
+ST4000DM000,borrowed limit,685,0
+ST4000DM000,borrowed limit,685,0
+ST4000DM000,borrowed limit,685,0
+ST4000DM000,borrowed limit,686,0
+ST4000DM000,borrowed limit,686,0
+ST4000DM000,borrowed limit,686,0
+ST4000DM000,borrowed limit,689,0
+ST4000DM000,borrowed limit,690,0
+ST4000DM000,borrowed limit,690,0
+ST4000DM000,borrowed limit,690,0
+ST4000DM000,borrowed limit,690,1
+ST4000DM000,borrowed limit,691,0
+ST4000DM000,borrowed limit,692,0
+ST4000DM000,borrowed limit,692,0
+ST4000DM000,borrowed limit,692,0
+ST4000DM000,borrowed limit,693,0
+ST4000DM000,borrowed limit,693,0
+ST4000DM000,borrowed limit,693,0
+ST4000DM000,borrowed limit,694,1
+ST4000DM000,borrowed limit,697,0
+ST4000DM000,borrowed limit,697,1
+ST4000DM000,borrowed limit,698,0
+ST4000DM000,borrowed limit,698,0
+ST4000DM000,borrowed limit,699,0
+ST4000DM000,borrowed limit,699,0
+ST4000DM000,borrowed limit,699,0
+ST4000DM000,borrowed limit,699,0
+ST4000DM000,borrowed limit,699,0
+ST4000DM000,borrowed limit,700,0
+ST4000DM000,borrowed limit,700,0
+ST4000DM000,borrowed limit,700,0
+ST4000DM000,borrowed limit,700,0
+ST4000DM000,borrowed limit,700,1
+ST4000DM000,borrowed limit,700,1
+ST4000DM000,borrowed limit,700,1
+ST4000DM000,borrowed limit,703,0
+ST4000DM000,borrowed limit,703,0
+ST4000DM000,borrowed limit,703,0
+ST4000DM000,borrowed limit,703,1
+ST4000DM000,borrowed limit,703,1
+ST4000DM000,borrowed limit,704,0
+ST4000DM000,borrowed limit,704,0
+ST4000DM000,borrowed limit,704,0
+ST4000DM000,borrowed limit,704,1
+ST4000DM000,borrowed limit,705,0
+ST4000DM000,borrowed limit,705,0
+ST4000DM000,borrowed limit,705,1
+ST4000DM000,borrowed limit,705,1
+ST4000DM000,borrowed limit,706,0
+ST4000DM000,borrowed limit,706,0
+ST4000DM000,borrowed limit,706,1
+ST4000DM000,borrowed limit,707,1
+ST4000DM000,borrowed limit,710,0
+ST4000DM000,borrowed limit,710,0
+ST4000DM000,borrowed limit,710,1
+ST4000DM000,borrowed limit,712,0
+ST4000DM000,borrowed limit,712,0
+ST4000DM000,borrowed limit,713,0
+ST4000DM000,borrowed limit,713,0
+ST4000DM000,borrowed limit,713,0
+ST4000DM000,borrowed limit,714,1
+ST4000DM000,borrowed limit,716,0
+ST4000DM000,borrowed limit,717,0
+ST4000DM000,borrowed limit,717,1
+ST4000DM000,borrowed limit,717,1
+ST4000DM000,borrowed limit,718,0
+ST4000DM000,borrowed limit,718,0
+ST4000DM000,borrowed limit,718,1
+ST4000DM000,borrowed limit,719,0
+ST4000DM000,borrowed limit,720,0
+ST4000DM000,borrowed limit,721,0
+ST4000DM000,borrowed limit,721,0
+ST4000DM000,borrowed limit,721,1
+ST4000DM000,borrowed limit,721,1
+ST4000DM000,borrowed limit,724,1
+ST4000DM000,borrowed limit,725,1
+ST4000DM000,borrowed limit,725,1
+ST4000DM000,borrowed limit,726,0
+ST4000DM000,borrowed limit,728,0
+ST4000DM000,borrowed limit,728,0
+ST4000DM000,error-count rule,61,0
+ST4000DM000,error-count rule,62,0
+ST4000DM000,error-count rule,68,0
+ST4000DM000,error-count rule,68,1
+ST4000DM000,error-count rule,89,0
+ST4000DM000,error-count rule,94,0
+ST4000DM000,error-count rule,96,0
+ST4000DM000,error-count rule,96,0
+ST4000DM000,error-count rule,104,0
+ST4000DM000,error-count rule,109,0
+ST4000DM000,error-count rule,109,0
+ST4000DM000,error-count rule,111,0
+ST4000DM000,error-count rule,123,0
+ST4000DM000,error-count rule,124,0
+ST4000DM000,error-count rule,137,0
+ST4000DM000,error-count rule,138,0
+ST4000DM000,error-count rule,147,0
+ST4000DM000,error-count rule,147,1
+ST4000DM000,error-count rule,152,0
+ST4000DM000,error-count rule,152,1
+ST4000DM000,error-count rule,158,0
+ST4000DM000,error-count rule,158,0
+ST4000DM000,error-count rule,158,1
+ST4000DM000,error-count rule,160,0
+ST4000DM000,error-count rule,160,1
+ST4000DM000,error-count rule,167,1
+ST4000DM000,error-count rule,172,0
+ST4000DM000,error-count rule,172,0
+ST4000DM000,error-count rule,173,0
+ST4000DM000,error-count rule,174,0
+ST4000DM000,error-count rule,174,0
+ST4000DM000,error-count rule,185,1
+ST4000DM000,error-count rule,186,0
+ST4000DM000,error-count rule,188,0
+ST4000DM000,error-count rule,188,1
+ST4000DM000,error-count rule,188,1
+ST4000DM000,error-count rule,193,1
+ST4000DM000,error-count rule,193,1
+ST4000DM000,error-count rule,195,0
+ST4000DM000,error-count rule,198,0
+ST4000DM000,error-count rule,200,0
+ST4000DM000,error-count rule,200,1
+ST4000DM000,error-count rule,200,1
+ST4000DM000,error-count rule,200,1
+ST4000DM000,error-count rule,201,0
+ST4000DM000,error-count rule,203,1
+ST4000DM000,error-count rule,207,0
+ST4000DM000,error-count rule,207,1
+ST4000DM000,error-count rule,207,1
+ST4000DM000,error-count rule,214,0
+ST4000DM000,error-count rule,214,0
+ST4000DM000,error-count rule,214,0
+ST4000DM000,error-count rule,214,1
+ST4000DM000,error-count rule,214,1
+ST4000DM000,error-count rule,215,0
+ST4000DM000,error-count rule,215,0
+ST4000DM000,error-count rule,215,0
+ST4000DM000,error-count rule,215,1
+ST4000DM000,error-count rule,215,1
+ST4000DM000,error-count rule,217,0
+ST4000DM000,error-count rule,217,0
+ST4000DM000,error-count rule,228,0
+ST4000DM000,error-count rule,229,0
+ST4000DM000,error-count rule,229,1
+ST4000DM000,error-count rule,229,1
+ST4000DM000,error-count rule,229,1
+ST4000DM000,error-count rule,229,1
+ST4000DM000,error-count rule,237,0
+ST4000DM000,error-count rule,237,1
+ST4000DM000,error-count rule,238,1
+ST4000DM000,error-count rule,238,1
+ST4000DM000,error-count rule,243,0
+ST4000DM000,error-count rule,243,0
+ST4000DM000,error-count rule,243,0
+ST4000DM000,error-count rule,248,1
+ST4000DM000,error-count rule,250,1
+ST4000DM000,error-count rule,251,0
+ST4000DM000,error-count rule,251,1
+ST4000DM000,error-count rule,252,0
+ST4000DM000,error-count rule,253,0
+ST4000DM000,error-count rule,256,1
+ST4000DM000,error-count rule,256,1
+ST4000DM000,error-count rule,262,0
+ST4000DM000,error-count rule,262,0
+ST4000DM000,error-count rule,263,0
+ST4000DM000,error-count rule,264,1
+ST4000DM000,error-count rule,264,1
+ST4000DM000,error-count rule,266,0
+ST4000DM000,error-count rule,266,0
+ST4000DM000,error-count rule,269,0
+ST4000DM000,error-count rule,269,0
+ST4000DM000,error-count rule,272,0
+ST4000DM000,error-count rule,272,0
+ST4000DM000,error-count rule,273,1
+ST4000DM000,error-count rule,277,0
+ST4000DM000,error-count rule,277,0
+ST4000DM000,error-count rule,278,1
+ST4000DM000,error-count rule,279,0
+ST4000DM000,error-count rule,279,0
+ST4000DM000,error-count rule,280,1
+ST4000DM000,error-count rule,284,0
+ST4000DM000,error-count rule,284,1
+ST4000DM000,error-count rule,284,1
+ST4000DM000,error-count rule,285,0
+ST4000DM000,error-count rule,287,0
+ST4000DM000,error-count rule,292,0
+ST4000DM000,error-count rule,292,0
+ST4000DM000,error-count rule,292,0
+ST4000DM000,error-count rule,292,1
+ST4000DM000,error-count rule,294,1
+ST4000DM000,error-count rule,299,0
+ST4000DM000,error-count rule,300,1
+ST4000DM000,error-count rule,300,1
+ST4000DM000,error-count rule,300,1
+ST4000DM000,error-count rule,304,1
+ST4000DM000,error-count rule,307,0
+ST4000DM000,error-count rule,307,0
+ST4000DM000,error-count rule,307,1
+ST4000DM000,error-count rule,310,0
+ST4000DM000,error-count rule,310,0
+ST4000DM000,error-count rule,313,1
+ST4000DM000,error-count rule,318,1
+ST4000DM000,error-count rule,321,1
+ST4000DM000,error-count rule,321,1
+ST4000DM000,error-count rule,321,1
+ST4000DM000,error-count rule,324,0
+ST4000DM000,error-count rule,329,1
+ST4000DM000,error-count rule,335,1
+ST4000DM000,error-count rule,335,1
+ST4000DM000,error-count rule,335,1
+ST4000DM000,error-count rule,336,0
+ST4000DM000,error-count rule,336,0
+ST4000DM000,error-count rule,336,1
+ST4000DM000,error-count rule,336,1
+ST4000DM000,error-count rule,341,1
+ST4000DM000,error-count rule,346,0
+ST4000DM000,error-count rule,350,1
+ST4000DM000,error-count rule,354,1
+ST4000DM000,error-count rule,360,0
+ST4000DM000,error-count rule,361,1
+ST4000DM000,error-count rule,362,0
+ST4000DM000,error-count rule,368,0
+ST4000DM000,error-count rule,368,0
+ST4000DM000,error-count rule,383,1
+ST4000DM000,error-count rule,385,1
+ST4000DM000,error-count rule,388,0
+ST4000DM000,error-count rule,388,1
+ST4000DM000,error-count rule,390,1
+ST4000DM000,error-count rule,390,1
+ST4000DM000,error-count rule,391,0
+ST4000DM000,error-count rule,391,1
+ST4000DM000,error-count rule,392,1
+ST4000DM000,error-count rule,396,1
+ST4000DM000,error-count rule,397,1
+ST4000DM000,error-count rule,397,1
+ST4000DM000,error-count rule,397,1
+ST4000DM000,error-count rule,397,1
+ST4000DM000,error-count rule,404,0
+ST4000DM000,error-count rule,404,0
+ST4000DM000,error-count rule,406,1
+ST4000DM000,error-count rule,406,1
+ST4000DM000,error-count rule,411,0
+ST4000DM000,error-count rule,412,0
+ST4000DM000,error-count rule,415,0
+ST4000DM000,error-count rule,417,1
+ST4000DM000,error-count rule,418,1
+ST4000DM000,error-count rule,423,0
+ST4000DM000,error-count rule,423,0
+ST4000DM000,error-count rule,423,0
+ST4000DM000,error-count rule,423,0
+ST4000DM000,error-count rule,425,1
+ST4000DM000,error-count rule,426,0
+ST4000DM000,error-count rule,431,1
+ST4000DM000,error-count rule,432,0
+ST4000DM000,error-count rule,435,0
+ST4000DM000,error-count rule,437,1
+ST4000DM000,error-count rule,439,0
+ST4000DM000,error-count rule,440,0
+ST4000DM000,error-count rule,444,1
+ST4000DM000,error-count rule,444,1
+ST4000DM000,error-count rule,445,0
+ST4000DM000,error-count rule,446,0
+ST4000DM000,error-count rule,448,1
+ST4000DM000,error-count rule,451,1
+ST4000DM000,error-count rule,451,1
+ST4000DM000,error-count rule,453,0
+ST4000DM000,error-count rule,456,1
+ST4000DM000,error-count rule,457,0
+ST4000DM000,error-count rule,458,0
+ST4000DM000,error-count rule,458,1
+ST4000DM000,error-count rule,458,1
+ST4000DM000,error-count rule,460,1
+ST4000DM000,error-count rule,460,1
+ST4000DM000,error-count rule,465,1
+ST4000DM000,error-count rule,470,0
+ST4000DM000,error-count rule,472,0
+ST4000DM000,error-count rule,473,0
+ST4000DM000,error-count rule,476,0
+ST4000DM000,error-count rule,479,0
+ST4000DM000,error-count rule,479,1
+ST4000DM000,error-count rule,479,1
+ST4000DM000,error-count rule,479,1
+ST4000DM000,error-count rule,479,1
+ST4000DM000,error-count rule,479,1
+ST4000DM000,error-count rule,480,0
+ST4000DM000,error-count rule,480,0
+ST4000DM000,error-count rule,480,0
+ST4000DM000,error-count rule,482,0
+ST4000DM000,error-count rule,482,1
+ST4000DM000,error-count rule,482,1
+ST4000DM000,error-count rule,485,0
+ST4000DM000,error-count rule,486,0
+ST4000DM000,error-count rule,486,1
+ST4000DM000,error-count rule,488,0
+ST4000DM000,error-count rule,493,0
+ST4000DM000,error-count rule,494,0
+ST4000DM000,error-count rule,499,0
+ST4000DM000,error-count rule,499,0
+ST4000DM000,error-count rule,500,1
+ST4000DM000,error-count rule,500,1
+ST4000DM000,error-count rule,500,1
+ST4000DM000,error-count rule,502,1
+ST4000DM000,error-count rule,502,1
+ST4000DM000,error-count rule,502,1
+ST4000DM000,error-count rule,502,1
+ST4000DM000,error-count rule,504,0
+ST4000DM000,error-count rule,507,0
+ST4000DM000,error-count rule,507,1
+ST4000DM000,error-count rule,507,1
+ST4000DM000,error-count rule,507,1
+ST4000DM000,error-count rule,508,0
+ST4000DM000,error-count rule,508,0
+ST4000DM000,error-count rule,508,0
+ST4000DM000,error-count rule,508,1
+ST4000DM000,error-count rule,508,1
+ST4000DM000,error-count rule,508,1
+ST4000DM000,error-count rule,508,1
+ST4000DM000,error-count rule,510,0
+ST4000DM000,error-count rule,510,1
+ST4000DM000,error-count rule,510,1
+ST4000DM000,error-count rule,511,0
+ST4000DM000,error-count rule,513,0
+ST4000DM000,error-count rule,514,1
+ST4000DM000,error-count rule,515,0
+ST4000DM000,error-count rule,515,1
+ST4000DM000,error-count rule,515,1
+ST4000DM000,error-count rule,515,1
+ST4000DM000,error-count rule,515,1
+ST4000DM000,error-count rule,520,1
+ST4000DM000,error-count rule,521,0
+ST4000DM000,error-count rule,521,0
+ST4000DM000,error-count rule,521,0
+ST4000DM000,error-count rule,521,0
+ST4000DM000,error-count rule,522,1
+ST4000DM000,error-count rule,523,1
+ST4000DM000,error-count rule,523,1
+ST4000DM000,error-count rule,523,1
+ST4000DM000,error-count rule,523,1
+ST4000DM000,error-count rule,525,1
+ST4000DM000,error-count rule,525,1
+ST4000DM000,error-count rule,525,1
+ST4000DM000,error-count rule,527,0
+ST4000DM000,error-count rule,532,1
+ST4000DM000,error-count rule,539,1
+ST4000DM000,error-count rule,539,1
+ST4000DM000,error-count rule,539,1
+ST4000DM000,error-count rule,541,0
+ST4000DM000,error-count rule,542,1
+ST4000DM000,error-count rule,542,1
+ST4000DM000,error-count rule,542,1
+ST4000DM000,error-count rule,553,0
+ST4000DM000,error-count rule,553,0
+ST4000DM000,error-count rule,553,1
+ST4000DM000,error-count rule,554,0
+ST4000DM000,error-count rule,556,0
+ST4000DM000,error-count rule,556,1
+ST4000DM000,error-count rule,556,1
+ST4000DM000,error-count rule,556,1
+ST4000DM000,error-count rule,557,1
+ST4000DM000,error-count rule,557,1
+ST4000DM000,error-count rule,558,1
+ST4000DM000,error-count rule,558,1
+ST4000DM000,error-count rule,558,1
+ST4000DM000,error-count rule,560,0
+ST4000DM000,error-count rule,563,0
+ST4000DM000,error-count rule,563,1
+ST4000DM000,error-count rule,563,1
+ST4000DM000,error-count rule,564,0
+ST4000DM000,error-count rule,564,0
+ST4000DM000,error-count rule,564,0
+ST4000DM000,error-count rule,564,1
+ST4000DM000,error-count rule,564,1
+ST4000DM000,error-count rule,564,1
+ST4000DM000,error-count rule,564,1
+ST4000DM000,error-count rule,564,1
+ST4000DM000,error-count rule,565,1
+ST4000DM000,error-count rule,567,0
+ST4000DM000,error-count rule,570,0
+ST4000DM000,error-count rule,570,1
+ST4000DM000,error-count rule,570,1
+ST4000DM000,error-count rule,570,1
+ST4000DM000,error-count rule,571,1
+ST4000DM000,error-count rule,572,0
+ST4000DM000,error-count rule,572,0
+ST4000DM000,error-count rule,572,1
+ST4000DM000,error-count rule,572,1
+ST4000DM000,error-count rule,572,1
+ST4000DM000,error-count rule,574,1
+ST4000DM000,error-count rule,574,1
+ST4000DM000,error-count rule,574,1
+ST4000DM000,error-count rule,574,1
+ST4000DM000,error-count rule,577,0
+ST4000DM000,error-count rule,577,1
+ST4000DM000,error-count rule,577,1
+ST4000DM000,error-count rule,578,1
+ST4000DM000,error-count rule,581,0
+ST4000DM000,error-count rule,584,0
+ST4000DM000,error-count rule,584,0
+ST4000DM000,error-count rule,585,1
+ST4000DM000,error-count rule,586,0
+ST4000DM000,error-count rule,587,1
+ST4000DM000,error-count rule,590,0
+ST4000DM000,error-count rule,591,1
+ST4000DM000,error-count rule,592,1
+ST4000DM000,error-count rule,595,1
+ST4000DM000,error-count rule,596,0
+ST4000DM000,error-count rule,599,1
+ST4000DM000,error-count rule,599,1
+ST4000DM000,error-count rule,600,0
+ST4000DM000,error-count rule,600,1
+ST4000DM000,error-count rule,601,1
+ST4000DM000,error-count rule,601,1
+ST4000DM000,error-count rule,602,1
+ST4000DM000,error-count rule,602,1
+ST4000DM000,error-count rule,606,1
+ST4000DM000,error-count rule,607,0
+ST4000DM000,error-count rule,607,1
+ST4000DM000,error-count rule,608,1
+ST4000DM000,error-count rule,608,1
+ST4000DM000,error-count rule,608,1
+ST4000DM000,error-count rule,611,0
+ST4000DM000,error-count rule,611,0
+ST4000DM000,error-count rule,612,0
+ST4000DM000,error-count rule,612,1
+ST4000DM000,error-count rule,612,1
+ST4000DM000,error-count rule,613,1
+ST4000DM000,error-count rule,615,1
+ST4000DM000,error-count rule,616,1
+ST4000DM000,error-count rule,618,0
+ST4000DM000,error-count rule,618,0
+ST4000DM000,error-count rule,619,1
+ST4000DM000,error-count rule,620,1
+ST4000DM000,error-count rule,620,1
+ST4000DM000,error-count rule,620,1
+ST4000DM000,error-count rule,621,0
+ST4000DM000,error-count rule,622,1
+ST4000DM000,error-count rule,624,1
+ST4000DM000,error-count rule,625,0
+ST4000DM000,error-count rule,627,1
+ST4000DM000,error-count rule,627,1
+ST4000DM000,error-count rule,628,1
+ST4000DM000,error-count rule,629,0
+ST4000DM000,error-count rule,629,1
+ST4000DM000,error-count rule,630,0
+ST4000DM000,error-count rule,630,1
+ST4000DM000,error-count rule,633,1
+ST4000DM000,error-count rule,633,1
+ST4000DM000,error-count rule,633,1
+ST4000DM000,error-count rule,633,1
+ST4000DM000,error-count rule,633,1
+ST4000DM000,error-count rule,633,1
+ST4000DM000,error-count rule,640,1
+ST4000DM000,error-count rule,640,1
+ST4000DM000,error-count rule,640,1
+ST4000DM000,error-count rule,640,1
+ST4000DM000,error-count rule,642,0
+ST4000DM000,error-count rule,642,1
+ST4000DM000,error-count rule,643,1
+ST4000DM000,error-count rule,644,1
+ST4000DM000,error-count rule,644,1
+ST4000DM000,error-count rule,644,1
+ST4000DM000,error-count rule,647,0
+ST4000DM000,error-count rule,647,1
+ST4000DM000,error-count rule,648,1
+ST4000DM000,error-count rule,648,1
+ST4000DM000,error-count rule,649,0
+ST4000DM000,error-count rule,649,1
+ST4000DM000,error-count rule,649,1
+ST4000DM000,error-count rule,649,1
+ST4000DM000,error-count rule,649,1
+ST4000DM000,error-count rule,650,1
+ST4000DM000,error-count rule,650,1
+ST4000DM000,error-count rule,651,1
+ST4000DM000,error-count rule,651,1
+ST4000DM000,error-count rule,654,0
+ST4000DM000,error-count rule,654,1
+ST4000DM000,error-count rule,654,1
+ST4000DM000,error-count rule,654,1
+ST4000DM000,error-count rule,654,1
+ST4000DM000,error-count rule,654,1
+ST4000DM000,error-count rule,654,1
+ST4000DM000,error-count rule,654,1
+ST4000DM000,error-count rule,655,0
+ST4000DM000,error-count rule,656,1
+ST4000DM000,error-count rule,656,1
+ST4000DM000,error-count rule,657,1
+ST4000DM000,error-count rule,662,1
+ST4000DM000,error-count rule,663,1
+ST4000DM000,error-count rule,663,1
+ST4000DM000,error-count rule,664,1
+ST4000DM000,error-count rule,664,1
+ST4000DM000,error-count rule,664,1
+ST4000DM000,error-count rule,665,0
+ST4000DM000,error-count rule,668,0
+ST4000DM000,error-count rule,668,1
+ST4000DM000,error-count rule,668,1
+ST4000DM000,error-count rule,668,1
+ST4000DM000,error-count rule,668,1
+ST4000DM000,error-count rule,669,0
+ST4000DM000,error-count rule,669,1
+ST4000DM000,error-count rule,669,1
+ST4000DM000,error-count rule,670,1
+ST4000DM000,error-count rule,671,0
+ST4000DM000,error-count rule,671,0
+ST4000DM000,error-count rule,674,0
+ST4000DM000,error-count rule,675,1
+ST4000DM000,error-count rule,675,1
+ST4000DM000,error-count rule,675,1
+ST4000DM000,error-count rule,676,0
+ST4000DM000,error-count rule,676,0
+ST4000DM000,error-count rule,676,1
+ST4000DM000,error-count rule,677,1
+ST4000DM000,error-count rule,677,1
+ST4000DM000,error-count rule,677,1
+ST4000DM000,error-count rule,677,1
+ST4000DM000,error-count rule,679,0
+ST4000DM000,error-count rule,679,0
+ST4000DM000,error-count rule,679,0
+ST4000DM000,error-count rule,679,0
+ST4000DM000,error-count rule,682,1
+ST4000DM000,error-count rule,682,1
+ST4000DM000,error-count rule,683,0
+ST4000DM000,error-count rule,683,0
+ST4000DM000,error-count rule,683,0
+ST4000DM000,error-count rule,684,0
+ST4000DM000,error-count rule,684,0
+ST4000DM000,error-count rule,684,1
+ST4000DM000,error-count rule,684,1
+ST4000DM000,error-count rule,685,0
+ST4000DM000,error-count rule,685,0
+ST4000DM000,error-count rule,685,1
+ST4000DM000,error-count rule,686,0
+ST4000DM000,error-count rule,686,0
+ST4000DM000,error-count rule,686,1
+ST4000DM000,error-count rule,689,0
+ST4000DM000,error-count rule,690,0
+ST4000DM000,error-count rule,690,0
+ST4000DM000,error-count rule,690,1
+ST4000DM000,error-count rule,690,1
+ST4000DM000,error-count rule,691,1
+ST4000DM000,error-count rule,692,0
+ST4000DM000,error-count rule,692,0
+ST4000DM000,error-count rule,692,1
+ST4000DM000,error-count rule,693,0
+ST4000DM000,error-count rule,693,0
+ST4000DM000,error-count rule,693,1
+ST4000DM000,error-count rule,694,1
+ST4000DM000,error-count rule,697,1
+ST4000DM000,error-count rule,697,1
+ST4000DM000,error-count rule,698,0
+ST4000DM000,error-count rule,698,1
+ST4000DM000,error-count rule,699,0
+ST4000DM000,error-count rule,699,0
+ST4000DM000,error-count rule,699,0
+ST4000DM000,error-count rule,699,1
+ST4000DM000,error-count rule,699,1
+ST4000DM000,error-count rule,700,0
+ST4000DM000,error-count rule,700,1
+ST4000DM000,error-count rule,700,1
+ST4000DM000,error-count rule,700,1
+ST4000DM000,error-count rule,700,1
+ST4000DM000,error-count rule,700,1
+ST4000DM000,error-count rule,700,1
+ST4000DM000,error-count rule,703,0
+ST4000DM000,error-count rule,703,0
+ST4000DM000,error-count rule,703,0
+ST4000DM000,error-count rule,703,1
+ST4000DM000,error-count rule,703,1
+ST4000DM000,error-count rule,704,0
+ST4000DM000,error-count rule,704,0
+ST4000DM000,error-count rule,704,1
+ST4000DM000,error-count rule,704,1
+ST4000DM000,error-count rule,705,1
+ST4000DM000,error-count rule,705,1
+ST4000DM000,error-count rule,705,1
+ST4000DM000,error-count rule,705,1
+ST4000DM000,error-count rule,706,1
+ST4000DM000,error-count rule,706,1
+ST4000DM000,error-count rule,706,1
+ST4000DM000,error-count rule,707,1
+ST4000DM000,error-count rule,710,0
+ST4000DM000,error-count rule,710,1
+ST4000DM000,error-count rule,710,1
+ST4000DM000,error-count rule,712,0
+ST4000DM000,error-count rule,712,1
+ST4000DM000,error-count rule,713,0
+ST4000DM000,error-count rule,713,1
+ST4000DM000,error-count rule,713,1
+ST4000DM000,error-count rule,714,1
+ST4000DM000,error-count rule,716,0
+ST4000DM000,error-count rule,717,0
+ST4000DM000,error-count rule,717,1
+ST4000DM000,error-count rule,717,1
+ST4000DM000,error-count rule,718,0
+ST4000DM000,error-count rule,718,1
+ST4000DM000,error-count rule,718,1
+ST4000DM000,error-count rule,719,0
+ST4000DM000,error-count rule,720,0
+ST4000DM000,error-count rule,721,0
+ST4000DM000,error-count rule,721,0
+ST4000DM000,error-count rule,721,1
+ST4000DM000,error-count rule,721,1
+ST4000DM000,error-count rule,724,1
+ST4000DM000,error-count rule,725,1
+ST4000DM000,error-count rule,725,1
+ST4000DM000,error-count rule,726,1
+ST4000DM000,error-count rule,728,0
+ST4000DM000,error-count rule,728,0
+ST4000DM000,procedure,61,0
+ST4000DM000,procedure,62,0
+ST4000DM000,procedure,68,0
+ST4000DM000,procedure,68,1
+ST4000DM000,procedure,89,0
+ST4000DM000,procedure,94,0
+ST4000DM000,procedure,96,0
+ST4000DM000,procedure,96,0
+ST4000DM000,procedure,104,0
+ST4000DM000,procedure,109,0
+ST4000DM000,procedure,109,0
+ST4000DM000,procedure,111,0
+ST4000DM000,procedure,123,0
+ST4000DM000,procedure,124,0
+ST4000DM000,procedure,137,0
+ST4000DM000,procedure,138,0
+ST4000DM000,procedure,147,0
+ST4000DM000,procedure,147,1
+ST4000DM000,procedure,152,0
+ST4000DM000,procedure,152,1
+ST4000DM000,procedure,158,0
+ST4000DM000,procedure,158,0
+ST4000DM000,procedure,158,1
+ST4000DM000,procedure,160,0
+ST4000DM000,procedure,160,1
+ST4000DM000,procedure,167,1
+ST4000DM000,procedure,172,0
+ST4000DM000,procedure,172,0
+ST4000DM000,procedure,173,0
+ST4000DM000,procedure,174,0
+ST4000DM000,procedure,174,0
+ST4000DM000,procedure,185,1
+ST4000DM000,procedure,186,0
+ST4000DM000,procedure,188,0
+ST4000DM000,procedure,188,1
+ST4000DM000,procedure,188,1
+ST4000DM000,procedure,193,1
+ST4000DM000,procedure,193,1
+ST4000DM000,procedure,195,0
+ST4000DM000,procedure,198,0
+ST4000DM000,procedure,200,0
+ST4000DM000,procedure,200,1
+ST4000DM000,procedure,200,1
+ST4000DM000,procedure,200,1
+ST4000DM000,procedure,201,0
+ST4000DM000,procedure,203,1
+ST4000DM000,procedure,207,0
+ST4000DM000,procedure,207,1
+ST4000DM000,procedure,207,1
+ST4000DM000,procedure,214,0
+ST4000DM000,procedure,214,0
+ST4000DM000,procedure,214,0
+ST4000DM000,procedure,214,1
+ST4000DM000,procedure,214,1
+ST4000DM000,procedure,215,0
+ST4000DM000,procedure,215,0
+ST4000DM000,procedure,215,0
+ST4000DM000,procedure,215,1
+ST4000DM000,procedure,215,1
+ST4000DM000,procedure,217,0
+ST4000DM000,procedure,217,0
+ST4000DM000,procedure,228,0
+ST4000DM000,procedure,229,0
+ST4000DM000,procedure,229,0
+ST4000DM000,procedure,229,1
+ST4000DM000,procedure,229,1
+ST4000DM000,procedure,229,1
+ST4000DM000,procedure,237,0
+ST4000DM000,procedure,237,0
+ST4000DM000,procedure,238,0
+ST4000DM000,procedure,238,0
+ST4000DM000,procedure,243,0
+ST4000DM000,procedure,243,0
+ST4000DM000,procedure,243,0
+ST4000DM000,procedure,248,0
+ST4000DM000,procedure,250,1
+ST4000DM000,procedure,251,0
+ST4000DM000,procedure,251,1
+ST4000DM000,procedure,252,0
+ST4000DM000,procedure,253,0
+ST4000DM000,procedure,256,0
+ST4000DM000,procedure,256,1
+ST4000DM000,procedure,262,0
+ST4000DM000,procedure,262,0
+ST4000DM000,procedure,263,0
+ST4000DM000,procedure,264,1
+ST4000DM000,procedure,264,1
+ST4000DM000,procedure,266,0
+ST4000DM000,procedure,266,0
+ST4000DM000,procedure,269,0
+ST4000DM000,procedure,269,0
+ST4000DM000,procedure,272,0
+ST4000DM000,procedure,272,0
+ST4000DM000,procedure,273,0
+ST4000DM000,procedure,277,0
+ST4000DM000,procedure,277,0
+ST4000DM000,procedure,278,1
+ST4000DM000,procedure,279,0
+ST4000DM000,procedure,279,0
+ST4000DM000,procedure,280,1
+ST4000DM000,procedure,284,0
+ST4000DM000,procedure,284,0
+ST4000DM000,procedure,284,1
+ST4000DM000,procedure,285,0
+ST4000DM000,procedure,287,0
+ST4000DM000,procedure,292,0
+ST4000DM000,procedure,292,0
+ST4000DM000,procedure,292,0
+ST4000DM000,procedure,292,0
+ST4000DM000,procedure,294,1
+ST4000DM000,procedure,299,0
+ST4000DM000,procedure,300,1
+ST4000DM000,procedure,300,1
+ST4000DM000,procedure,300,1
+ST4000DM000,procedure,304,0
+ST4000DM000,procedure,307,0
+ST4000DM000,procedure,307,0
+ST4000DM000,procedure,307,1
+ST4000DM000,procedure,310,0
+ST4000DM000,procedure,310,0
+ST4000DM000,procedure,313,1
+ST4000DM000,procedure,318,1
+ST4000DM000,procedure,321,1
+ST4000DM000,procedure,321,1
+ST4000DM000,procedure,321,1
+ST4000DM000,procedure,324,0
+ST4000DM000,procedure,329,0
+ST4000DM000,procedure,335,0
+ST4000DM000,procedure,335,1
+ST4000DM000,procedure,335,1
+ST4000DM000,procedure,336,0
+ST4000DM000,procedure,336,0
+ST4000DM000,procedure,336,1
+ST4000DM000,procedure,336,1
+ST4000DM000,procedure,341,1
+ST4000DM000,procedure,346,0
+ST4000DM000,procedure,350,0
+ST4000DM000,procedure,354,1
+ST4000DM000,procedure,360,0
+ST4000DM000,procedure,361,1
+ST4000DM000,procedure,362,0
+ST4000DM000,procedure,368,0
+ST4000DM000,procedure,368,0
+ST4000DM000,procedure,383,1
+ST4000DM000,procedure,385,1
+ST4000DM000,procedure,388,0
+ST4000DM000,procedure,388,0
+ST4000DM000,procedure,390,1
+ST4000DM000,procedure,390,1
+ST4000DM000,procedure,391,0
+ST4000DM000,procedure,391,1
+ST4000DM000,procedure,392,1
+ST4000DM000,procedure,396,1
+ST4000DM000,procedure,397,1
+ST4000DM000,procedure,397,1
+ST4000DM000,procedure,397,1
+ST4000DM000,procedure,397,1
+ST4000DM000,procedure,404,0
+ST4000DM000,procedure,404,0
+ST4000DM000,procedure,406,1
+ST4000DM000,procedure,406,1
+ST4000DM000,procedure,411,0
+ST4000DM000,procedure,412,0
+ST4000DM000,procedure,415,0
+ST4000DM000,procedure,417,1
+ST4000DM000,procedure,418,1
+ST4000DM000,procedure,423,0
+ST4000DM000,procedure,423,0
+ST4000DM000,procedure,423,0
+ST4000DM000,procedure,423,0
+ST4000DM000,procedure,425,1
+ST4000DM000,procedure,426,0
+ST4000DM000,procedure,431,1
+ST4000DM000,procedure,432,0
+ST4000DM000,procedure,435,0
+ST4000DM000,procedure,437,1
+ST4000DM000,procedure,439,0
+ST4000DM000,procedure,440,0
+ST4000DM000,procedure,444,1
+ST4000DM000,procedure,444,1
+ST4000DM000,procedure,445,0
+ST4000DM000,procedure,446,0
+ST4000DM000,procedure,448,1
+ST4000DM000,procedure,451,1
+ST4000DM000,procedure,451,1
+ST4000DM000,procedure,453,0
+ST4000DM000,procedure,456,1
+ST4000DM000,procedure,457,0
+ST4000DM000,procedure,458,0
+ST4000DM000,procedure,458,1
+ST4000DM000,procedure,458,1
+ST4000DM000,procedure,460,1
+ST4000DM000,procedure,460,1
+ST4000DM000,procedure,465,1
+ST4000DM000,procedure,470,0
+ST4000DM000,procedure,472,0
+ST4000DM000,procedure,473,0
+ST4000DM000,procedure,476,0
+ST4000DM000,procedure,479,0
+ST4000DM000,procedure,479,1
+ST4000DM000,procedure,479,1
+ST4000DM000,procedure,479,1
+ST4000DM000,procedure,479,1
+ST4000DM000,procedure,479,1
+ST4000DM000,procedure,480,0
+ST4000DM000,procedure,480,0
+ST4000DM000,procedure,480,0
+ST4000DM000,procedure,482,0
+ST4000DM000,procedure,482,1
+ST4000DM000,procedure,482,1
+ST4000DM000,procedure,485,0
+ST4000DM000,procedure,486,0
+ST4000DM000,procedure,486,1
+ST4000DM000,procedure,488,0
+ST4000DM000,procedure,493,0
+ST4000DM000,procedure,494,0
+ST4000DM000,procedure,499,0
+ST4000DM000,procedure,499,0
+ST4000DM000,procedure,500,1
+ST4000DM000,procedure,500,1
+ST4000DM000,procedure,500,1
+ST4000DM000,procedure,502,1
+ST4000DM000,procedure,502,1
+ST4000DM000,procedure,502,1
+ST4000DM000,procedure,502,1
+ST4000DM000,procedure,504,0
+ST4000DM000,procedure,507,1
+ST4000DM000,procedure,507,1
+ST4000DM000,procedure,507,1
+ST4000DM000,procedure,507,1
+ST4000DM000,procedure,508,0
+ST4000DM000,procedure,508,0
+ST4000DM000,procedure,508,0
+ST4000DM000,procedure,508,1
+ST4000DM000,procedure,508,1
+ST4000DM000,procedure,508,1
+ST4000DM000,procedure,508,1
+ST4000DM000,procedure,510,0
+ST4000DM000,procedure,510,1
+ST4000DM000,procedure,510,1
+ST4000DM000,procedure,511,0
+ST4000DM000,procedure,513,0
+ST4000DM000,procedure,514,1
+ST4000DM000,procedure,515,0
+ST4000DM000,procedure,515,1
+ST4000DM000,procedure,515,1
+ST4000DM000,procedure,515,1
+ST4000DM000,procedure,515,1
+ST4000DM000,procedure,520,1
+ST4000DM000,procedure,521,0
+ST4000DM000,procedure,521,0
+ST4000DM000,procedure,521,0
+ST4000DM000,procedure,521,0
+ST4000DM000,procedure,522,1
+ST4000DM000,procedure,523,1
+ST4000DM000,procedure,523,1
+ST4000DM000,procedure,523,1
+ST4000DM000,procedure,523,1
+ST4000DM000,procedure,525,1
+ST4000DM000,procedure,525,1
+ST4000DM000,procedure,525,1
+ST4000DM000,procedure,527,0
+ST4000DM000,procedure,532,1
+ST4000DM000,procedure,539,1
+ST4000DM000,procedure,539,1
+ST4000DM000,procedure,539,1
+ST4000DM000,procedure,541,0
+ST4000DM000,procedure,542,1
+ST4000DM000,procedure,542,1
+ST4000DM000,procedure,542,1
+ST4000DM000,procedure,553,0
+ST4000DM000,procedure,553,0
+ST4000DM000,procedure,553,1
+ST4000DM000,procedure,554,0
+ST4000DM000,procedure,556,0
+ST4000DM000,procedure,556,0
+ST4000DM000,procedure,556,0
+ST4000DM000,procedure,556,0
+ST4000DM000,procedure,557,1
+ST4000DM000,procedure,557,1
+ST4000DM000,procedure,558,1
+ST4000DM000,procedure,558,1
+ST4000DM000,procedure,558,1
+ST4000DM000,procedure,560,0
+ST4000DM000,procedure,563,0
+ST4000DM000,procedure,563,0
+ST4000DM000,procedure,563,1
+ST4000DM000,procedure,564,0
+ST4000DM000,procedure,564,0
+ST4000DM000,procedure,564,0
+ST4000DM000,procedure,564,1
+ST4000DM000,procedure,564,1
+ST4000DM000,procedure,564,1
+ST4000DM000,procedure,564,1
+ST4000DM000,procedure,564,1
+ST4000DM000,procedure,565,1
+ST4000DM000,procedure,567,0
+ST4000DM000,procedure,570,0
+ST4000DM000,procedure,570,1
+ST4000DM000,procedure,570,1
+ST4000DM000,procedure,570,1
+ST4000DM000,procedure,571,0
+ST4000DM000,procedure,572,0
+ST4000DM000,procedure,572,0
+ST4000DM000,procedure,572,1
+ST4000DM000,procedure,572,1
+ST4000DM000,procedure,572,1
+ST4000DM000,procedure,574,1
+ST4000DM000,procedure,574,1
+ST4000DM000,procedure,574,1
+ST4000DM000,procedure,574,1
+ST4000DM000,procedure,577,0
+ST4000DM000,procedure,577,1
+ST4000DM000,procedure,577,1
+ST4000DM000,procedure,578,1
+ST4000DM000,procedure,581,0
+ST4000DM000,procedure,584,0
+ST4000DM000,procedure,584,0
+ST4000DM000,procedure,585,1
+ST4000DM000,procedure,586,0
+ST4000DM000,procedure,587,1
+ST4000DM000,procedure,590,0
+ST4000DM000,procedure,591,1
+ST4000DM000,procedure,592,1
+ST4000DM000,procedure,595,1
+ST4000DM000,procedure,596,0
+ST4000DM000,procedure,599,1
+ST4000DM000,procedure,599,1
+ST4000DM000,procedure,600,0
+ST4000DM000,procedure,600,1
+ST4000DM000,procedure,601,1
+ST4000DM000,procedure,601,1
+ST4000DM000,procedure,602,1
+ST4000DM000,procedure,602,1
+ST4000DM000,procedure,606,1
+ST4000DM000,procedure,607,0
+ST4000DM000,procedure,607,1
+ST4000DM000,procedure,608,1
+ST4000DM000,procedure,608,1
+ST4000DM000,procedure,608,1
+ST4000DM000,procedure,611,0
+ST4000DM000,procedure,611,0
+ST4000DM000,procedure,612,0
+ST4000DM000,procedure,612,1
+ST4000DM000,procedure,612,1
+ST4000DM000,procedure,613,1
+ST4000DM000,procedure,615,0
+ST4000DM000,procedure,616,1
+ST4000DM000,procedure,618,0
+ST4000DM000,procedure,618,0
+ST4000DM000,procedure,619,1
+ST4000DM000,procedure,620,1
+ST4000DM000,procedure,620,1
+ST4000DM000,procedure,620,1
+ST4000DM000,procedure,621,0
+ST4000DM000,procedure,622,1
+ST4000DM000,procedure,624,1
+ST4000DM000,procedure,625,0
+ST4000DM000,procedure,627,1
+ST4000DM000,procedure,627,1
+ST4000DM000,procedure,628,1
+ST4000DM000,procedure,629,0
+ST4000DM000,procedure,629,1
+ST4000DM000,procedure,630,0
+ST4000DM000,procedure,630,1
+ST4000DM000,procedure,633,1
+ST4000DM000,procedure,633,1
+ST4000DM000,procedure,633,1
+ST4000DM000,procedure,633,1
+ST4000DM000,procedure,633,1
+ST4000DM000,procedure,633,1
+ST4000DM000,procedure,640,1
+ST4000DM000,procedure,640,1
+ST4000DM000,procedure,640,1
+ST4000DM000,procedure,640,1
+ST4000DM000,procedure,642,0
+ST4000DM000,procedure,642,1
+ST4000DM000,procedure,643,1
+ST4000DM000,procedure,644,1
+ST4000DM000,procedure,644,1
+ST4000DM000,procedure,644,1
+ST4000DM000,procedure,647,0
+ST4000DM000,procedure,647,1
+ST4000DM000,procedure,648,1
+ST4000DM000,procedure,648,1
+ST4000DM000,procedure,649,0
+ST4000DM000,procedure,649,1
+ST4000DM000,procedure,649,1
+ST4000DM000,procedure,649,1
+ST4000DM000,procedure,649,1
+ST4000DM000,procedure,650,1
+ST4000DM000,procedure,650,1
+ST4000DM000,procedure,651,1
+ST4000DM000,procedure,651,1
+ST4000DM000,procedure,654,0
+ST4000DM000,procedure,654,1
+ST4000DM000,procedure,654,1
+ST4000DM000,procedure,654,1
+ST4000DM000,procedure,654,1
+ST4000DM000,procedure,654,1
+ST4000DM000,procedure,654,1
+ST4000DM000,procedure,654,1
+ST4000DM000,procedure,655,0
+ST4000DM000,procedure,656,0
+ST4000DM000,procedure,656,1
+ST4000DM000,procedure,657,1
+ST4000DM000,procedure,662,1
+ST4000DM000,procedure,663,0
+ST4000DM000,procedure,663,1
+ST4000DM000,procedure,664,0
+ST4000DM000,procedure,664,1
+ST4000DM000,procedure,664,1
+ST4000DM000,procedure,665,0
+ST4000DM000,procedure,668,0
+ST4000DM000,procedure,668,1
+ST4000DM000,procedure,668,1
+ST4000DM000,procedure,668,1
+ST4000DM000,procedure,668,1
+ST4000DM000,procedure,669,0
+ST4000DM000,procedure,669,1
+ST4000DM000,procedure,669,1
+ST4000DM000,procedure,670,1
+ST4000DM000,procedure,671,0
+ST4000DM000,procedure,671,0
+ST4000DM000,procedure,674,1
+ST4000DM000,procedure,675,1
+ST4000DM000,procedure,675,1
+ST4000DM000,procedure,675,1
+ST4000DM000,procedure,676,0
+ST4000DM000,procedure,676,0
+ST4000DM000,procedure,676,1
+ST4000DM000,procedure,677,0
+ST4000DM000,procedure,677,1
+ST4000DM000,procedure,677,1
+ST4000DM000,procedure,677,1
+ST4000DM000,procedure,679,0
+ST4000DM000,procedure,679,0
+ST4000DM000,procedure,679,0
+ST4000DM000,procedure,679,0
+ST4000DM000,procedure,682,0
+ST4000DM000,procedure,682,1
+ST4000DM000,procedure,683,0
+ST4000DM000,procedure,683,0
+ST4000DM000,procedure,683,0
+ST4000DM000,procedure,684,0
+ST4000DM000,procedure,684,0
+ST4000DM000,procedure,684,1
+ST4000DM000,procedure,684,1
+ST4000DM000,procedure,685,0
+ST4000DM000,procedure,685,1
+ST4000DM000,procedure,685,1
+ST4000DM000,procedure,686,0
+ST4000DM000,procedure,686,0
+ST4000DM000,procedure,686,0
+ST4000DM000,procedure,689,0
+ST4000DM000,procedure,690,0
+ST4000DM000,procedure,690,0
+ST4000DM000,procedure,690,0
+ST4000DM000,procedure,690,1
+ST4000DM000,procedure,691,1
+ST4000DM000,procedure,692,0
+ST4000DM000,procedure,692,0
+ST4000DM000,procedure,692,1
+ST4000DM000,procedure,693,0
+ST4000DM000,procedure,693,0
+ST4000DM000,procedure,693,1
+ST4000DM000,procedure,694,1
+ST4000DM000,procedure,697,1
+ST4000DM000,procedure,697,1
+ST4000DM000,procedure,698,0
+ST4000DM000,procedure,698,0
+ST4000DM000,procedure,699,0
+ST4000DM000,procedure,699,0
+ST4000DM000,procedure,699,0
+ST4000DM000,procedure,699,0
+ST4000DM000,procedure,699,1
+ST4000DM000,procedure,700,0
+ST4000DM000,procedure,700,1
+ST4000DM000,procedure,700,1
+ST4000DM000,procedure,700,1
+ST4000DM000,procedure,700,1
+ST4000DM000,procedure,700,1
+ST4000DM000,procedure,700,1
+ST4000DM000,procedure,703,0
+ST4000DM000,procedure,703,0
+ST4000DM000,procedure,703,0
+ST4000DM000,procedure,703,1
+ST4000DM000,procedure,703,1
+ST4000DM000,procedure,704,0
+ST4000DM000,procedure,704,0
+ST4000DM000,procedure,704,0
+ST4000DM000,procedure,704,1
+ST4000DM000,procedure,705,1
+ST4000DM000,procedure,705,1
+ST4000DM000,procedure,705,1
+ST4000DM000,procedure,705,1
+ST4000DM000,procedure,706,0
+ST4000DM000,procedure,706,1
+ST4000DM000,procedure,706,1
+ST4000DM000,procedure,707,1
+ST4000DM000,procedure,710,0
+ST4000DM000,procedure,710,1
+ST4000DM000,procedure,710,1
+ST4000DM000,procedure,712,0
+ST4000DM000,procedure,712,1
+ST4000DM000,procedure,713,0
+ST4000DM000,procedure,713,1
+ST4000DM000,procedure,713,1
+ST4000DM000,procedure,714,1
+ST4000DM000,procedure,716,0
+ST4000DM000,procedure,717,0
+ST4000DM000,procedure,717,1
+ST4000DM000,procedure,717,1
+ST4000DM000,procedure,718,0
+ST4000DM000,procedure,718,1
+ST4000DM000,procedure,718,1
+ST4000DM000,procedure,719,0
+ST4000DM000,procedure,720,0
+ST4000DM000,procedure,721,0
+ST4000DM000,procedure,721,0
+ST4000DM000,procedure,721,1
+ST4000DM000,procedure,721,1
+ST4000DM000,procedure,724,1
+ST4000DM000,procedure,725,1
+ST4000DM000,procedure,725,1
+ST4000DM000,procedure,726,1
+ST4000DM000,procedure,728,0
+ST4000DM000,procedure,728,0
+ST4000DM000,waits,61,0
+ST4000DM000,waits,62,0
+ST4000DM000,waits,68,0
+ST4000DM000,waits,68,0
+ST4000DM000,waits,89,0
+ST4000DM000,waits,94,0
+ST4000DM000,waits,96,0
+ST4000DM000,waits,96,0
+ST4000DM000,waits,104,0
+ST4000DM000,waits,109,0
+ST4000DM000,waits,109,0
+ST4000DM000,waits,111,0
+ST4000DM000,waits,123,0
+ST4000DM000,waits,124,0
+ST4000DM000,waits,137,0
+ST4000DM000,waits,138,0
+ST4000DM000,waits,147,0
+ST4000DM000,waits,147,0
+ST4000DM000,waits,152,0
+ST4000DM000,waits,152,0
+ST4000DM000,waits,158,0
+ST4000DM000,waits,158,0
+ST4000DM000,waits,158,0
+ST4000DM000,waits,160,0
+ST4000DM000,waits,160,0
+ST4000DM000,waits,167,0
+ST4000DM000,waits,172,0
+ST4000DM000,waits,172,0
+ST4000DM000,waits,173,0
+ST4000DM000,waits,174,0
+ST4000DM000,waits,174,0
+ST4000DM000,waits,185,0
+ST4000DM000,waits,186,0
+ST4000DM000,waits,188,0
+ST4000DM000,waits,188,0
+ST4000DM000,waits,188,0
+ST4000DM000,waits,193,1
+ST4000DM000,waits,193,1
+ST4000DM000,waits,195,0
+ST4000DM000,waits,198,0
+ST4000DM000,waits,200,0
+ST4000DM000,waits,200,1
+ST4000DM000,waits,200,1
+ST4000DM000,waits,200,1
+ST4000DM000,waits,201,0
+ST4000DM000,waits,203,1
+ST4000DM000,waits,207,0
+ST4000DM000,waits,207,1
+ST4000DM000,waits,207,1
+ST4000DM000,waits,214,0
+ST4000DM000,waits,214,0
+ST4000DM000,waits,214,0
+ST4000DM000,waits,214,1
+ST4000DM000,waits,214,1
+ST4000DM000,waits,215,0
+ST4000DM000,waits,215,0
+ST4000DM000,waits,215,0
+ST4000DM000,waits,215,1
+ST4000DM000,waits,215,1
+ST4000DM000,waits,217,0
+ST4000DM000,waits,217,0
+ST4000DM000,waits,228,0
+ST4000DM000,waits,229,0
+ST4000DM000,waits,229,0
+ST4000DM000,waits,229,1
+ST4000DM000,waits,229,1
+ST4000DM000,waits,229,1
+ST4000DM000,waits,237,0
+ST4000DM000,waits,237,0
+ST4000DM000,waits,238,0
+ST4000DM000,waits,238,0
+ST4000DM000,waits,243,0
+ST4000DM000,waits,243,0
+ST4000DM000,waits,243,0
+ST4000DM000,waits,248,0
+ST4000DM000,waits,250,1
+ST4000DM000,waits,251,0
+ST4000DM000,waits,251,1
+ST4000DM000,waits,252,0
+ST4000DM000,waits,253,0
+ST4000DM000,waits,256,0
+ST4000DM000,waits,256,1
+ST4000DM000,waits,262,0
+ST4000DM000,waits,262,0
+ST4000DM000,waits,263,0
+ST4000DM000,waits,264,1
+ST4000DM000,waits,264,1
+ST4000DM000,waits,266,0
+ST4000DM000,waits,266,0
+ST4000DM000,waits,269,0
+ST4000DM000,waits,269,0
+ST4000DM000,waits,272,0
+ST4000DM000,waits,272,0
+ST4000DM000,waits,273,0
+ST4000DM000,waits,277,0
+ST4000DM000,waits,277,0
+ST4000DM000,waits,278,1
+ST4000DM000,waits,279,0
+ST4000DM000,waits,279,0
+ST4000DM000,waits,280,1
+ST4000DM000,waits,284,0
+ST4000DM000,waits,284,0
+ST4000DM000,waits,284,1
+ST4000DM000,waits,285,0
+ST4000DM000,waits,287,0
+ST4000DM000,waits,292,0
+ST4000DM000,waits,292,0
+ST4000DM000,waits,292,0
+ST4000DM000,waits,292,0
+ST4000DM000,waits,294,1
+ST4000DM000,waits,299,0
+ST4000DM000,waits,300,1
+ST4000DM000,waits,300,1
+ST4000DM000,waits,300,1
+ST4000DM000,waits,304,0
+ST4000DM000,waits,307,0
+ST4000DM000,waits,307,0
+ST4000DM000,waits,307,1
+ST4000DM000,waits,310,0
+ST4000DM000,waits,310,0
+ST4000DM000,waits,313,1
+ST4000DM000,waits,318,1
+ST4000DM000,waits,321,1
+ST4000DM000,waits,321,1
+ST4000DM000,waits,321,1
+ST4000DM000,waits,324,0
+ST4000DM000,waits,329,0
+ST4000DM000,waits,335,0
+ST4000DM000,waits,335,1
+ST4000DM000,waits,335,1
+ST4000DM000,waits,336,0
+ST4000DM000,waits,336,0
+ST4000DM000,waits,336,1
+ST4000DM000,waits,336,1
+ST4000DM000,waits,341,1
+ST4000DM000,waits,346,0
+ST4000DM000,waits,350,0
+ST4000DM000,waits,354,1
+ST4000DM000,waits,360,0
+ST4000DM000,waits,361,1
+ST4000DM000,waits,362,0
+ST4000DM000,waits,368,0
+ST4000DM000,waits,368,0
+ST4000DM000,waits,383,1
+ST4000DM000,waits,385,1
+ST4000DM000,waits,388,0
+ST4000DM000,waits,388,0
+ST4000DM000,waits,390,1
+ST4000DM000,waits,390,1
+ST4000DM000,waits,391,0
+ST4000DM000,waits,391,1
+ST4000DM000,waits,392,1
+ST4000DM000,waits,396,1
+ST4000DM000,waits,397,1
+ST4000DM000,waits,397,1
+ST4000DM000,waits,397,1
+ST4000DM000,waits,397,1
+ST4000DM000,waits,404,0
+ST4000DM000,waits,404,0
+ST4000DM000,waits,406,1
+ST4000DM000,waits,406,1
+ST4000DM000,waits,411,0
+ST4000DM000,waits,412,0
+ST4000DM000,waits,415,0
+ST4000DM000,waits,417,1
+ST4000DM000,waits,418,1
+ST4000DM000,waits,423,0
+ST4000DM000,waits,423,0
+ST4000DM000,waits,423,0
+ST4000DM000,waits,423,0
+ST4000DM000,waits,425,1
+ST4000DM000,waits,426,0
+ST4000DM000,waits,431,1
+ST4000DM000,waits,432,0
+ST4000DM000,waits,435,0
+ST4000DM000,waits,437,1
+ST4000DM000,waits,439,0
+ST4000DM000,waits,440,0
+ST4000DM000,waits,444,1
+ST4000DM000,waits,444,1
+ST4000DM000,waits,445,0
+ST4000DM000,waits,446,0
+ST4000DM000,waits,448,1
+ST4000DM000,waits,451,1
+ST4000DM000,waits,451,1
+ST4000DM000,waits,453,0
+ST4000DM000,waits,456,1
+ST4000DM000,waits,457,0
+ST4000DM000,waits,458,0
+ST4000DM000,waits,458,1
+ST4000DM000,waits,458,1
+ST4000DM000,waits,460,1
+ST4000DM000,waits,460,1
+ST4000DM000,waits,465,1
+ST4000DM000,waits,470,0
+ST4000DM000,waits,472,0
+ST4000DM000,waits,473,0
+ST4000DM000,waits,476,0
+ST4000DM000,waits,479,0
+ST4000DM000,waits,479,1
+ST4000DM000,waits,479,1
+ST4000DM000,waits,479,1
+ST4000DM000,waits,479,1
+ST4000DM000,waits,479,1
+ST4000DM000,waits,480,0
+ST4000DM000,waits,480,0
+ST4000DM000,waits,480,0
+ST4000DM000,waits,482,0
+ST4000DM000,waits,482,1
+ST4000DM000,waits,482,1
+ST4000DM000,waits,485,0
+ST4000DM000,waits,486,0
+ST4000DM000,waits,486,1
+ST4000DM000,waits,488,0
+ST4000DM000,waits,493,0
+ST4000DM000,waits,494,0
+ST4000DM000,waits,499,0
+ST4000DM000,waits,499,0
+ST4000DM000,waits,500,0
+ST4000DM000,waits,500,1
+ST4000DM000,waits,500,1
+ST4000DM000,waits,502,1
+ST4000DM000,waits,502,1
+ST4000DM000,waits,502,1
+ST4000DM000,waits,502,1
+ST4000DM000,waits,504,0
+ST4000DM000,waits,507,0
+ST4000DM000,waits,507,1
+ST4000DM000,waits,507,1
+ST4000DM000,waits,507,1
+ST4000DM000,waits,508,0
+ST4000DM000,waits,508,0
+ST4000DM000,waits,508,0
+ST4000DM000,waits,508,1
+ST4000DM000,waits,508,1
+ST4000DM000,waits,508,1
+ST4000DM000,waits,508,1
+ST4000DM000,waits,510,0
+ST4000DM000,waits,510,1
+ST4000DM000,waits,510,1
+ST4000DM000,waits,511,0
+ST4000DM000,waits,513,0
+ST4000DM000,waits,514,1
+ST4000DM000,waits,515,0
+ST4000DM000,waits,515,0
+ST4000DM000,waits,515,1
+ST4000DM000,waits,515,1
+ST4000DM000,waits,515,1
+ST4000DM000,waits,520,1
+ST4000DM000,waits,521,0
+ST4000DM000,waits,521,0
+ST4000DM000,waits,521,0
+ST4000DM000,waits,521,0
+ST4000DM000,waits,522,1
+ST4000DM000,waits,523,1
+ST4000DM000,waits,523,1
+ST4000DM000,waits,523,1
+ST4000DM000,waits,523,1
+ST4000DM000,waits,525,1
+ST4000DM000,waits,525,1
+ST4000DM000,waits,525,1
+ST4000DM000,waits,527,0
+ST4000DM000,waits,532,1
+ST4000DM000,waits,539,1
+ST4000DM000,waits,539,1
+ST4000DM000,waits,539,1
+ST4000DM000,waits,541,0
+ST4000DM000,waits,542,0
+ST4000DM000,waits,542,1
+ST4000DM000,waits,542,1
+ST4000DM000,waits,553,0
+ST4000DM000,waits,553,0
+ST4000DM000,waits,553,0
+ST4000DM000,waits,554,0
+ST4000DM000,waits,556,0
+ST4000DM000,waits,556,0
+ST4000DM000,waits,556,0
+ST4000DM000,waits,556,0
+ST4000DM000,waits,557,1
+ST4000DM000,waits,557,1
+ST4000DM000,waits,558,0
+ST4000DM000,waits,558,1
+ST4000DM000,waits,558,1
+ST4000DM000,waits,560,0
+ST4000DM000,waits,563,0
+ST4000DM000,waits,563,0
+ST4000DM000,waits,563,1
+ST4000DM000,waits,564,0
+ST4000DM000,waits,564,0
+ST4000DM000,waits,564,0
+ST4000DM000,waits,564,0
+ST4000DM000,waits,564,1
+ST4000DM000,waits,564,1
+ST4000DM000,waits,564,1
+ST4000DM000,waits,564,1
+ST4000DM000,waits,565,1
+ST4000DM000,waits,567,0
+ST4000DM000,waits,570,0
+ST4000DM000,waits,570,0
+ST4000DM000,waits,570,1
+ST4000DM000,waits,570,1
+ST4000DM000,waits,571,0
+ST4000DM000,waits,572,0
+ST4000DM000,waits,572,0
+ST4000DM000,waits,572,1
+ST4000DM000,waits,572,1
+ST4000DM000,waits,572,1
+ST4000DM000,waits,574,0
+ST4000DM000,waits,574,1
+ST4000DM000,waits,574,1
+ST4000DM000,waits,574,1
+ST4000DM000,waits,577,0
+ST4000DM000,waits,577,0
+ST4000DM000,waits,577,1
+ST4000DM000,waits,578,1
+ST4000DM000,waits,581,0
+ST4000DM000,waits,584,0
+ST4000DM000,waits,584,0
+ST4000DM000,waits,585,1
+ST4000DM000,waits,586,0
+ST4000DM000,waits,587,1
+ST4000DM000,waits,590,0
+ST4000DM000,waits,591,1
+ST4000DM000,waits,592,1
+ST4000DM000,waits,595,1
+ST4000DM000,waits,596,0
+ST4000DM000,waits,599,1
+ST4000DM000,waits,599,1
+ST4000DM000,waits,600,0
+ST4000DM000,waits,600,1
+ST4000DM000,waits,601,1
+ST4000DM000,waits,601,1
+ST4000DM000,waits,602,1
+ST4000DM000,waits,602,1
+ST4000DM000,waits,606,1
+ST4000DM000,waits,607,0
+ST4000DM000,waits,607,1
+ST4000DM000,waits,608,1
+ST4000DM000,waits,608,1
+ST4000DM000,waits,608,1
+ST4000DM000,waits,611,0
+ST4000DM000,waits,611,0
+ST4000DM000,waits,612,0
+ST4000DM000,waits,612,1
+ST4000DM000,waits,612,1
+ST4000DM000,waits,613,1
+ST4000DM000,waits,615,0
+ST4000DM000,waits,616,0
+ST4000DM000,waits,618,0
+ST4000DM000,waits,618,0
+ST4000DM000,waits,619,1
+ST4000DM000,waits,620,1
+ST4000DM000,waits,620,1
+ST4000DM000,waits,620,1
+ST4000DM000,waits,621,0
+ST4000DM000,waits,622,1
+ST4000DM000,waits,624,1
+ST4000DM000,waits,625,0
+ST4000DM000,waits,627,1
+ST4000DM000,waits,627,1
+ST4000DM000,waits,628,1
+ST4000DM000,waits,629,0
+ST4000DM000,waits,629,0
+ST4000DM000,waits,630,0
+ST4000DM000,waits,630,1
+ST4000DM000,waits,633,0
+ST4000DM000,waits,633,0
+ST4000DM000,waits,633,0
+ST4000DM000,waits,633,1
+ST4000DM000,waits,633,1
+ST4000DM000,waits,633,1
+ST4000DM000,waits,640,1
+ST4000DM000,waits,640,1
+ST4000DM000,waits,640,1
+ST4000DM000,waits,640,1
+ST4000DM000,waits,642,0
+ST4000DM000,waits,642,1
+ST4000DM000,waits,643,1
+ST4000DM000,waits,644,0
+ST4000DM000,waits,644,1
+ST4000DM000,waits,644,1
+ST4000DM000,waits,647,0
+ST4000DM000,waits,647,1
+ST4000DM000,waits,648,1
+ST4000DM000,waits,648,1
+ST4000DM000,waits,649,0
+ST4000DM000,waits,649,1
+ST4000DM000,waits,649,1
+ST4000DM000,waits,649,1
+ST4000DM000,waits,649,1
+ST4000DM000,waits,650,1
+ST4000DM000,waits,650,1
+ST4000DM000,waits,651,0
+ST4000DM000,waits,651,1
+ST4000DM000,waits,654,0
+ST4000DM000,waits,654,0
+ST4000DM000,waits,654,0
+ST4000DM000,waits,654,1
+ST4000DM000,waits,654,1
+ST4000DM000,waits,654,1
+ST4000DM000,waits,654,1
+ST4000DM000,waits,654,1
+ST4000DM000,waits,655,0
+ST4000DM000,waits,656,0
+ST4000DM000,waits,656,1
+ST4000DM000,waits,657,1
+ST4000DM000,waits,662,1
+ST4000DM000,waits,663,0
+ST4000DM000,waits,663,1
+ST4000DM000,waits,664,0
+ST4000DM000,waits,664,1
+ST4000DM000,waits,664,1
+ST4000DM000,waits,665,0
+ST4000DM000,waits,668,0
+ST4000DM000,waits,668,0
+ST4000DM000,waits,668,0
+ST4000DM000,waits,668,1
+ST4000DM000,waits,668,1
+ST4000DM000,waits,669,0
+ST4000DM000,waits,669,1
+ST4000DM000,waits,669,1
+ST4000DM000,waits,670,1
+ST4000DM000,waits,671,0
+ST4000DM000,waits,671,0
+ST4000DM000,waits,674,0
+ST4000DM000,waits,675,0
+ST4000DM000,waits,675,0
+ST4000DM000,waits,675,1
+ST4000DM000,waits,676,0
+ST4000DM000,waits,676,0
+ST4000DM000,waits,676,1
+ST4000DM000,waits,677,0
+ST4000DM000,waits,677,0
+ST4000DM000,waits,677,1
+ST4000DM000,waits,677,1
+ST4000DM000,waits,679,0
+ST4000DM000,waits,679,0
+ST4000DM000,waits,679,0
+ST4000DM000,waits,679,0
+ST4000DM000,waits,682,0
+ST4000DM000,waits,682,0
+ST4000DM000,waits,683,0
+ST4000DM000,waits,683,0
+ST4000DM000,waits,683,0
+ST4000DM000,waits,684,0
+ST4000DM000,waits,684,0
+ST4000DM000,waits,684,1
+ST4000DM000,waits,684,1
+ST4000DM000,waits,685,0
+ST4000DM000,waits,685,0
+ST4000DM000,waits,685,1
+ST4000DM000,waits,686,0
+ST4000DM000,waits,686,0
+ST4000DM000,waits,686,0
+ST4000DM000,waits,689,0
+ST4000DM000,waits,690,0
+ST4000DM000,waits,690,0
+ST4000DM000,waits,690,0
+ST4000DM000,waits,690,1
+ST4000DM000,waits,691,1
+ST4000DM000,waits,692,0
+ST4000DM000,waits,692,0
+ST4000DM000,waits,692,1
+ST4000DM000,waits,693,0
+ST4000DM000,waits,693,0
+ST4000DM000,waits,693,1
+ST4000DM000,waits,694,1
+ST4000DM000,waits,697,0
+ST4000DM000,waits,697,1
+ST4000DM000,waits,698,0
+ST4000DM000,waits,698,0
+ST4000DM000,waits,699,0
+ST4000DM000,waits,699,0
+ST4000DM000,waits,699,0
+ST4000DM000,waits,699,0
+ST4000DM000,waits,699,1
+ST4000DM000,waits,700,0
+ST4000DM000,waits,700,1
+ST4000DM000,waits,700,1
+ST4000DM000,waits,700,1
+ST4000DM000,waits,700,1
+ST4000DM000,waits,700,1
+ST4000DM000,waits,700,1
+ST4000DM000,waits,703,0
+ST4000DM000,waits,703,0
+ST4000DM000,waits,703,0
+ST4000DM000,waits,703,1
+ST4000DM000,waits,703,1
+ST4000DM000,waits,704,0
+ST4000DM000,waits,704,0
+ST4000DM000,waits,704,0
+ST4000DM000,waits,704,1
+ST4000DM000,waits,705,1
+ST4000DM000,waits,705,1
+ST4000DM000,waits,705,1
+ST4000DM000,waits,705,1
+ST4000DM000,waits,706,0
+ST4000DM000,waits,706,0
+ST4000DM000,waits,706,1
+ST4000DM000,waits,707,1
+ST4000DM000,waits,710,0
+ST4000DM000,waits,710,1
+ST4000DM000,waits,710,1
+ST4000DM000,waits,712,0
+ST4000DM000,waits,712,0
+ST4000DM000,waits,713,0
+ST4000DM000,waits,713,0
+ST4000DM000,waits,713,1
+ST4000DM000,waits,714,1
+ST4000DM000,waits,716,0
+ST4000DM000,waits,717,0
+ST4000DM000,waits,717,1
+ST4000DM000,waits,717,1
+ST4000DM000,waits,718,0
+ST4000DM000,waits,718,1
+ST4000DM000,waits,718,1
+ST4000DM000,waits,719,0
+ST4000DM000,waits,720,0
+ST4000DM000,waits,721,0
+ST4000DM000,waits,721,0
+ST4000DM000,waits,721,1
+ST4000DM000,waits,721,1
+ST4000DM000,waits,724,1
+ST4000DM000,waits,725,1
+ST4000DM000,waits,725,1
+ST4000DM000,waits,726,1
+ST4000DM000,waits,728,0
+ST4000DM000,waits,728,0
+WUH722222ALE6L4,borrowed limit,11,1
+WUH722222ALE6L4,borrowed limit,22,0
+WUH722222ALE6L4,borrowed limit,101,1
+WUH722222ALE6L4,borrowed limit,104,1
+WUH722222ALE6L4,borrowed limit,115,1
+WUH722222ALE6L4,borrowed limit,116,1
+WUH722222ALE6L4,borrowed limit,135,1
+WUH722222ALE6L4,borrowed limit,159,1
+WUH722222ALE6L4,borrowed limit,161,0
+WUH722222ALE6L4,borrowed limit,184,1
+WUH722222ALE6L4,borrowed limit,187,1
+WUH722222ALE6L4,borrowed limit,189,1
+WUH722222ALE6L4,borrowed limit,192,0
+WUH722222ALE6L4,borrowed limit,194,1
+WUH722222ALE6L4,borrowed limit,195,1
+WUH722222ALE6L4,borrowed limit,196,0
+WUH722222ALE6L4,borrowed limit,196,1
+WUH722222ALE6L4,borrowed limit,202,0
+WUH722222ALE6L4,borrowed limit,205,1
+WUH722222ALE6L4,borrowed limit,209,1
+WUH722222ALE6L4,borrowed limit,212,0
+WUH722222ALE6L4,borrowed limit,213,1
+WUH722222ALE6L4,borrowed limit,215,1
+WUH722222ALE6L4,borrowed limit,221,0
+WUH722222ALE6L4,borrowed limit,223,1
+WUH722222ALE6L4,borrowed limit,225,1
+WUH722222ALE6L4,borrowed limit,235,1
+WUH722222ALE6L4,borrowed limit,240,1
+WUH722222ALE6L4,borrowed limit,247,1
+WUH722222ALE6L4,borrowed limit,247,1
+WUH722222ALE6L4,borrowed limit,247,1
+WUH722222ALE6L4,borrowed limit,248,1
+WUH722222ALE6L4,borrowed limit,250,1
+WUH722222ALE6L4,borrowed limit,254,1
+WUH722222ALE6L4,borrowed limit,257,1
+WUH722222ALE6L4,borrowed limit,261,1
+WUH722222ALE6L4,borrowed limit,265,1
+WUH722222ALE6L4,borrowed limit,265,1
+WUH722222ALE6L4,borrowed limit,268,0
+WUH722222ALE6L4,borrowed limit,269,1
+WUH722222ALE6L4,borrowed limit,270,1
+WUH722222ALE6L4,borrowed limit,273,0
+WUH722222ALE6L4,borrowed limit,275,1
+WUH722222ALE6L4,borrowed limit,275,1
+WUH722222ALE6L4,borrowed limit,289,1
+WUH722222ALE6L4,borrowed limit,292,1
+WUH722222ALE6L4,borrowed limit,292,1
+WUH722222ALE6L4,borrowed limit,293,0
+WUH722222ALE6L4,borrowed limit,293,1
+WUH722222ALE6L4,borrowed limit,294,0
+WUH722222ALE6L4,borrowed limit,298,0
+WUH722222ALE6L4,borrowed limit,299,1
+WUH722222ALE6L4,borrowed limit,300,0
+WUH722222ALE6L4,borrowed limit,303,1
+WUH722222ALE6L4,borrowed limit,304,0
+WUH722222ALE6L4,borrowed limit,304,1
+WUH722222ALE6L4,borrowed limit,305,1
+WUH722222ALE6L4,borrowed limit,310,1
+WUH722222ALE6L4,borrowed limit,311,1
+WUH722222ALE6L4,borrowed limit,312,0
+WUH722222ALE6L4,borrowed limit,312,1
+WUH722222ALE6L4,borrowed limit,317,1
+WUH722222ALE6L4,borrowed limit,321,1
+WUH722222ALE6L4,borrowed limit,322,0
+WUH722222ALE6L4,borrowed limit,323,1
+WUH722222ALE6L4,borrowed limit,324,1
+WUH722222ALE6L4,borrowed limit,324,1
+WUH722222ALE6L4,borrowed limit,324,1
+WUH722222ALE6L4,borrowed limit,324,1
+WUH722222ALE6L4,borrowed limit,325,0
+WUH722222ALE6L4,borrowed limit,333,1
+WUH722222ALE6L4,borrowed limit,335,0
+WUH722222ALE6L4,borrowed limit,335,1
+WUH722222ALE6L4,borrowed limit,335,1
+WUH722222ALE6L4,borrowed limit,335,1
+WUH722222ALE6L4,borrowed limit,340,1
+WUH722222ALE6L4,borrowed limit,343,0
+WUH722222ALE6L4,borrowed limit,345,0
+WUH722222ALE6L4,borrowed limit,345,1
+WUH722222ALE6L4,borrowed limit,345,1
+WUH722222ALE6L4,borrowed limit,345,1
+WUH722222ALE6L4,borrowed limit,348,1
+WUH722222ALE6L4,borrowed limit,353,0
+WUH722222ALE6L4,borrowed limit,353,0
+WUH722222ALE6L4,borrowed limit,353,1
+WUH722222ALE6L4,borrowed limit,353,1
+WUH722222ALE6L4,borrowed limit,353,1
+WUH722222ALE6L4,borrowed limit,356,0
+WUH722222ALE6L4,borrowed limit,359,1
+WUH722222ALE6L4,borrowed limit,360,1
+WUH722222ALE6L4,borrowed limit,362,1
+WUH722222ALE6L4,borrowed limit,365,1
+WUH722222ALE6L4,borrowed limit,373,1
+WUH722222ALE6L4,borrowed limit,373,1
+WUH722222ALE6L4,borrowed limit,377,1
+WUH722222ALE6L4,borrowed limit,378,1
+WUH722222ALE6L4,borrowed limit,381,0
+WUH722222ALE6L4,borrowed limit,383,0
+WUH722222ALE6L4,borrowed limit,392,0
+WUH722222ALE6L4,borrowed limit,402,0
+WUH722222ALE6L4,borrowed limit,403,0
+WUH722222ALE6L4,borrowed limit,404,0
+WUH722222ALE6L4,borrowed limit,404,1
+WUH722222ALE6L4,borrowed limit,404,1
+WUH722222ALE6L4,borrowed limit,408,0
+WUH722222ALE6L4,borrowed limit,408,1
+WUH722222ALE6L4,borrowed limit,409,1
+WUH722222ALE6L4,borrowed limit,410,1
+WUH722222ALE6L4,borrowed limit,411,1
+WUH722222ALE6L4,borrowed limit,416,1
+WUH722222ALE6L4,borrowed limit,419,0
+WUH722222ALE6L4,borrowed limit,420,0
+WUH722222ALE6L4,borrowed limit,420,1
+WUH722222ALE6L4,borrowed limit,422,0
+WUH722222ALE6L4,borrowed limit,423,1
+WUH722222ALE6L4,borrowed limit,423,1
+WUH722222ALE6L4,borrowed limit,424,1
+WUH722222ALE6L4,borrowed limit,425,0
+WUH722222ALE6L4,borrowed limit,426,0
+WUH722222ALE6L4,borrowed limit,427,0
+WUH722222ALE6L4,borrowed limit,427,0
+WUH722222ALE6L4,borrowed limit,431,1
+WUH722222ALE6L4,borrowed limit,432,1
+WUH722222ALE6L4,borrowed limit,433,1
+WUH722222ALE6L4,borrowed limit,434,1
+WUH722222ALE6L4,borrowed limit,436,1
+WUH722222ALE6L4,borrowed limit,436,1
+WUH722222ALE6L4,borrowed limit,438,0
+WUH722222ALE6L4,borrowed limit,439,0
+WUH722222ALE6L4,borrowed limit,440,0
+WUH722222ALE6L4,borrowed limit,440,1
+WUH722222ALE6L4,borrowed limit,441,1
+WUH722222ALE6L4,borrowed limit,444,1
+WUH722222ALE6L4,borrowed limit,444,1
+WUH722222ALE6L4,borrowed limit,445,1
+WUH722222ALE6L4,borrowed limit,450,0
+WUH722222ALE6L4,borrowed limit,450,1
+WUH722222ALE6L4,borrowed limit,450,1
+WUH722222ALE6L4,borrowed limit,450,1
+WUH722222ALE6L4,borrowed limit,460,0
+WUH722222ALE6L4,borrowed limit,463,1
+WUH722222ALE6L4,borrowed limit,464,0
+WUH722222ALE6L4,borrowed limit,464,1
+WUH722222ALE6L4,borrowed limit,465,0
+WUH722222ALE6L4,borrowed limit,465,1
+WUH722222ALE6L4,borrowed limit,465,1
+WUH722222ALE6L4,borrowed limit,466,1
+WUH722222ALE6L4,borrowed limit,467,1
+WUH722222ALE6L4,borrowed limit,467,1
+WUH722222ALE6L4,borrowed limit,467,1
+WUH722222ALE6L4,borrowed limit,468,1
+WUH722222ALE6L4,borrowed limit,469,0
+WUH722222ALE6L4,borrowed limit,469,1
+WUH722222ALE6L4,borrowed limit,472,1
+WUH722222ALE6L4,borrowed limit,472,1
+WUH722222ALE6L4,borrowed limit,473,1
+WUH722222ALE6L4,borrowed limit,476,0
+WUH722222ALE6L4,borrowed limit,478,1
+WUH722222ALE6L4,borrowed limit,478,1
+WUH722222ALE6L4,borrowed limit,478,1
+WUH722222ALE6L4,borrowed limit,479,1
+WUH722222ALE6L4,borrowed limit,480,1
+WUH722222ALE6L4,borrowed limit,480,1
+WUH722222ALE6L4,borrowed limit,480,1
+WUH722222ALE6L4,borrowed limit,482,0
+WUH722222ALE6L4,borrowed limit,482,1
+WUH722222ALE6L4,borrowed limit,487,1
+WUH722222ALE6L4,borrowed limit,488,0
+WUH722222ALE6L4,borrowed limit,489,0
+WUH722222ALE6L4,borrowed limit,493,0
+WUH722222ALE6L4,borrowed limit,494,1
+WUH722222ALE6L4,borrowed limit,494,1
+WUH722222ALE6L4,borrowed limit,510,0
+WUH722222ALE6L4,borrowed limit,511,0
+WUH722222ALE6L4,borrowed limit,511,1
+WUH722222ALE6L4,borrowed limit,512,0
+WUH722222ALE6L4,borrowed limit,513,1
+WUH722222ALE6L4,borrowed limit,514,1
+WUH722222ALE6L4,borrowed limit,515,1
+WUH722222ALE6L4,borrowed limit,516,0
+WUH722222ALE6L4,borrowed limit,517,1
+WUH722222ALE6L4,borrowed limit,524,1
+WUH722222ALE6L4,borrowed limit,525,0
+WUH722222ALE6L4,borrowed limit,525,1
+WUH722222ALE6L4,borrowed limit,525,1
+WUH722222ALE6L4,borrowed limit,529,1
+WUH722222ALE6L4,borrowed limit,532,1
+WUH722222ALE6L4,borrowed limit,534,1
+WUH722222ALE6L4,borrowed limit,535,0
+WUH722222ALE6L4,borrowed limit,535,1
+WUH722222ALE6L4,borrowed limit,536,1
+WUH722222ALE6L4,borrowed limit,538,1
+WUH722222ALE6L4,borrowed limit,541,1
+WUH722222ALE6L4,borrowed limit,545,0
+WUH722222ALE6L4,borrowed limit,548,1
+WUH722222ALE6L4,borrowed limit,549,0
+WUH722222ALE6L4,borrowed limit,549,1
+WUH722222ALE6L4,borrowed limit,551,1
+WUH722222ALE6L4,borrowed limit,552,1
+WUH722222ALE6L4,borrowed limit,552,1
+WUH722222ALE6L4,borrowed limit,553,1
+WUH722222ALE6L4,borrowed limit,553,1
+WUH722222ALE6L4,borrowed limit,553,1
+WUH722222ALE6L4,borrowed limit,556,0
+WUH722222ALE6L4,borrowed limit,557,1
+WUH722222ALE6L4,borrowed limit,558,1
+WUH722222ALE6L4,borrowed limit,566,1
+WUH722222ALE6L4,borrowed limit,577,1
+WUH722222ALE6L4,borrowed limit,577,1
+WUH722222ALE6L4,borrowed limit,581,0
+WUH722222ALE6L4,borrowed limit,582,0
+WUH722222ALE6L4,borrowed limit,584,1
+WUH722222ALE6L4,borrowed limit,586,1
+WUH722222ALE6L4,borrowed limit,587,0
+WUH722222ALE6L4,borrowed limit,588,0
+WUH722222ALE6L4,borrowed limit,588,1
+WUH722222ALE6L4,borrowed limit,589,1
+WUH722222ALE6L4,borrowed limit,591,1
+WUH722222ALE6L4,borrowed limit,591,1
+WUH722222ALE6L4,borrowed limit,593,1
+WUH722222ALE6L4,borrowed limit,594,0
+WUH722222ALE6L4,borrowed limit,594,0
+WUH722222ALE6L4,borrowed limit,596,0
+WUH722222ALE6L4,borrowed limit,597,0
+WUH722222ALE6L4,borrowed limit,600,1
+WUH722222ALE6L4,borrowed limit,602,0
+WUH722222ALE6L4,borrowed limit,604,1
+WUH722222ALE6L4,borrowed limit,606,1
+WUH722222ALE6L4,borrowed limit,609,0
+WUH722222ALE6L4,borrowed limit,611,1
+WUH722222ALE6L4,borrowed limit,618,1
+WUH722222ALE6L4,borrowed limit,619,1
+WUH722222ALE6L4,borrowed limit,622,1
+WUH722222ALE6L4,borrowed limit,623,1
+WUH722222ALE6L4,borrowed limit,623,1
+WUH722222ALE6L4,borrowed limit,628,1
+WUH722222ALE6L4,borrowed limit,629,0
+WUH722222ALE6L4,borrowed limit,634,0
+WUH722222ALE6L4,borrowed limit,634,1
+WUH722222ALE6L4,borrowed limit,636,1
+WUH722222ALE6L4,borrowed limit,639,1
+WUH722222ALE6L4,borrowed limit,643,0
+WUH722222ALE6L4,borrowed limit,643,1
+WUH722222ALE6L4,borrowed limit,644,0
+WUH722222ALE6L4,borrowed limit,651,0
+WUH722222ALE6L4,borrowed limit,657,0
+WUH722222ALE6L4,borrowed limit,657,0
+WUH722222ALE6L4,borrowed limit,657,0
+WUH722222ALE6L4,borrowed limit,657,1
+WUH722222ALE6L4,borrowed limit,662,1
+WUH722222ALE6L4,borrowed limit,663,1
+WUH722222ALE6L4,borrowed limit,664,0
+WUH722222ALE6L4,borrowed limit,664,1
+WUH722222ALE6L4,borrowed limit,664,1
+WUH722222ALE6L4,borrowed limit,665,0
+WUH722222ALE6L4,borrowed limit,665,1
+WUH722222ALE6L4,borrowed limit,665,1
+WUH722222ALE6L4,borrowed limit,665,1
+WUH722222ALE6L4,borrowed limit,665,1
+WUH722222ALE6L4,borrowed limit,668,0
+WUH722222ALE6L4,borrowed limit,668,1
+WUH722222ALE6L4,borrowed limit,671,0
+WUH722222ALE6L4,borrowed limit,671,1
+WUH722222ALE6L4,borrowed limit,674,0
+WUH722222ALE6L4,borrowed limit,674,1
+WUH722222ALE6L4,borrowed limit,679,0
+WUH722222ALE6L4,borrowed limit,679,1
+WUH722222ALE6L4,borrowed limit,682,1
+WUH722222ALE6L4,borrowed limit,684,1
+WUH722222ALE6L4,borrowed limit,684,1
+WUH722222ALE6L4,borrowed limit,687,1
+WUH722222ALE6L4,borrowed limit,689,1
+WUH722222ALE6L4,borrowed limit,690,1
+WUH722222ALE6L4,borrowed limit,692,1
+WUH722222ALE6L4,borrowed limit,692,1
+WUH722222ALE6L4,borrowed limit,695,0
+WUH722222ALE6L4,borrowed limit,698,0
+WUH722222ALE6L4,borrowed limit,700,1
+WUH722222ALE6L4,borrowed limit,701,0
+WUH722222ALE6L4,borrowed limit,705,1
+WUH722222ALE6L4,borrowed limit,710,1
+WUH722222ALE6L4,borrowed limit,712,0
+WUH722222ALE6L4,borrowed limit,712,1
+WUH722222ALE6L4,borrowed limit,712,1
+WUH722222ALE6L4,borrowed limit,720,1
+WUH722222ALE6L4,borrowed limit,724,1
+WUH722222ALE6L4,borrowed limit,725,0
+WUH722222ALE6L4,borrowed limit,728,0
+WUH722222ALE6L4,error-count rule,11,1
+WUH722222ALE6L4,error-count rule,22,0
+WUH722222ALE6L4,error-count rule,101,1
+WUH722222ALE6L4,error-count rule,104,1
+WUH722222ALE6L4,error-count rule,115,1
+WUH722222ALE6L4,error-count rule,116,1
+WUH722222ALE6L4,error-count rule,135,1
+WUH722222ALE6L4,error-count rule,159,1
+WUH722222ALE6L4,error-count rule,161,0
+WUH722222ALE6L4,error-count rule,184,1
+WUH722222ALE6L4,error-count rule,187,1
+WUH722222ALE6L4,error-count rule,189,1
+WUH722222ALE6L4,error-count rule,192,0
+WUH722222ALE6L4,error-count rule,194,1
+WUH722222ALE6L4,error-count rule,195,1
+WUH722222ALE6L4,error-count rule,196,0
+WUH722222ALE6L4,error-count rule,196,1
+WUH722222ALE6L4,error-count rule,202,0
+WUH722222ALE6L4,error-count rule,205,1
+WUH722222ALE6L4,error-count rule,209,1
+WUH722222ALE6L4,error-count rule,212,1
+WUH722222ALE6L4,error-count rule,213,1
+WUH722222ALE6L4,error-count rule,215,1
+WUH722222ALE6L4,error-count rule,221,0
+WUH722222ALE6L4,error-count rule,223,1
+WUH722222ALE6L4,error-count rule,225,1
+WUH722222ALE6L4,error-count rule,235,1
+WUH722222ALE6L4,error-count rule,240,1
+WUH722222ALE6L4,error-count rule,247,1
+WUH722222ALE6L4,error-count rule,247,1
+WUH722222ALE6L4,error-count rule,247,1
+WUH722222ALE6L4,error-count rule,248,1
+WUH722222ALE6L4,error-count rule,250,1
+WUH722222ALE6L4,error-count rule,254,1
+WUH722222ALE6L4,error-count rule,257,1
+WUH722222ALE6L4,error-count rule,261,1
+WUH722222ALE6L4,error-count rule,265,1
+WUH722222ALE6L4,error-count rule,265,1
+WUH722222ALE6L4,error-count rule,268,0
+WUH722222ALE6L4,error-count rule,269,1
+WUH722222ALE6L4,error-count rule,270,1
+WUH722222ALE6L4,error-count rule,273,0
+WUH722222ALE6L4,error-count rule,275,1
+WUH722222ALE6L4,error-count rule,275,1
+WUH722222ALE6L4,error-count rule,289,1
+WUH722222ALE6L4,error-count rule,292,1
+WUH722222ALE6L4,error-count rule,292,1
+WUH722222ALE6L4,error-count rule,293,1
+WUH722222ALE6L4,error-count rule,293,1
+WUH722222ALE6L4,error-count rule,294,0
+WUH722222ALE6L4,error-count rule,298,0
+WUH722222ALE6L4,error-count rule,299,1
+WUH722222ALE6L4,error-count rule,300,0
+WUH722222ALE6L4,error-count rule,303,1
+WUH722222ALE6L4,error-count rule,304,1
+WUH722222ALE6L4,error-count rule,304,1
+WUH722222ALE6L4,error-count rule,305,1
+WUH722222ALE6L4,error-count rule,310,1
+WUH722222ALE6L4,error-count rule,311,1
+WUH722222ALE6L4,error-count rule,312,0
+WUH722222ALE6L4,error-count rule,312,1
+WUH722222ALE6L4,error-count rule,317,1
+WUH722222ALE6L4,error-count rule,321,1
+WUH722222ALE6L4,error-count rule,322,1
+WUH722222ALE6L4,error-count rule,323,1
+WUH722222ALE6L4,error-count rule,324,1
+WUH722222ALE6L4,error-count rule,324,1
+WUH722222ALE6L4,error-count rule,324,1
+WUH722222ALE6L4,error-count rule,324,1
+WUH722222ALE6L4,error-count rule,325,0
+WUH722222ALE6L4,error-count rule,333,1
+WUH722222ALE6L4,error-count rule,335,1
+WUH722222ALE6L4,error-count rule,335,1
+WUH722222ALE6L4,error-count rule,335,1
+WUH722222ALE6L4,error-count rule,335,1
+WUH722222ALE6L4,error-count rule,340,1
+WUH722222ALE6L4,error-count rule,343,0
+WUH722222ALE6L4,error-count rule,345,0
+WUH722222ALE6L4,error-count rule,345,1
+WUH722222ALE6L4,error-count rule,345,1
+WUH722222ALE6L4,error-count rule,345,1
+WUH722222ALE6L4,error-count rule,348,1
+WUH722222ALE6L4,error-count rule,353,0
+WUH722222ALE6L4,error-count rule,353,1
+WUH722222ALE6L4,error-count rule,353,1
+WUH722222ALE6L4,error-count rule,353,1
+WUH722222ALE6L4,error-count rule,353,1
+WUH722222ALE6L4,error-count rule,356,0
+WUH722222ALE6L4,error-count rule,359,1
+WUH722222ALE6L4,error-count rule,360,1
+WUH722222ALE6L4,error-count rule,362,1
+WUH722222ALE6L4,error-count rule,365,1
+WUH722222ALE6L4,error-count rule,373,1
+WUH722222ALE6L4,error-count rule,373,1
+WUH722222ALE6L4,error-count rule,377,1
+WUH722222ALE6L4,error-count rule,378,1
+WUH722222ALE6L4,error-count rule,381,0
+WUH722222ALE6L4,error-count rule,383,0
+WUH722222ALE6L4,error-count rule,392,1
+WUH722222ALE6L4,error-count rule,402,0
+WUH722222ALE6L4,error-count rule,403,0
+WUH722222ALE6L4,error-count rule,404,1
+WUH722222ALE6L4,error-count rule,404,1
+WUH722222ALE6L4,error-count rule,404,1
+WUH722222ALE6L4,error-count rule,408,0
+WUH722222ALE6L4,error-count rule,408,1
+WUH722222ALE6L4,error-count rule,409,1
+WUH722222ALE6L4,error-count rule,410,1
+WUH722222ALE6L4,error-count rule,411,1
+WUH722222ALE6L4,error-count rule,416,1
+WUH722222ALE6L4,error-count rule,419,0
+WUH722222ALE6L4,error-count rule,420,0
+WUH722222ALE6L4,error-count rule,420,1
+WUH722222ALE6L4,error-count rule,422,1
+WUH722222ALE6L4,error-count rule,423,1
+WUH722222ALE6L4,error-count rule,423,1
+WUH722222ALE6L4,error-count rule,424,1
+WUH722222ALE6L4,error-count rule,425,0
+WUH722222ALE6L4,error-count rule,426,0
+WUH722222ALE6L4,error-count rule,427,0
+WUH722222ALE6L4,error-count rule,427,0
+WUH722222ALE6L4,error-count rule,431,1
+WUH722222ALE6L4,error-count rule,432,1
+WUH722222ALE6L4,error-count rule,433,1
+WUH722222ALE6L4,error-count rule,434,1
+WUH722222ALE6L4,error-count rule,436,1
+WUH722222ALE6L4,error-count rule,436,1
+WUH722222ALE6L4,error-count rule,438,0
+WUH722222ALE6L4,error-count rule,439,0
+WUH722222ALE6L4,error-count rule,440,0
+WUH722222ALE6L4,error-count rule,440,1
+WUH722222ALE6L4,error-count rule,441,1
+WUH722222ALE6L4,error-count rule,444,1
+WUH722222ALE6L4,error-count rule,444,1
+WUH722222ALE6L4,error-count rule,445,1
+WUH722222ALE6L4,error-count rule,450,1
+WUH722222ALE6L4,error-count rule,450,1
+WUH722222ALE6L4,error-count rule,450,1
+WUH722222ALE6L4,error-count rule,450,1
+WUH722222ALE6L4,error-count rule,460,0
+WUH722222ALE6L4,error-count rule,463,1
+WUH722222ALE6L4,error-count rule,464,0
+WUH722222ALE6L4,error-count rule,464,1
+WUH722222ALE6L4,error-count rule,465,0
+WUH722222ALE6L4,error-count rule,465,1
+WUH722222ALE6L4,error-count rule,465,1
+WUH722222ALE6L4,error-count rule,466,1
+WUH722222ALE6L4,error-count rule,467,1
+WUH722222ALE6L4,error-count rule,467,1
+WUH722222ALE6L4,error-count rule,467,1
+WUH722222ALE6L4,error-count rule,468,1
+WUH722222ALE6L4,error-count rule,469,0
+WUH722222ALE6L4,error-count rule,469,1
+WUH722222ALE6L4,error-count rule,472,1
+WUH722222ALE6L4,error-count rule,472,1
+WUH722222ALE6L4,error-count rule,473,1
+WUH722222ALE6L4,error-count rule,476,1
+WUH722222ALE6L4,error-count rule,478,1
+WUH722222ALE6L4,error-count rule,478,1
+WUH722222ALE6L4,error-count rule,478,1
+WUH722222ALE6L4,error-count rule,479,1
+WUH722222ALE6L4,error-count rule,480,1
+WUH722222ALE6L4,error-count rule,480,1
+WUH722222ALE6L4,error-count rule,480,1
+WUH722222ALE6L4,error-count rule,482,1
+WUH722222ALE6L4,error-count rule,482,1
+WUH722222ALE6L4,error-count rule,487,1
+WUH722222ALE6L4,error-count rule,488,0
+WUH722222ALE6L4,error-count rule,489,0
+WUH722222ALE6L4,error-count rule,493,0
+WUH722222ALE6L4,error-count rule,494,1
+WUH722222ALE6L4,error-count rule,494,1
+WUH722222ALE6L4,error-count rule,510,0
+WUH722222ALE6L4,error-count rule,511,0
+WUH722222ALE6L4,error-count rule,511,1
+WUH722222ALE6L4,error-count rule,512,0
+WUH722222ALE6L4,error-count rule,513,1
+WUH722222ALE6L4,error-count rule,514,1
+WUH722222ALE6L4,error-count rule,515,1
+WUH722222ALE6L4,error-count rule,516,0
+WUH722222ALE6L4,error-count rule,517,1
+WUH722222ALE6L4,error-count rule,524,1
+WUH722222ALE6L4,error-count rule,525,1
+WUH722222ALE6L4,error-count rule,525,1
+WUH722222ALE6L4,error-count rule,525,1
+WUH722222ALE6L4,error-count rule,529,1
+WUH722222ALE6L4,error-count rule,532,1
+WUH722222ALE6L4,error-count rule,534,1
+WUH722222ALE6L4,error-count rule,535,0
+WUH722222ALE6L4,error-count rule,535,1
+WUH722222ALE6L4,error-count rule,536,1
+WUH722222ALE6L4,error-count rule,538,1
+WUH722222ALE6L4,error-count rule,541,1
+WUH722222ALE6L4,error-count rule,545,0
+WUH722222ALE6L4,error-count rule,548,1
+WUH722222ALE6L4,error-count rule,549,0
+WUH722222ALE6L4,error-count rule,549,1
+WUH722222ALE6L4,error-count rule,551,1
+WUH722222ALE6L4,error-count rule,552,1
+WUH722222ALE6L4,error-count rule,552,1
+WUH722222ALE6L4,error-count rule,553,1
+WUH722222ALE6L4,error-count rule,553,1
+WUH722222ALE6L4,error-count rule,553,1
+WUH722222ALE6L4,error-count rule,556,0
+WUH722222ALE6L4,error-count rule,557,1
+WUH722222ALE6L4,error-count rule,558,1
+WUH722222ALE6L4,error-count rule,566,1
+WUH722222ALE6L4,error-count rule,577,1
+WUH722222ALE6L4,error-count rule,577,1
+WUH722222ALE6L4,error-count rule,581,0
+WUH722222ALE6L4,error-count rule,582,0
+WUH722222ALE6L4,error-count rule,584,1
+WUH722222ALE6L4,error-count rule,586,1
+WUH722222ALE6L4,error-count rule,587,0
+WUH722222ALE6L4,error-count rule,588,0
+WUH722222ALE6L4,error-count rule,588,1
+WUH722222ALE6L4,error-count rule,589,1
+WUH722222ALE6L4,error-count rule,591,1
+WUH722222ALE6L4,error-count rule,591,1
+WUH722222ALE6L4,error-count rule,593,1
+WUH722222ALE6L4,error-count rule,594,0
+WUH722222ALE6L4,error-count rule,594,0
+WUH722222ALE6L4,error-count rule,596,0
+WUH722222ALE6L4,error-count rule,597,1
+WUH722222ALE6L4,error-count rule,600,1
+WUH722222ALE6L4,error-count rule,602,0
+WUH722222ALE6L4,error-count rule,604,1
+WUH722222ALE6L4,error-count rule,606,1
+WUH722222ALE6L4,error-count rule,609,0
+WUH722222ALE6L4,error-count rule,611,1
+WUH722222ALE6L4,error-count rule,618,1
+WUH722222ALE6L4,error-count rule,619,1
+WUH722222ALE6L4,error-count rule,622,1
+WUH722222ALE6L4,error-count rule,623,1
+WUH722222ALE6L4,error-count rule,623,1
+WUH722222ALE6L4,error-count rule,628,1
+WUH722222ALE6L4,error-count rule,629,0
+WUH722222ALE6L4,error-count rule,634,0
+WUH722222ALE6L4,error-count rule,634,1
+WUH722222ALE6L4,error-count rule,636,1
+WUH722222ALE6L4,error-count rule,639,1
+WUH722222ALE6L4,error-count rule,643,0
+WUH722222ALE6L4,error-count rule,643,1
+WUH722222ALE6L4,error-count rule,644,0
+WUH722222ALE6L4,error-count rule,651,0
+WUH722222ALE6L4,error-count rule,657,0
+WUH722222ALE6L4,error-count rule,657,0
+WUH722222ALE6L4,error-count rule,657,0
+WUH722222ALE6L4,error-count rule,657,1
+WUH722222ALE6L4,error-count rule,662,1
+WUH722222ALE6L4,error-count rule,663,1
+WUH722222ALE6L4,error-count rule,664,1
+WUH722222ALE6L4,error-count rule,664,1
+WUH722222ALE6L4,error-count rule,664,1
+WUH722222ALE6L4,error-count rule,665,1
+WUH722222ALE6L4,error-count rule,665,1
+WUH722222ALE6L4,error-count rule,665,1
+WUH722222ALE6L4,error-count rule,665,1
+WUH722222ALE6L4,error-count rule,665,1
+WUH722222ALE6L4,error-count rule,668,0
+WUH722222ALE6L4,error-count rule,668,1
+WUH722222ALE6L4,error-count rule,671,0
+WUH722222ALE6L4,error-count rule,671,1
+WUH722222ALE6L4,error-count rule,674,0
+WUH722222ALE6L4,error-count rule,674,1
+WUH722222ALE6L4,error-count rule,679,0
+WUH722222ALE6L4,error-count rule,679,1
+WUH722222ALE6L4,error-count rule,682,1
+WUH722222ALE6L4,error-count rule,684,1
+WUH722222ALE6L4,error-count rule,684,1
+WUH722222ALE6L4,error-count rule,687,1
+WUH722222ALE6L4,error-count rule,689,1
+WUH722222ALE6L4,error-count rule,690,1
+WUH722222ALE6L4,error-count rule,692,1
+WUH722222ALE6L4,error-count rule,692,1
+WUH722222ALE6L4,error-count rule,695,0
+WUH722222ALE6L4,error-count rule,698,0
+WUH722222ALE6L4,error-count rule,700,1
+WUH722222ALE6L4,error-count rule,701,0
+WUH722222ALE6L4,error-count rule,705,1
+WUH722222ALE6L4,error-count rule,710,1
+WUH722222ALE6L4,error-count rule,712,0
+WUH722222ALE6L4,error-count rule,712,1
+WUH722222ALE6L4,error-count rule,712,1
+WUH722222ALE6L4,error-count rule,720,1
+WUH722222ALE6L4,error-count rule,724,1
+WUH722222ALE6L4,error-count rule,725,0
+WUH722222ALE6L4,error-count rule,728,0
+WUH722222ALE6L4,procedure,11,1
+WUH722222ALE6L4,procedure,22,0
+WUH722222ALE6L4,procedure,101,1
+WUH722222ALE6L4,procedure,104,1
+WUH722222ALE6L4,procedure,115,1
+WUH722222ALE6L4,procedure,116,1
+WUH722222ALE6L4,procedure,135,1
+WUH722222ALE6L4,procedure,159,1
+WUH722222ALE6L4,procedure,161,0
+WUH722222ALE6L4,procedure,184,1
+WUH722222ALE6L4,procedure,187,1
+WUH722222ALE6L4,procedure,189,1
+WUH722222ALE6L4,procedure,192,0
+WUH722222ALE6L4,procedure,194,1
+WUH722222ALE6L4,procedure,195,1
+WUH722222ALE6L4,procedure,196,0
+WUH722222ALE6L4,procedure,196,1
+WUH722222ALE6L4,procedure,202,0
+WUH722222ALE6L4,procedure,205,1
+WUH722222ALE6L4,procedure,209,1
+WUH722222ALE6L4,procedure,212,1
+WUH722222ALE6L4,procedure,213,1
+WUH722222ALE6L4,procedure,215,1
+WUH722222ALE6L4,procedure,221,0
+WUH722222ALE6L4,procedure,223,1
+WUH722222ALE6L4,procedure,225,1
+WUH722222ALE6L4,procedure,235,1
+WUH722222ALE6L4,procedure,240,1
+WUH722222ALE6L4,procedure,247,1
+WUH722222ALE6L4,procedure,247,1
+WUH722222ALE6L4,procedure,247,1
+WUH722222ALE6L4,procedure,248,1
+WUH722222ALE6L4,procedure,250,1
+WUH722222ALE6L4,procedure,254,1
+WUH722222ALE6L4,procedure,257,1
+WUH722222ALE6L4,procedure,261,1
+WUH722222ALE6L4,procedure,265,1
+WUH722222ALE6L4,procedure,265,1
+WUH722222ALE6L4,procedure,268,0
+WUH722222ALE6L4,procedure,269,1
+WUH722222ALE6L4,procedure,270,1
+WUH722222ALE6L4,procedure,273,0
+WUH722222ALE6L4,procedure,275,1
+WUH722222ALE6L4,procedure,275,1
+WUH722222ALE6L4,procedure,289,1
+WUH722222ALE6L4,procedure,292,1
+WUH722222ALE6L4,procedure,292,1
+WUH722222ALE6L4,procedure,293,1
+WUH722222ALE6L4,procedure,293,1
+WUH722222ALE6L4,procedure,294,0
+WUH722222ALE6L4,procedure,298,0
+WUH722222ALE6L4,procedure,299,1
+WUH722222ALE6L4,procedure,300,0
+WUH722222ALE6L4,procedure,303,1
+WUH722222ALE6L4,procedure,304,1
+WUH722222ALE6L4,procedure,304,1
+WUH722222ALE6L4,procedure,305,1
+WUH722222ALE6L4,procedure,310,1
+WUH722222ALE6L4,procedure,311,1
+WUH722222ALE6L4,procedure,312,0
+WUH722222ALE6L4,procedure,312,1
+WUH722222ALE6L4,procedure,317,1
+WUH722222ALE6L4,procedure,321,1
+WUH722222ALE6L4,procedure,322,1
+WUH722222ALE6L4,procedure,323,1
+WUH722222ALE6L4,procedure,324,1
+WUH722222ALE6L4,procedure,324,1
+WUH722222ALE6L4,procedure,324,1
+WUH722222ALE6L4,procedure,324,1
+WUH722222ALE6L4,procedure,325,0
+WUH722222ALE6L4,procedure,333,1
+WUH722222ALE6L4,procedure,335,1
+WUH722222ALE6L4,procedure,335,1
+WUH722222ALE6L4,procedure,335,1
+WUH722222ALE6L4,procedure,335,1
+WUH722222ALE6L4,procedure,340,1
+WUH722222ALE6L4,procedure,343,0
+WUH722222ALE6L4,procedure,345,0
+WUH722222ALE6L4,procedure,345,1
+WUH722222ALE6L4,procedure,345,1
+WUH722222ALE6L4,procedure,345,1
+WUH722222ALE6L4,procedure,348,1
+WUH722222ALE6L4,procedure,353,0
+WUH722222ALE6L4,procedure,353,1
+WUH722222ALE6L4,procedure,353,1
+WUH722222ALE6L4,procedure,353,1
+WUH722222ALE6L4,procedure,353,1
+WUH722222ALE6L4,procedure,356,0
+WUH722222ALE6L4,procedure,359,1
+WUH722222ALE6L4,procedure,360,1
+WUH722222ALE6L4,procedure,362,1
+WUH722222ALE6L4,procedure,365,1
+WUH722222ALE6L4,procedure,373,1
+WUH722222ALE6L4,procedure,373,1
+WUH722222ALE6L4,procedure,377,1
+WUH722222ALE6L4,procedure,378,1
+WUH722222ALE6L4,procedure,381,0
+WUH722222ALE6L4,procedure,383,0
+WUH722222ALE6L4,procedure,392,1
+WUH722222ALE6L4,procedure,402,0
+WUH722222ALE6L4,procedure,403,0
+WUH722222ALE6L4,procedure,404,1
+WUH722222ALE6L4,procedure,404,1
+WUH722222ALE6L4,procedure,404,1
+WUH722222ALE6L4,procedure,408,0
+WUH722222ALE6L4,procedure,408,1
+WUH722222ALE6L4,procedure,409,1
+WUH722222ALE6L4,procedure,410,1
+WUH722222ALE6L4,procedure,411,1
+WUH722222ALE6L4,procedure,416,1
+WUH722222ALE6L4,procedure,419,0
+WUH722222ALE6L4,procedure,420,0
+WUH722222ALE6L4,procedure,420,1
+WUH722222ALE6L4,procedure,422,1
+WUH722222ALE6L4,procedure,423,1
+WUH722222ALE6L4,procedure,423,1
+WUH722222ALE6L4,procedure,424,1
+WUH722222ALE6L4,procedure,425,0
+WUH722222ALE6L4,procedure,426,0
+WUH722222ALE6L4,procedure,427,0
+WUH722222ALE6L4,procedure,427,0
+WUH722222ALE6L4,procedure,431,1
+WUH722222ALE6L4,procedure,432,1
+WUH722222ALE6L4,procedure,433,1
+WUH722222ALE6L4,procedure,434,1
+WUH722222ALE6L4,procedure,436,1
+WUH722222ALE6L4,procedure,436,1
+WUH722222ALE6L4,procedure,438,0
+WUH722222ALE6L4,procedure,439,0
+WUH722222ALE6L4,procedure,440,0
+WUH722222ALE6L4,procedure,440,1
+WUH722222ALE6L4,procedure,441,1
+WUH722222ALE6L4,procedure,444,1
+WUH722222ALE6L4,procedure,444,1
+WUH722222ALE6L4,procedure,445,1
+WUH722222ALE6L4,procedure,450,1
+WUH722222ALE6L4,procedure,450,1
+WUH722222ALE6L4,procedure,450,1
+WUH722222ALE6L4,procedure,450,1
+WUH722222ALE6L4,procedure,460,0
+WUH722222ALE6L4,procedure,463,1
+WUH722222ALE6L4,procedure,464,0
+WUH722222ALE6L4,procedure,464,1
+WUH722222ALE6L4,procedure,465,0
+WUH722222ALE6L4,procedure,465,1
+WUH722222ALE6L4,procedure,465,1
+WUH722222ALE6L4,procedure,466,1
+WUH722222ALE6L4,procedure,467,1
+WUH722222ALE6L4,procedure,467,1
+WUH722222ALE6L4,procedure,467,1
+WUH722222ALE6L4,procedure,468,1
+WUH722222ALE6L4,procedure,469,0
+WUH722222ALE6L4,procedure,469,1
+WUH722222ALE6L4,procedure,472,1
+WUH722222ALE6L4,procedure,472,1
+WUH722222ALE6L4,procedure,473,1
+WUH722222ALE6L4,procedure,476,1
+WUH722222ALE6L4,procedure,478,1
+WUH722222ALE6L4,procedure,478,1
+WUH722222ALE6L4,procedure,478,1
+WUH722222ALE6L4,procedure,479,1
+WUH722222ALE6L4,procedure,480,1
+WUH722222ALE6L4,procedure,480,1
+WUH722222ALE6L4,procedure,480,1
+WUH722222ALE6L4,procedure,482,1
+WUH722222ALE6L4,procedure,482,1
+WUH722222ALE6L4,procedure,487,1
+WUH722222ALE6L4,procedure,488,0
+WUH722222ALE6L4,procedure,489,0
+WUH722222ALE6L4,procedure,493,0
+WUH722222ALE6L4,procedure,494,1
+WUH722222ALE6L4,procedure,494,1
+WUH722222ALE6L4,procedure,510,0
+WUH722222ALE6L4,procedure,511,0
+WUH722222ALE6L4,procedure,511,1
+WUH722222ALE6L4,procedure,512,0
+WUH722222ALE6L4,procedure,513,1
+WUH722222ALE6L4,procedure,514,1
+WUH722222ALE6L4,procedure,515,1
+WUH722222ALE6L4,procedure,516,0
+WUH722222ALE6L4,procedure,517,1
+WUH722222ALE6L4,procedure,524,1
+WUH722222ALE6L4,procedure,525,1
+WUH722222ALE6L4,procedure,525,1
+WUH722222ALE6L4,procedure,525,1
+WUH722222ALE6L4,procedure,529,1
+WUH722222ALE6L4,procedure,532,1
+WUH722222ALE6L4,procedure,534,1
+WUH722222ALE6L4,procedure,535,0
+WUH722222ALE6L4,procedure,535,1
+WUH722222ALE6L4,procedure,536,1
+WUH722222ALE6L4,procedure,538,1
+WUH722222ALE6L4,procedure,541,1
+WUH722222ALE6L4,procedure,545,0
+WUH722222ALE6L4,procedure,548,1
+WUH722222ALE6L4,procedure,549,0
+WUH722222ALE6L4,procedure,549,1
+WUH722222ALE6L4,procedure,551,1
+WUH722222ALE6L4,procedure,552,1
+WUH722222ALE6L4,procedure,552,1
+WUH722222ALE6L4,procedure,553,1
+WUH722222ALE6L4,procedure,553,1
+WUH722222ALE6L4,procedure,553,1
+WUH722222ALE6L4,procedure,556,0
+WUH722222ALE6L4,procedure,557,1
+WUH722222ALE6L4,procedure,558,1
+WUH722222ALE6L4,procedure,566,1
+WUH722222ALE6L4,procedure,577,1
+WUH722222ALE6L4,procedure,577,1
+WUH722222ALE6L4,procedure,581,0
+WUH722222ALE6L4,procedure,582,0
+WUH722222ALE6L4,procedure,584,1
+WUH722222ALE6L4,procedure,586,1
+WUH722222ALE6L4,procedure,587,0
+WUH722222ALE6L4,procedure,588,0
+WUH722222ALE6L4,procedure,588,1
+WUH722222ALE6L4,procedure,589,1
+WUH722222ALE6L4,procedure,591,1
+WUH722222ALE6L4,procedure,591,1
+WUH722222ALE6L4,procedure,593,1
+WUH722222ALE6L4,procedure,594,0
+WUH722222ALE6L4,procedure,594,0
+WUH722222ALE6L4,procedure,596,0
+WUH722222ALE6L4,procedure,597,1
+WUH722222ALE6L4,procedure,600,1
+WUH722222ALE6L4,procedure,602,0
+WUH722222ALE6L4,procedure,604,1
+WUH722222ALE6L4,procedure,606,1
+WUH722222ALE6L4,procedure,609,0
+WUH722222ALE6L4,procedure,611,1
+WUH722222ALE6L4,procedure,618,1
+WUH722222ALE6L4,procedure,619,1
+WUH722222ALE6L4,procedure,622,1
+WUH722222ALE6L4,procedure,623,1
+WUH722222ALE6L4,procedure,623,1
+WUH722222ALE6L4,procedure,628,1
+WUH722222ALE6L4,procedure,629,0
+WUH722222ALE6L4,procedure,634,0
+WUH722222ALE6L4,procedure,634,1
+WUH722222ALE6L4,procedure,636,1
+WUH722222ALE6L4,procedure,639,1
+WUH722222ALE6L4,procedure,643,0
+WUH722222ALE6L4,procedure,643,1
+WUH722222ALE6L4,procedure,644,0
+WUH722222ALE6L4,procedure,651,0
+WUH722222ALE6L4,procedure,657,0
+WUH722222ALE6L4,procedure,657,0
+WUH722222ALE6L4,procedure,657,0
+WUH722222ALE6L4,procedure,657,1
+WUH722222ALE6L4,procedure,662,1
+WUH722222ALE6L4,procedure,663,1
+WUH722222ALE6L4,procedure,664,1
+WUH722222ALE6L4,procedure,664,1
+WUH722222ALE6L4,procedure,664,1
+WUH722222ALE6L4,procedure,665,1
+WUH722222ALE6L4,procedure,665,1
+WUH722222ALE6L4,procedure,665,1
+WUH722222ALE6L4,procedure,665,1
+WUH722222ALE6L4,procedure,665,1
+WUH722222ALE6L4,procedure,668,0
+WUH722222ALE6L4,procedure,668,1
+WUH722222ALE6L4,procedure,671,0
+WUH722222ALE6L4,procedure,671,1
+WUH722222ALE6L4,procedure,674,0
+WUH722222ALE6L4,procedure,674,1
+WUH722222ALE6L4,procedure,679,0
+WUH722222ALE6L4,procedure,679,1
+WUH722222ALE6L4,procedure,682,1
+WUH722222ALE6L4,procedure,684,1
+WUH722222ALE6L4,procedure,684,1
+WUH722222ALE6L4,procedure,687,1
+WUH722222ALE6L4,procedure,689,1
+WUH722222ALE6L4,procedure,690,1
+WUH722222ALE6L4,procedure,692,1
+WUH722222ALE6L4,procedure,692,1
+WUH722222ALE6L4,procedure,695,0
+WUH722222ALE6L4,procedure,698,0
+WUH722222ALE6L4,procedure,700,1
+WUH722222ALE6L4,procedure,701,0
+WUH722222ALE6L4,procedure,705,1
+WUH722222ALE6L4,procedure,710,1
+WUH722222ALE6L4,procedure,712,0
+WUH722222ALE6L4,procedure,712,1
+WUH722222ALE6L4,procedure,712,1
+WUH722222ALE6L4,procedure,720,1
+WUH722222ALE6L4,procedure,724,1
+WUH722222ALE6L4,procedure,725,0
+WUH722222ALE6L4,procedure,728,0
+WUH722222ALE6L4,waits,11,0
+WUH722222ALE6L4,waits,22,0
+WUH722222ALE6L4,waits,101,0
+WUH722222ALE6L4,waits,104,0
+WUH722222ALE6L4,waits,115,0
+WUH722222ALE6L4,waits,116,0
+WUH722222ALE6L4,waits,135,0
+WUH722222ALE6L4,waits,159,0
+WUH722222ALE6L4,waits,161,0
+WUH722222ALE6L4,waits,184,0
+WUH722222ALE6L4,waits,187,0
+WUH722222ALE6L4,waits,189,0
+WUH722222ALE6L4,waits,192,0
+WUH722222ALE6L4,waits,194,0
+WUH722222ALE6L4,waits,195,0
+WUH722222ALE6L4,waits,196,0
+WUH722222ALE6L4,waits,196,0
+WUH722222ALE6L4,waits,202,0
+WUH722222ALE6L4,waits,205,0
+WUH722222ALE6L4,waits,209,0
+WUH722222ALE6L4,waits,212,0
+WUH722222ALE6L4,waits,213,0
+WUH722222ALE6L4,waits,215,0
+WUH722222ALE6L4,waits,221,0
+WUH722222ALE6L4,waits,223,0
+WUH722222ALE6L4,waits,225,0
+WUH722222ALE6L4,waits,235,0
+WUH722222ALE6L4,waits,240,0
+WUH722222ALE6L4,waits,247,0
+WUH722222ALE6L4,waits,247,0
+WUH722222ALE6L4,waits,247,0
+WUH722222ALE6L4,waits,248,0
+WUH722222ALE6L4,waits,250,0
+WUH722222ALE6L4,waits,254,0
+WUH722222ALE6L4,waits,257,0
+WUH722222ALE6L4,waits,261,0
+WUH722222ALE6L4,waits,265,0
+WUH722222ALE6L4,waits,265,0
+WUH722222ALE6L4,waits,268,0
+WUH722222ALE6L4,waits,269,0
+WUH722222ALE6L4,waits,270,0
+WUH722222ALE6L4,waits,273,0
+WUH722222ALE6L4,waits,275,0
+WUH722222ALE6L4,waits,275,0
+WUH722222ALE6L4,waits,289,0
+WUH722222ALE6L4,waits,292,0
+WUH722222ALE6L4,waits,292,0
+WUH722222ALE6L4,waits,293,0
+WUH722222ALE6L4,waits,293,0
+WUH722222ALE6L4,waits,294,0
+WUH722222ALE6L4,waits,298,0
+WUH722222ALE6L4,waits,299,1
+WUH722222ALE6L4,waits,300,0
+WUH722222ALE6L4,waits,303,1
+WUH722222ALE6L4,waits,304,1
+WUH722222ALE6L4,waits,304,1
+WUH722222ALE6L4,waits,305,1
+WUH722222ALE6L4,waits,310,1
+WUH722222ALE6L4,waits,311,1
+WUH722222ALE6L4,waits,312,0
+WUH722222ALE6L4,waits,312,1
+WUH722222ALE6L4,waits,317,1
+WUH722222ALE6L4,waits,321,1
+WUH722222ALE6L4,waits,322,1
+WUH722222ALE6L4,waits,323,1
+WUH722222ALE6L4,waits,324,1
+WUH722222ALE6L4,waits,324,1
+WUH722222ALE6L4,waits,324,1
+WUH722222ALE6L4,waits,324,1
+WUH722222ALE6L4,waits,325,0
+WUH722222ALE6L4,waits,333,1
+WUH722222ALE6L4,waits,335,1
+WUH722222ALE6L4,waits,335,1
+WUH722222ALE6L4,waits,335,1
+WUH722222ALE6L4,waits,335,1
+WUH722222ALE6L4,waits,340,1
+WUH722222ALE6L4,waits,343,0
+WUH722222ALE6L4,waits,345,0
+WUH722222ALE6L4,waits,345,1
+WUH722222ALE6L4,waits,345,1
+WUH722222ALE6L4,waits,345,1
+WUH722222ALE6L4,waits,348,1
+WUH722222ALE6L4,waits,353,0
+WUH722222ALE6L4,waits,353,1
+WUH722222ALE6L4,waits,353,1
+WUH722222ALE6L4,waits,353,1
+WUH722222ALE6L4,waits,353,1
+WUH722222ALE6L4,waits,356,0
+WUH722222ALE6L4,waits,359,1
+WUH722222ALE6L4,waits,360,1
+WUH722222ALE6L4,waits,362,1
+WUH722222ALE6L4,waits,365,1
+WUH722222ALE6L4,waits,373,1
+WUH722222ALE6L4,waits,373,1
+WUH722222ALE6L4,waits,377,1
+WUH722222ALE6L4,waits,378,1
+WUH722222ALE6L4,waits,381,0
+WUH722222ALE6L4,waits,383,0
+WUH722222ALE6L4,waits,392,1
+WUH722222ALE6L4,waits,402,0
+WUH722222ALE6L4,waits,403,0
+WUH722222ALE6L4,waits,404,1
+WUH722222ALE6L4,waits,404,1
+WUH722222ALE6L4,waits,404,1
+WUH722222ALE6L4,waits,408,0
+WUH722222ALE6L4,waits,408,1
+WUH722222ALE6L4,waits,409,1
+WUH722222ALE6L4,waits,410,1
+WUH722222ALE6L4,waits,411,1
+WUH722222ALE6L4,waits,416,1
+WUH722222ALE6L4,waits,419,0
+WUH722222ALE6L4,waits,420,0
+WUH722222ALE6L4,waits,420,1
+WUH722222ALE6L4,waits,422,1
+WUH722222ALE6L4,waits,423,1
+WUH722222ALE6L4,waits,423,1
+WUH722222ALE6L4,waits,424,1
+WUH722222ALE6L4,waits,425,0
+WUH722222ALE6L4,waits,426,0
+WUH722222ALE6L4,waits,427,0
+WUH722222ALE6L4,waits,427,0
+WUH722222ALE6L4,waits,431,1
+WUH722222ALE6L4,waits,432,1
+WUH722222ALE6L4,waits,433,1
+WUH722222ALE6L4,waits,434,1
+WUH722222ALE6L4,waits,436,1
+WUH722222ALE6L4,waits,436,1
+WUH722222ALE6L4,waits,438,0
+WUH722222ALE6L4,waits,439,0
+WUH722222ALE6L4,waits,440,0
+WUH722222ALE6L4,waits,440,1
+WUH722222ALE6L4,waits,441,1
+WUH722222ALE6L4,waits,444,1
+WUH722222ALE6L4,waits,444,1
+WUH722222ALE6L4,waits,445,1
+WUH722222ALE6L4,waits,450,1
+WUH722222ALE6L4,waits,450,1
+WUH722222ALE6L4,waits,450,1
+WUH722222ALE6L4,waits,450,1
+WUH722222ALE6L4,waits,460,0
+WUH722222ALE6L4,waits,463,1
+WUH722222ALE6L4,waits,464,0
+WUH722222ALE6L4,waits,464,1
+WUH722222ALE6L4,waits,465,0
+WUH722222ALE6L4,waits,465,1
+WUH722222ALE6L4,waits,465,1
+WUH722222ALE6L4,waits,466,1
+WUH722222ALE6L4,waits,467,1
+WUH722222ALE6L4,waits,467,1
+WUH722222ALE6L4,waits,467,1
+WUH722222ALE6L4,waits,468,1
+WUH722222ALE6L4,waits,469,0
+WUH722222ALE6L4,waits,469,1
+WUH722222ALE6L4,waits,472,1
+WUH722222ALE6L4,waits,472,1
+WUH722222ALE6L4,waits,473,1
+WUH722222ALE6L4,waits,476,1
+WUH722222ALE6L4,waits,478,1
+WUH722222ALE6L4,waits,478,1
+WUH722222ALE6L4,waits,478,1
+WUH722222ALE6L4,waits,479,1
+WUH722222ALE6L4,waits,480,1
+WUH722222ALE6L4,waits,480,1
+WUH722222ALE6L4,waits,480,1
+WUH722222ALE6L4,waits,482,1
+WUH722222ALE6L4,waits,482,1
+WUH722222ALE6L4,waits,487,1
+WUH722222ALE6L4,waits,488,0
+WUH722222ALE6L4,waits,489,0
+WUH722222ALE6L4,waits,493,0
+WUH722222ALE6L4,waits,494,1
+WUH722222ALE6L4,waits,494,1
+WUH722222ALE6L4,waits,510,0
+WUH722222ALE6L4,waits,511,0
+WUH722222ALE6L4,waits,511,1
+WUH722222ALE6L4,waits,512,0
+WUH722222ALE6L4,waits,513,1
+WUH722222ALE6L4,waits,514,1
+WUH722222ALE6L4,waits,515,1
+WUH722222ALE6L4,waits,516,0
+WUH722222ALE6L4,waits,517,1
+WUH722222ALE6L4,waits,524,1
+WUH722222ALE6L4,waits,525,1
+WUH722222ALE6L4,waits,525,1
+WUH722222ALE6L4,waits,525,1
+WUH722222ALE6L4,waits,529,1
+WUH722222ALE6L4,waits,532,1
+WUH722222ALE6L4,waits,534,1
+WUH722222ALE6L4,waits,535,0
+WUH722222ALE6L4,waits,535,1
+WUH722222ALE6L4,waits,536,1
+WUH722222ALE6L4,waits,538,1
+WUH722222ALE6L4,waits,541,1
+WUH722222ALE6L4,waits,545,0
+WUH722222ALE6L4,waits,548,1
+WUH722222ALE6L4,waits,549,0
+WUH722222ALE6L4,waits,549,1
+WUH722222ALE6L4,waits,551,1
+WUH722222ALE6L4,waits,552,1
+WUH722222ALE6L4,waits,552,1
+WUH722222ALE6L4,waits,553,1
+WUH722222ALE6L4,waits,553,1
+WUH722222ALE6L4,waits,553,1
+WUH722222ALE6L4,waits,556,0
+WUH722222ALE6L4,waits,557,1
+WUH722222ALE6L4,waits,558,1
+WUH722222ALE6L4,waits,566,1
+WUH722222ALE6L4,waits,577,1
+WUH722222ALE6L4,waits,577,1
+WUH722222ALE6L4,waits,581,0
+WUH722222ALE6L4,waits,582,0
+WUH722222ALE6L4,waits,584,1
+WUH722222ALE6L4,waits,586,1
+WUH722222ALE6L4,waits,587,0
+WUH722222ALE6L4,waits,588,0
+WUH722222ALE6L4,waits,588,1
+WUH722222ALE6L4,waits,589,1
+WUH722222ALE6L4,waits,591,1
+WUH722222ALE6L4,waits,591,1
+WUH722222ALE6L4,waits,593,1
+WUH722222ALE6L4,waits,594,0
+WUH722222ALE6L4,waits,594,0
+WUH722222ALE6L4,waits,596,0
+WUH722222ALE6L4,waits,597,1
+WUH722222ALE6L4,waits,600,1
+WUH722222ALE6L4,waits,602,0
+WUH722222ALE6L4,waits,604,1
+WUH722222ALE6L4,waits,606,1
+WUH722222ALE6L4,waits,609,0
+WUH722222ALE6L4,waits,611,1
+WUH722222ALE6L4,waits,618,1
+WUH722222ALE6L4,waits,619,1
+WUH722222ALE6L4,waits,622,1
+WUH722222ALE6L4,waits,623,1
+WUH722222ALE6L4,waits,623,1
+WUH722222ALE6L4,waits,628,1
+WUH722222ALE6L4,waits,629,0
+WUH722222ALE6L4,waits,634,0
+WUH722222ALE6L4,waits,634,1
+WUH722222ALE6L4,waits,636,1
+WUH722222ALE6L4,waits,639,1
+WUH722222ALE6L4,waits,643,0
+WUH722222ALE6L4,waits,643,1
+WUH722222ALE6L4,waits,644,0
+WUH722222ALE6L4,waits,651,0
+WUH722222ALE6L4,waits,657,0
+WUH722222ALE6L4,waits,657,0
+WUH722222ALE6L4,waits,657,0
+WUH722222ALE6L4,waits,657,1
+WUH722222ALE6L4,waits,662,1
+WUH722222ALE6L4,waits,663,1
+WUH722222ALE6L4,waits,664,1
+WUH722222ALE6L4,waits,664,1
+WUH722222ALE6L4,waits,664,1
+WUH722222ALE6L4,waits,665,1
+WUH722222ALE6L4,waits,665,1
+WUH722222ALE6L4,waits,665,1
+WUH722222ALE6L4,waits,665,1
+WUH722222ALE6L4,waits,665,1
+WUH722222ALE6L4,waits,668,0
+WUH722222ALE6L4,waits,668,1
+WUH722222ALE6L4,waits,671,0
+WUH722222ALE6L4,waits,671,1
+WUH722222ALE6L4,waits,674,0
+WUH722222ALE6L4,waits,674,1
+WUH722222ALE6L4,waits,679,0
+WUH722222ALE6L4,waits,679,1
+WUH722222ALE6L4,waits,682,1
+WUH722222ALE6L4,waits,684,1
+WUH722222ALE6L4,waits,684,1
+WUH722222ALE6L4,waits,687,1
+WUH722222ALE6L4,waits,689,1
+WUH722222ALE6L4,waits,690,1
+WUH722222ALE6L4,waits,692,1
+WUH722222ALE6L4,waits,692,1
+WUH722222ALE6L4,waits,695,0
+WUH722222ALE6L4,waits,698,0
+WUH722222ALE6L4,waits,700,1
+WUH722222ALE6L4,waits,701,0
+WUH722222ALE6L4,waits,705,1
+WUH722222ALE6L4,waits,710,1
+WUH722222ALE6L4,waits,712,0
+WUH722222ALE6L4,waits,712,1
+WUH722222ALE6L4,waits,712,1
+WUH722222ALE6L4,waits,720,1
+WUH722222ALE6L4,waits,724,1
+WUH722222ALE6L4,waits,725,0
+WUH722222ALE6L4,waits,728,0

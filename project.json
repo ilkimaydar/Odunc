@@ -1,0 +1,55 @@
+{
+ "name": "Odunc",
+ "package": "odunc",
+ "summary": "failure alarms for hard disk types that have not failed yet: a borrowed score and a limit from your own healthy disks",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "hard disks",
+  "SMART",
+  "failure prediction",
+  "alarm limit",
+  "predictive maintenance"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24"
+ ],
+ "dev": [
+  "matplotlib>=3.7",
+  "pytest>=7",
+  "hypothesis>=6",
+  "polars>=1.0",
+  "scikit-learn>=1.3"
+ ],
+ "packages": [
+  "odunc"
+ ],
+ "package_data": {
+  "odunc": [
+   "borrowed.json",
+   "types.csv"
+  ]
+ },
+ "notebooks": [
+  "Quickstart",
+  "Benchmarks"
+ ],
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Odunc",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Odunc-demo"
+ }
+}

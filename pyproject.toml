@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odunc"
+version = "0.1.0"
+description = "failure alarms for hard disk types that have not failed yet: a borrowed score and a limit from your own healthy disks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE*", "THIRD_PARTY*"]
+authors = [{name = "Ilkim Aydar"}]
+keywords = ["hard disks", "SMART", "failure prediction", "alarm limit", "predictive maintenance"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["matplotlib>=3.7", "pytest>=7", "hypothesis>=6", "polars>=1.0", "scikit-learn>=1.3"]
+
+[project.urls]
+Homepage = "https://github.com/ilkimaydar/Odunc"
+Repository = "https://github.com/ilkimaydar/Odunc"
+Demo = "https://huggingface.co/spaces/ilkimaydar/Odunc-demo"
+
+[tool.setuptools]
+packages = ["odunc"]
+
+[tool.setuptools.package-data]
+"odunc" = ["borrowed.json", "types.csv"]

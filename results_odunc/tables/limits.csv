@@ -1,0 +1,11 @@
+limit,disks,types,miss,low,high
+all other disk types,all,20,4.09,0.04,11.49
+other types of the same maker,all,19,3.81,,
+other types of the same series and capacity,all,10,2.83,,
+"its own healthy disks, the quarter before",all,20,1.32,0.93,1.67
+its own healthy disks of the same quarter (nobody has it in advance),all,20,1.3,,
+"its own healthy disks, the quarter before",100,17,1.95,,
+"its own healthy disks, the quarter before",200,17,1.7,,
+"its own healthy disks, the quarter before",500,17,1.51,,
+"its own healthy disks, the quarter before",1000,17,1.4,,
+"its own healthy disks, the quarter before",2000,17,1.33,,

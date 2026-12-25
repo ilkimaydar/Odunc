@@ -1,0 +1,6 @@
+rule,from,to,failures,found,healthy,called_healthy
+any count,1,730,288,215.0,33602,64.0
+limit of all other types,1,730,288,199.0,33602,29.0
+limit of other types in their first year,1,730,288,215.0,33602,59.0
+limit of its own healthy disks so far,90,730,286,214.59030039076183,32601,355.6503196594706
+wait for 50 failures of its own,294,730,288,174.54424559272147,23436,253.2597617491843

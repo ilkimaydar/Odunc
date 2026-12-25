@@ -1,0 +1,27 @@
+score,learned,own_failures,found,more,low,high
+boosted trees,other types,0,53.3,0.6,0.0,1.5
+boosted trees,other types and its own,20,53.0,0.4,-0.4,1.4
+boosted trees,other types and its own,50,53.0,0.3,-0.4,1.0
+boosted trees,other types and its own,5,52.8,0.2,-0.6,1.1
+ridge regression (lent by the package),other types,0,52.7,,,
+boosted trees,other types and its own,10,52.6,-0.1,-0.6,0.5
+ridge regression,other types and its own,50,52.5,-0.2,-0.9,0.4
+ridge regression drawn to the borrowed weights,its own,50,52.4,-0.2,-1.1,0.4
+ridge regression,its own,50,52.4,-0.3,-1.0,0.4
+TrAdaBoost,other types and its own,50,51.7,-1.0,-1.9,-0.0
+ridge regression drawn to the borrowed weights,its own,20,51.6,-1.0,-2.6,0.0
+ridge regression,its own,20,51.3,-1.4,-2.4,-0.2
+ridge regression drawn to equal weights,its own,50,50.8,-1.8,-6.1,0.4
+equal weights,nobody,0,50.6,-2.0,-6.3,0.1
+ridge regression drawn to the borrowed weights,its own,10,49.9,-2.8,-5.0,-0.5
+boosted trees,its own,50,49.9,-2.8,-4.9,-1.0
+ridge regression,its own,10,49.8,-2.8,-5.2,-0.6
+ridge regression drawn to equal weights,its own,20,49.8,-2.9,-7.4,-0.4
+ridge regression drawn to equal weights,its own,10,49.7,-2.9,-7.3,-0.3
+number of counters above zero,nobody,0,45.8,-6.9,-11.4,-3.6
+ridge regression drawn to the borrowed weights,its own,5,41.0,-11.7,-22.3,-1.5
+ridge regression,its own,5,40.4,-12.3,-22.6,-3.1
+boosted trees,its own,20,40.3,-12.4,-21.4,-4.0
+ridge regression drawn to equal weights,its own,5,39.7,-12.9,-23.4,-2.8
+boosted trees,its own,10,30.0,-22.6,-32.1,-13.5
+boosted trees,its own,5,24.1,-28.5,-40.4,-17.0

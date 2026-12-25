@@ -1,0 +1,38 @@
+{
+ "machine": "Google Colab, high-memory runtime without a graphics processor, 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13",
+ "made-up data if set": [
+  "NT_BASE"
+ ],
+ "runs": [
+  {
+   "name": "settings",
+   "minutes": 17,
+   "what": "20 settings for each side, tried on July 2023 to December 2024 alone",
+   "command": "NT_FILES=\"data_Q3_2023.zip data_Q4_2023.zip data_Q1_2024.zip data_Q2_2024.zip data_Q3_2024.zip data_Q4_2024.zip\" python -m newtype.windows open_months && python -m newtype.choose open_months"
+  },
+  {
+   "name": "count",
+   "minutes": 17,
+   "what": "which disk types begin within the record, and when their first failures came; no value of a counter is read",
+   "command": "python -m newtype.count"
+  },
+  {
+   "name": "main",
+   "minutes": 22,
+   "what": "all 46 archives: both tests, the rivals, limits from fewer disks and older limits, the first two years of thirty types, verdicts and tables",
+   "command": "python -m newtype.windows fort && python -m newtype.pack fort pack && cp fort/note.json out/note.json && python -m newtype.main fort data/design.json out/main.json && python -m newtype.evaluate out/main.json out/tables"
+  },
+  {
+   "name": "second",
+   "minutes": 15,
+   "what": "both tests once more by the second program, from the packed windows of the run 'main' (on two processors)",
+   "command": "python second_program/recount.py pack data/design.json results/main.json"
+  },
+  {
+   "name": "scores",
+   "minutes": 4,
+   "what": "keeps the scores behind the tests and the first two years, and learns the points that the package lends (on one processor)",
+   "command": "PYTHONPATH=. python added_later/keep_scores.py pack data/design.json results/main.json out/scores_tests.npz && PYTHONPATH=. python added_later/keep_first.py pack data/design.json results/main.json out/scores_first_years.npz && PYTHONPATH=. python added_later/make_borrowed.py pack data/design.json out/borrowed.json"
+  }
+ ]
+}

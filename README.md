@@ -1,0 +1,197 @@
+# Odunc
+
+**A new type of hard disk arrives, and none of its disks has failed yet. Odunc tells you all the same which of them to look at: with a score learned from the failures of other disks, and an alarm limit set on your own healthy ones.**
+
+Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
+
+<!-- project: badges -->
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+[![verification](https://github.com/ilkimaydar/Odunc/actions/workflows/ci.yml/badge.svg)](https://github.com/ilkimaydar/Odunc/actions/workflows/ci.yml)
+[![Quickstart in Colab](https://img.shields.io/badge/Colab-Quickstart-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Odunc/blob/main/Odunc_Quickstart.ipynb)
+[![Benchmarks in Colab](https://img.shields.io/badge/Colab-Benchmarks-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Odunc/blob/main/Odunc_Benchmarks.ipynb)
+[![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Odunc-demo)
+<!-- end -->
+
+**Odunc** (from Turkish *ödünç*, borrowed) is for people who run many hard disks. A failure alarm has two parts: a score that says which disk looks worst, and a limit above which somebody is called. Learning a score takes failures, and a new disk type has none: in the public record of Backblaze the fiftieth came about a year after the 500th disk. We tried on 24 disk types which part can be taken from others. The score can. The limit cannot, because healthy disks of one type often count errors that healthy disks of another type hardly ever show.
+
+<p align="center"><img src="results_odunc/figures/origins.png" width="760" alt="Left: failures found of 100 in 24 disk types, with and without failures of their own; all dots lie on the diagonal. Right: false alarms per 100 healthy disks in two weeks. With a limit taken from other types they spread from 0.04 to 11.5, with a limit set on the type's own healthy disks they stay between 0.9 and 1.7. Asked for was 1."></p>
+
+1. **A score that you can use on the first day.** Every disk counts its own errors (SMART attributes 5, 187, 188, 197, 198, 199). Twelve points, learned from 31,468 failures of 38 disk types, turn these counts and their rise within a week into one number. No failure of your own is needed.
+2. **A limit for each of your disk types.** You choose how many false alarms you accept, for example one in a hundred healthy disks within two weeks. Odunc reads the limit off your own healthy disks of the past three months. Until a type has 100 of them it uses the plainest rule: any error count is an alarm.
+
+**Older work.** That a model can serve disk types on which it was not trained is known: M. M. Botezatu and others showed it in 2016 for types of one maker ([doi 10.1145/2939672.2939699](https://doi.org/10.1145/2939672.2939699)), and J. Zhang and others in 2020 with one network for many types ([HDDse, USENIX ATC](https://www.usenix.org/system/files/atc20-zhang-ji.pdf)). S. Han and others give every type its own limit in their comparison of 2024, read off the very period that is judged ([doi 10.1109/ICDM59182.2024.00020](https://doi.org/10.1109/ICDM59182.2024.00020)). We counted what a type's own failures add to a borrowed score, and how far limits miss that were set beforehand. That equal weights are hard to beat goes back to R. M. Dawes, 1979 ([doi 10.1037/0003-066X.34.7.571](https://doi.org/10.1037/0003-066X.34.7.571)).
+
+## Installation and quick start
+
+```bash
+# Python 3.10 or newer; needs numpy alone
+pip install git+https://github.com/ilkimaydar/Odunc
+python -m odunc.selftest  # a few seconds
+```
+
+```python
+from odunc import Alarm, fleet, replay
+
+# invented readings of a new disk type: 3,000 disks, one row for each disk and day
+new = fleet(3000, days=300, worn=0.12, fails=0.05, start="2026-01-01", seed=1)
+
+# after four months: a limit from the disks that are healthy so far
+alarm = Alarm(new, target=0.01, on="2026-05-01")
+print(alarm)
+
+# two weeks later: whom to look at
+calls = alarm.check(on="2026-05-15")
+print(len(calls), "alarms, the first three:")
+for call in calls[:3]:
+    print(call)
+
+# the whole history again, with a new limit every three months
+for p in replay(new)["invented type"]["periods"][:3]:
+    print(p["from"], f"{p['found']} of {p['failures']} failures called in time,",
+          p["false alarms"], "false alarms in", p["healthy windows"], "healthy windows")
+```
+
+prints
+
+```text
+invented type: alarm above 23.3, aims at 1 false alarms per 100 healthy disks in two weeks, set on 2,944 healthy disks; any error count would call 12.2 of 100 of them
+40 alarms, the first three:
+B00819: score 143.1, limit 23.3; 122 pending sectors (+32 in a week), 73 sectors that cannot be read (+14 in a week)
+B02387: score 132.6, limit 23.3; 55 pending sectors (+35 in a week), 22 sectors that cannot be read (+13 in a week), 2 transfer errors
+B01448: score 125.5, limit 23.3; 7 uncorrectable errors (+7 in a week), 9 pending sectors (+9 in a week)
+2026-01-01 34 of 42 failures called in time, 360 false alarms in 2969 healthy windows
+2026-04-02 24 of 38 failures called in time, 46 false alarms in 2930 healthy windows
+2026-07-02 41 of 57 failures called in time, 45 false alarms in 2883 healthy windows
+```
+
+Of these invented disks 12 in 100 carry old error counts that mean nothing. In the first three months there is no limit yet, every error count is an alarm, and healthy disks are called 360 times. From then on it is about 45 times in three months, and as many failures are called.
+
+### With your own disks
+
+Save one row for each disk and day. `smartctl -A` prints the raw values; a counter that a disk does not report stays empty.
+
+```text
+date,serial_number,model,failure,smart_5_raw,smart_187_raw,smart_188_raw,smart_197_raw,smart_198_raw,smart_199_raw
+2026-05-01,ZA1234,ST12000NM0008,0,0,0,0,0,0,0
+```
+
+```bash
+python -m odunc readings.csv --target 0.01            # limits for each type, and the disks with an alarm
+python -m odunc readings.csv --replay                 # what the alarm would have done with this history
+python -m odunc try_me.csv --example                  # no table yet? this writes an invented one first
+```
+
+Every type in the column `model` gets its own limit. In Python the same is `Alarm(Readings.from_csv("readings.csv"))`; `rank(readings)` gives the order without any limit, and `model="equal"` takes equal weights in place of the borrowed points. Set the limits again every three months: disks grow older, and most of these counters hardly ever go back.
+
+**The score is a small table**, so you can also write it as a rule of your monitoring system. Points for each doubling of a counter:
+
+| | 5 reallocated | 187 uncorrectable | 188 timeouts | 197 pending | 198 unreadable | 199 transfer |
+|---|---|---|---|---|---|---|
+| the count itself | 1.0 | 3.0 | 0.1 | 3.8 | 3.7 | 0.1 |
+| its rise within a week | 6.6 | 22.2 | 0.6 | 11.6 | 8.8 | 1.1 |
+
+In full: the sum of points / 4 × round(4 × log2(1 + value)); the exact points stand in [`odunc/borrowed.json`](odunc/borrowed.json).
+
+## What we measured
+
+The public record of Backblaze: 13 years, 763 million rows, one for each disk and day. We went through it type by type in the order of time. Both tests and their bars were fixed before the years that decide them were read.
+
+**Would failures of its own have helped the score?** Hardly. We took the year after the 50th failure of a type and one false alarm per 100 healthy disks. Failures found, mean over 20 types:
+
+| score learned from | of 100 |
+|---|---|
+| other types only | 52.7 |
+| other types and the 50 failures of the type itself | 53.0 |
+| its own 50 failures only | 52.4 |
+| its own 5 failures only | 40.4 |
+| nobody: equal weights | 50.6 |
+| nobody: number of counters above zero | 45.8 |
+
+The gain of 0.3 points has a 95 percent interval from -0.4 to +1.0, and no single type gained five.
+
+**Where may the limit come from?** Asked for was one false alarm per 100 healthy disks in two weeks. "Off by" is the typical factor between that and what came, too many or too few:
+
+| limit set on | off by | fewest and most, over the types |
+|---|---|---|
+| all other disk types | 4.1 | 0.04 and 11.49 |
+| other types of the same maker | 3.8 | |
+| **its own healthy disks, the quarter before** | 1.3 | 0.93 and 1.67 |
+| only 100 of its own healthy disks | 1.95 | |
+| 1,000 of its own healthy disks | 1.4 | |
+
+A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter, 4.8 after three years. All tables: [`results_odunc/tables/tables.md`](results_odunc/tables/tables.md).
+
+**And the plainest rule?** Any error count is an alarm, without score and limit: this finds the most failures. What it cannot do is keep a promise. Over the same 20 types, counted after the tests:
+
+| rule | failures found, of 100 | false alarms per 100: middle type | lowest and highest type |
+|---|---|---|---|
+| any error count is an alarm | 60.2 | 2.2 | 0.2 and 53.9 |
+| **own limit, as this package sets it** | 54.4 | 1.2 | 0.3 and 1.6 |
+| own limit, equal weights in place of the score | 52.4 | 1.3 | 0.9 and 1.9 |
+| limit of all other disk types | 51.2 | 0.3 | 0.04 and 11.5 |
+
+Odunc begins with the plainest rule and changes to an own limit as soon as 100 healthy disks are known. Replayed over the first two years of 30 types this found 59 of 100 of their 4,860 failures, and in no type more than 2.4 false alarms per 100 came. The plainest rule alone found 60, with up to 20.
+
+## Where it does not help
+
+* **Half of the failures come without a sign.** In five of the 20 types fewer than a third could be found, with or without failures of their own.
+* **An alarm is a reason to look, not to replace.** Few disks fail, so many false alarms come with each right one: on the scale of the first table 45 in the median type. If you accept one false alarm in 1,000 healthy disks, it is 6.5, and 37 of 100 failures are still found.
+* **You may not need a learned score.** Equal weights with an own limit found 52.4 of 100 failures where the borrowed points found 54.5. On the scale of the first table they lost 35 points in one type, tested in 2014, when four of the six counters had just come into the record, and 0.3 points on average in the others.
+* **The first three months.** Before a type has healthy disks to set a limit on, any error count finds as many failures as the score does. In six of the 20 types this plain rule also calls fewer healthy disks than an own limit does, and there it stays the best; `print(alarm)` tells how many it would call.
+* **A maker that we have not seen.** Without lenders of the same maker the question stays open: own failures then added 1.2 points, with an interval from -1.2 to +3.4. The record holds HGST, Seagate, Toshiba and WDC, disks of 2 TB and more.
+* **All types as one fleet.** An own limit makes the false alarms of each type predictable. If you only care for the sum over many types, one limit for all is as good or slightly better: 49.5 of 100 failures at 0.43 false alarms per 100, against 47.1 at 0.44 with own limits of the same total.
+* **One operator.** The failures are his: he takes a disk out when it stops, or when its counters look bad. Nothing here was tried on another fleet, and nothing on solid-state disks, which count other things.
+
+## Notebooks for Google Colab
+
+[`Odunc_Quickstart.ipynb`](Odunc_Quickstart.ipynb) lets two invented disk types exchange their limits and shows what happens, in under a minute. [`Odunc_Benchmarks.ipynb`](Odunc_Benchmarks.ipynb) counts all 658 stored numbers of our experiments again, one line each, PASS or FAIL; with `MODE = "FULL"` it fetches the 46 archives from Backblaze and repeats the main run (about half an hour on eight processors). No sign-in to any service is needed.
+
+## Repeating the experiments
+
+| part | machine | time |
+|---|---|---|
+| package, verification, tables, figure | any computer with Python | two minutes |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | an hour together |
+
+```bash
+git clone https://github.com/ilkimaydar/Odunc && cd Odunc
+pip install ".[dev]"
+python verify_odunc_theory.py         # the statements behind the limit, checked by numbers
+python verify_odunc_harness.py        # tests, all numbers again from the stored rows, tables, figure
+python run_odunc_benchmarks.py --list # the runs with their commands and minutes
+```
+
+## What is where
+
+* [`odunc/`](odunc): the package. `core.py` (readings, score, limit, alarm, replay), `borrowed.json` (the points), `made_up.py` (invented disks), `__main__.py` (command line), `selftest.py`.
+* [`study/`](study): programs, plans and results of the experiments; start with [`study/README.md`](study/README.md). [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) names the data and their terms.
+* [`results_odunc/`](results_odunc): tables, figure, list of the runs.
+* [`tests/`](tests): every part of the package against plain loops.
+* [`project.json`](project.json) with name, author, version and addresses; [`sync_metadata.py`](sync_metadata.py) writes them into all other files.
+
+## Questions and faults
+
+Open an issue at https://github.com/ilkimaydar/Odunc/issues with the command, its output and the versions of Python and numpy, or write to ilkim.aydar@udc.edu. Leave serial numbers out.
+
+## Citation
+
+<!-- project: citation -->
+```bibtex
+@software{aydar2026odunc,
+  author = {Aydar, Ilkim},
+  title = {Odunc: failure alarms for hard disk types that have not failed yet: a borrowed score and a limit from your own healthy disks},
+  year = {2026},
+  version = {0.1.0},
+  url = {https://github.com/ilkimaydar/Odunc},
+  note = {a manuscript that describes the method is in preparation}
+}
+```
+<!-- end -->
+
+## Licence
+
+Programs: [MIT](LICENSE). Texts, plans, figure and results: [CC BY 4.0](LICENSE-TEXTS.md). The counts and scores come from Drive Stats by Backblaze, free to use if you name Backblaze as the source and do not sell the data. No daily row is contained; the programs fetch the archives from the operator. See [`THIRD_PARTY.md`](THIRD_PARTY.md).
+
+## How it was made
+
+Claude (Anthropic), a generative artificial intelligence system, wrote and ran the programs under the direction of the authors, who take full responsibility for the content.

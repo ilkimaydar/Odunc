@@ -1,0 +1,1439 @@
+day,rule,called
+11,any count,1.0
+22,any count,0.0
+101,any count,1.0
+104,any count,1.0
+115,any count,1.0
+116,any count,1.0
+135,any count,1.0
+159,any count,1.0
+161,any count,0.0
+184,any count,1.0
+187,any count,1.0
+189,any count,1.0
+192,any count,0.0
+194,any count,1.0
+195,any count,1.0
+196,any count,0.0
+196,any count,1.0
+202,any count,0.0
+205,any count,1.0
+209,any count,1.0
+212,any count,1.0
+213,any count,1.0
+215,any count,1.0
+221,any count,0.0
+223,any count,1.0
+225,any count,1.0
+235,any count,1.0
+240,any count,1.0
+247,any count,1.0
+247,any count,1.0
+247,any count,1.0
+248,any count,1.0
+250,any count,1.0
+254,any count,1.0
+257,any count,1.0
+261,any count,1.0
+265,any count,1.0
+265,any count,1.0
+268,any count,0.0
+269,any count,1.0
+270,any count,1.0
+273,any count,0.0
+275,any count,1.0
+275,any count,1.0
+289,any count,1.0
+292,any count,1.0
+292,any count,1.0
+293,any count,1.0
+293,any count,1.0
+294,any count,0.0
+298,any count,0.0
+299,any count,1.0
+300,any count,0.0
+303,any count,1.0
+304,any count,1.0
+304,any count,1.0
+305,any count,1.0
+310,any count,1.0
+311,any count,1.0
+312,any count,1.0
+312,any count,0.0
+317,any count,1.0
+321,any count,1.0
+322,any count,1.0
+323,any count,1.0
+324,any count,1.0
+324,any count,1.0
+324,any count,1.0
+324,any count,1.0
+325,any count,0.0
+333,any count,1.0
+335,any count,1.0
+335,any count,1.0
+335,any count,1.0
+335,any count,1.0
+340,any count,1.0
+343,any count,0.0
+345,any count,0.0
+345,any count,1.0
+345,any count,1.0
+345,any count,1.0
+348,any count,1.0
+353,any count,1.0
+353,any count,0.0
+353,any count,1.0
+353,any count,1.0
+353,any count,1.0
+356,any count,0.0
+359,any count,1.0
+360,any count,1.0
+362,any count,1.0
+365,any count,1.0
+373,any count,1.0
+373,any count,1.0
+377,any count,1.0
+378,any count,1.0
+381,any count,0.0
+383,any count,0.0
+392,any count,1.0
+402,any count,0.0
+403,any count,0.0
+404,any count,1.0
+404,any count,1.0
+404,any count,1.0
+408,any count,1.0
+408,any count,0.0
+409,any count,1.0
+410,any count,1.0
+411,any count,1.0
+416,any count,1.0
+419,any count,0.0
+420,any count,1.0
+420,any count,0.0
+422,any count,1.0
+423,any count,1.0
+423,any count,1.0
+424,any count,1.0
+425,any count,0.0
+426,any count,0.0
+427,any count,0.0
+427,any count,0.0
+431,any count,1.0
+432,any count,1.0
+433,any count,1.0
+434,any count,1.0
+436,any count,1.0
+436,any count,1.0
+438,any count,0.0
+439,any count,0.0
+440,any count,0.0
+440,any count,1.0
+441,any count,1.0
+444,any count,1.0
+444,any count,1.0
+445,any count,1.0
+450,any count,1.0
+450,any count,1.0
+450,any count,1.0
+450,any count,1.0
+460,any count,0.0
+463,any count,1.0
+464,any count,1.0
+464,any count,0.0
+465,any count,0.0
+465,any count,1.0
+465,any count,1.0
+466,any count,1.0
+467,any count,1.0
+467,any count,1.0
+467,any count,1.0
+468,any count,1.0
+469,any count,1.0
+469,any count,0.0
+472,any count,1.0
+472,any count,1.0
+473,any count,1.0
+476,any count,1.0
+478,any count,1.0
+478,any count,1.0
+478,any count,1.0
+479,any count,1.0
+480,any count,1.0
+480,any count,1.0
+480,any count,1.0
+482,any count,1.0
+482,any count,1.0
+487,any count,1.0
+488,any count,0.0
+489,any count,0.0
+493,any count,0.0
+494,any count,1.0
+494,any count,1.0
+510,any count,0.0
+511,any count,1.0
+511,any count,0.0
+512,any count,0.0
+513,any count,1.0
+514,any count,1.0
+515,any count,1.0
+516,any count,0.0
+517,any count,1.0
+524,any count,1.0
+525,any count,1.0
+525,any count,1.0
+525,any count,1.0
+529,any count,1.0
+532,any count,1.0
+534,any count,1.0
+535,any count,0.0
+535,any count,1.0
+536,any count,1.0
+538,any count,1.0
+541,any count,1.0
+545,any count,0.0
+548,any count,1.0
+549,any count,1.0
+549,any count,0.0
+551,any count,1.0
+552,any count,1.0
+552,any count,1.0
+553,any count,1.0
+553,any count,1.0
+553,any count,1.0
+556,any count,0.0
+557,any count,1.0
+558,any count,1.0
+566,any count,1.0
+577,any count,1.0
+577,any count,1.0
+581,any count,0.0
+582,any count,0.0
+584,any count,1.0
+586,any count,1.0
+587,any count,0.0
+588,any count,0.0
+588,any count,1.0
+589,any count,1.0
+591,any count,1.0
+591,any count,1.0
+593,any count,1.0
+594,any count,0.0
+594,any count,0.0
+596,any count,0.0
+597,any count,1.0
+600,any count,1.0
+602,any count,0.0
+604,any count,1.0
+606,any count,1.0
+609,any count,0.0
+611,any count,1.0
+618,any count,1.0
+619,any count,1.0
+622,any count,1.0
+623,any count,1.0
+623,any count,1.0
+628,any count,1.0
+629,any count,0.0
+634,any count,0.0
+634,any count,1.0
+636,any count,1.0
+639,any count,1.0
+643,any count,1.0
+643,any count,0.0
+644,any count,0.0
+651,any count,0.0
+657,any count,1.0
+657,any count,0.0
+657,any count,0.0
+657,any count,0.0
+662,any count,1.0
+663,any count,1.0
+664,any count,1.0
+664,any count,1.0
+664,any count,1.0
+665,any count,1.0
+665,any count,1.0
+665,any count,1.0
+665,any count,1.0
+665,any count,1.0
+668,any count,1.0
+668,any count,0.0
+671,any count,0.0
+671,any count,1.0
+674,any count,1.0
+674,any count,0.0
+679,any count,0.0
+679,any count,1.0
+682,any count,1.0
+684,any count,1.0
+684,any count,1.0
+687,any count,1.0
+689,any count,1.0
+690,any count,1.0
+692,any count,1.0
+692,any count,1.0
+695,any count,0.0
+698,any count,0.0
+700,any count,1.0
+701,any count,0.0
+705,any count,1.0
+710,any count,1.0
+712,any count,0.0
+712,any count,1.0
+712,any count,1.0
+720,any count,1.0
+724,any count,1.0
+725,any count,0.0
+728,any count,0.0
+11,limit of all other types,1.0
+22,limit of all other types,0.0
+101,limit of all other types,1.0
+104,limit of all other types,1.0
+115,limit of all other types,1.0
+116,limit of all other types,1.0
+135,limit of all other types,1.0
+159,limit of all other types,1.0
+161,limit of all other types,0.0
+184,limit of all other types,1.0
+187,limit of all other types,1.0
+189,limit of all other types,1.0
+192,limit of all other types,0.0
+194,limit of all other types,1.0
+195,limit of all other types,1.0
+196,limit of all other types,0.0
+196,limit of all other types,1.0
+202,limit of all other types,0.0
+205,limit of all other types,1.0
+209,limit of all other types,1.0
+212,limit of all other types,0.0
+213,limit of all other types,1.0
+215,limit of all other types,1.0
+221,limit of all other types,0.0
+223,limit of all other types,1.0
+225,limit of all other types,1.0
+235,limit of all other types,1.0
+240,limit of all other types,1.0
+247,limit of all other types,1.0
+247,limit of all other types,1.0
+247,limit of all other types,1.0
+248,limit of all other types,1.0
+250,limit of all other types,1.0
+254,limit of all other types,1.0
+257,limit of all other types,1.0
+261,limit of all other types,1.0
+265,limit of all other types,1.0
+265,limit of all other types,1.0
+268,limit of all other types,0.0
+269,limit of all other types,1.0
+270,limit of all other types,1.0
+273,limit of all other types,0.0
+275,limit of all other types,1.0
+275,limit of all other types,1.0
+289,limit of all other types,1.0
+292,limit of all other types,1.0
+292,limit of all other types,1.0
+293,limit of all other types,1.0
+293,limit of all other types,0.0
+294,limit of all other types,0.0
+298,limit of all other types,0.0
+299,limit of all other types,1.0
+300,limit of all other types,0.0
+303,limit of all other types,1.0
+304,limit of all other types,0.0
+304,limit of all other types,1.0
+305,limit of all other types,1.0
+310,limit of all other types,1.0
+311,limit of all other types,1.0
+312,limit of all other types,1.0
+312,limit of all other types,0.0
+317,limit of all other types,1.0
+321,limit of all other types,1.0
+322,limit of all other types,0.0
+323,limit of all other types,1.0
+324,limit of all other types,1.0
+324,limit of all other types,1.0
+324,limit of all other types,1.0
+324,limit of all other types,1.0
+325,limit of all other types,0.0
+333,limit of all other types,1.0
+335,limit of all other types,1.0
+335,limit of all other types,1.0
+335,limit of all other types,0.0
+335,limit of all other types,1.0
+340,limit of all other types,1.0
+343,limit of all other types,0.0
+345,limit of all other types,0.0
+345,limit of all other types,1.0
+345,limit of all other types,1.0
+345,limit of all other types,1.0
+348,limit of all other types,1.0
+353,limit of all other types,1.0
+353,limit of all other types,0.0
+353,limit of all other types,1.0
+353,limit of all other types,1.0
+353,limit of all other types,0.0
+356,limit of all other types,0.0
+359,limit of all other types,1.0
+360,limit of all other types,1.0
+362,limit of all other types,1.0
+365,limit of all other types,1.0
+373,limit of all other types,1.0
+373,limit of all other types,1.0
+377,limit of all other types,1.0
+378,limit of all other types,1.0
+381,limit of all other types,0.0
+383,limit of all other types,0.0
+392,limit of all other types,0.0
+402,limit of all other types,0.0
+403,limit of all other types,0.0
+404,limit of all other types,1.0
+404,limit of all other types,0.0
+404,limit of all other types,1.0
+408,limit of all other types,1.0
+408,limit of all other types,0.0
+409,limit of all other types,1.0
+410,limit of all other types,1.0
+411,limit of all other types,1.0
+416,limit of all other types,1.0
+419,limit of all other types,0.0
+420,limit of all other types,1.0
+420,limit of all other types,0.0
+422,limit of all other types,0.0
+423,limit of all other types,1.0
+423,limit of all other types,1.0
+424,limit of all other types,1.0
+425,limit of all other types,0.0
+426,limit of all other types,0.0
+427,limit of all other types,0.0
+427,limit of all other types,0.0
+431,limit of all other types,1.0
+432,limit of all other types,1.0
+433,limit of all other types,1.0
+434,limit of all other types,1.0
+436,limit of all other types,1.0
+436,limit of all other types,1.0
+438,limit of all other types,0.0
+439,limit of all other types,0.0
+440,limit of all other types,0.0
+440,limit of all other types,1.0
+441,limit of all other types,1.0
+444,limit of all other types,1.0
+444,limit of all other types,1.0
+445,limit of all other types,1.0
+450,limit of all other types,0.0
+450,limit of all other types,1.0
+450,limit of all other types,1.0
+450,limit of all other types,1.0
+460,limit of all other types,0.0
+463,limit of all other types,1.0
+464,limit of all other types,1.0
+464,limit of all other types,0.0
+465,limit of all other types,0.0
+465,limit of all other types,1.0
+465,limit of all other types,1.0
+466,limit of all other types,1.0
+467,limit of all other types,1.0
+467,limit of all other types,1.0
+467,limit of all other types,1.0
+468,limit of all other types,1.0
+469,limit of all other types,1.0
+469,limit of all other types,0.0
+472,limit of all other types,1.0
+472,limit of all other types,1.0
+473,limit of all other types,1.0
+476,limit of all other types,0.0
+478,limit of all other types,1.0
+478,limit of all other types,1.0
+478,limit of all other types,1.0
+479,limit of all other types,1.0
+480,limit of all other types,1.0
+480,limit of all other types,1.0
+480,limit of all other types,1.0
+482,limit of all other types,1.0
+482,limit of all other types,0.0
+487,limit of all other types,1.0
+488,limit of all other types,0.0
+489,limit of all other types,0.0
+493,limit of all other types,0.0
+494,limit of all other types,1.0
+494,limit of all other types,1.0
+510,limit of all other types,0.0
+511,limit of all other types,1.0
+511,limit of all other types,0.0
+512,limit of all other types,0.0
+513,limit of all other types,1.0
+514,limit of all other types,1.0
+515,limit of all other types,1.0
+516,limit of all other types,0.0
+517,limit of all other types,1.0
+524,limit of all other types,1.0
+525,limit of all other types,1.0
+525,limit of all other types,1.0
+525,limit of all other types,0.0
+529,limit of all other types,1.0
+532,limit of all other types,1.0
+534,limit of all other types,1.0
+535,limit of all other types,0.0
+535,limit of all other types,1.0
+536,limit of all other types,1.0
+538,limit of all other types,1.0
+541,limit of all other types,1.0
+545,limit of all other types,0.0
+548,limit of all other types,1.0
+549,limit of all other types,1.0
+549,limit of all other types,0.0
+551,limit of all other types,1.0
+552,limit of all other types,1.0
+552,limit of all other types,1.0
+553,limit of all other types,1.0
+553,limit of all other types,1.0
+553,limit of all other types,1.0
+556,limit of all other types,0.0
+557,limit of all other types,1.0
+558,limit of all other types,1.0
+566,limit of all other types,1.0
+577,limit of all other types,1.0
+577,limit of all other types,1.0
+581,limit of all other types,0.0
+582,limit of all other types,0.0
+584,limit of all other types,1.0
+586,limit of all other types,1.0
+587,limit of all other types,0.0
+588,limit of all other types,0.0
+588,limit of all other types,1.0
+589,limit of all other types,1.0
+591,limit of all other types,1.0
+591,limit of all other types,1.0
+593,limit of all other types,1.0
+594,limit of all other types,0.0
+594,limit of all other types,0.0
+596,limit of all other types,0.0
+597,limit of all other types,0.0
+600,limit of all other types,1.0
+602,limit of all other types,0.0
+604,limit of all other types,1.0
+606,limit of all other types,1.0
+609,limit of all other types,0.0
+611,limit of all other types,1.0
+618,limit of all other types,1.0
+619,limit of all other types,1.0
+622,limit of all other types,1.0
+623,limit of all other types,1.0
+623,limit of all other types,1.0
+628,limit of all other types,1.0
+629,limit of all other types,0.0
+634,limit of all other types,0.0
+634,limit of all other types,1.0
+636,limit of all other types,1.0
+639,limit of all other types,1.0
+643,limit of all other types,1.0
+643,limit of all other types,0.0
+644,limit of all other types,0.0
+651,limit of all other types,0.0
+657,limit of all other types,1.0
+657,limit of all other types,0.0
+657,limit of all other types,0.0
+657,limit of all other types,0.0
+662,limit of all other types,1.0
+663,limit of all other types,1.0
+664,limit of all other types,0.0
+664,limit of all other types,1.0
+664,limit of all other types,1.0
+665,limit of all other types,1.0
+665,limit of all other types,1.0
+665,limit of all other types,1.0
+665,limit of all other types,1.0
+665,limit of all other types,0.0
+668,limit of all other types,1.0
+668,limit of all other types,0.0
+671,limit of all other types,0.0
+671,limit of all other types,1.0
+674,limit of all other types,1.0
+674,limit of all other types,0.0
+679,limit of all other types,0.0
+679,limit of all other types,1.0
+682,limit of all other types,1.0
+684,limit of all other types,1.0
+684,limit of all other types,1.0
+687,limit of all other types,1.0
+689,limit of all other types,1.0
+690,limit of all other types,1.0
+692,limit of all other types,1.0
+692,limit of all other types,1.0
+695,limit of all other types,0.0
+698,limit of all other types,0.0
+700,limit of all other types,1.0
+701,limit of all other types,0.0
+705,limit of all other types,1.0
+710,limit of all other types,1.0
+712,limit of all other types,0.0
+712,limit of all other types,1.0
+712,limit of all other types,1.0
+720,limit of all other types,1.0
+724,limit of all other types,1.0
+725,limit of all other types,0.0
+728,limit of all other types,0.0
+11,limit of other types in their first year,1.0
+22,limit of other types in their first year,0.0
+101,limit of other types in their first year,1.0
+104,limit of other types in their first year,1.0
+115,limit of other types in their first year,1.0
+116,limit of other types in their first year,1.0
+135,limit of other types in their first year,1.0
+159,limit of other types in their first year,1.0
+161,limit of other types in their first year,0.0
+184,limit of other types in their first year,1.0
+187,limit of other types in their first year,1.0
+189,limit of other types in their first year,1.0
+192,limit of other types in their first year,0.0
+194,limit of other types in their first year,1.0
+195,limit of other types in their first year,1.0
+196,limit of other types in their first year,0.0
+196,limit of other types in their first year,1.0
+202,limit of other types in their first year,0.0
+205,limit of other types in their first year,1.0
+209,limit of other types in their first year,1.0
+212,limit of other types in their first year,1.0
+213,limit of other types in their first year,1.0
+215,limit of other types in their first year,1.0
+221,limit of other types in their first year,0.0
+223,limit of other types in their first year,1.0
+225,limit of other types in their first year,1.0
+235,limit of other types in their first year,1.0
+240,limit of other types in their first year,1.0
+247,limit of other types in their first year,1.0
+247,limit of other types in their first year,1.0
+247,limit of other types in their first year,1.0
+248,limit of other types in their first year,1.0
+250,limit of other types in their first year,1.0
+254,limit of other types in their first year,1.0
+257,limit of other types in their first year,1.0
+261,limit of other types in their first year,1.0
+265,limit of other types in their first year,1.0
+265,limit of other types in their first year,1.0
+268,limit of other types in their first year,0.0
+269,limit of other types in their first year,1.0
+270,limit of other types in their first year,1.0
+273,limit of other types in their first year,0.0
+275,limit of other types in their first year,1.0
+275,limit of other types in their first year,1.0
+289,limit of other types in their first year,1.0
+292,limit of other types in their first year,1.0
+292,limit of other types in their first year,1.0
+293,limit of other types in their first year,1.0
+293,limit of other types in their first year,1.0
+294,limit of other types in their first year,0.0
+298,limit of other types in their first year,0.0
+299,limit of other types in their first year,1.0
+300,limit of other types in their first year,0.0
+303,limit of other types in their first year,1.0
+304,limit of other types in their first year,1.0
+304,limit of other types in their first year,1.0
+305,limit of other types in their first year,1.0
+310,limit of other types in their first year,1.0
+311,limit of other types in their first year,1.0
+312,limit of other types in their first year,1.0
+312,limit of other types in their first year,0.0
+317,limit of other types in their first year,1.0
+321,limit of other types in their first year,1.0
+322,limit of other types in their first year,1.0
+323,limit of other types in their first year,1.0
+324,limit of other types in their first year,1.0
+324,limit of other types in their first year,1.0
+324,limit of other types in their first year,1.0
+324,limit of other types in their first year,1.0
+325,limit of other types in their first year,0.0
+333,limit of other types in their first year,1.0
+335,limit of other types in their first year,1.0
+335,limit of other types in their first year,1.0
+335,limit of other types in their first year,1.0
+335,limit of other types in their first year,1.0
+340,limit of other types in their first year,1.0
+343,limit of other types in their first year,0.0
+345,limit of other types in their first year,0.0
+345,limit of other types in their first year,1.0
+345,limit of other types in their first year,1.0
+345,limit of other types in their first year,1.0
+348,limit of other types in their first year,1.0
+353,limit of other types in their first year,1.0
+353,limit of other types in their first year,0.0
+353,limit of other types in their first year,1.0
+353,limit of other types in their first year,1.0
+353,limit of other types in their first year,1.0
+356,limit of other types in their first year,0.0
+359,limit of other types in their first year,1.0
+360,limit of other types in their first year,1.0
+362,limit of other types in their first year,1.0
+365,limit of other types in their first year,1.0
+373,limit of other types in their first year,1.0
+373,limit of other types in their first year,1.0
+377,limit of other types in their first year,1.0
+378,limit of other types in their first year,1.0
+381,limit of other types in their first year,0.0
+383,limit of other types in their first year,0.0
+392,limit of other types in their first year,1.0
+402,limit of other types in their first year,0.0
+403,limit of other types in their first year,0.0
+404,limit of other types in their first year,1.0
+404,limit of other types in their first year,1.0
+404,limit of other types in their first year,1.0
+408,limit of other types in their first year,1.0
+408,limit of other types in their first year,0.0
+409,limit of other types in their first year,1.0
+410,limit of other types in their first year,1.0
+411,limit of other types in their first year,1.0
+416,limit of other types in their first year,1.0
+419,limit of other types in their first year,0.0
+420,limit of other types in their first year,1.0
+420,limit of other types in their first year,0.0
+422,limit of other types in their first year,1.0
+423,limit of other types in their first year,1.0
+423,limit of other types in their first year,1.0
+424,limit of other types in their first year,1.0
+425,limit of other types in their first year,0.0
+426,limit of other types in their first year,0.0
+427,limit of other types in their first year,0.0
+427,limit of other types in their first year,0.0
+431,limit of other types in their first year,1.0
+432,limit of other types in their first year,1.0
+433,limit of other types in their first year,1.0
+434,limit of other types in their first year,1.0
+436,limit of other types in their first year,1.0
+436,limit of other types in their first year,1.0
+438,limit of other types in their first year,0.0
+439,limit of other types in their first year,0.0
+440,limit of other types in their first year,0.0
+440,limit of other types in their first year,1.0
+441,limit of other types in their first year,1.0
+444,limit of other types in their first year,1.0
+444,limit of other types in their first year,1.0
+445,limit of other types in their first year,1.0
+450,limit of other types in their first year,1.0
+450,limit of other types in their first year,1.0
+450,limit of other types in their first year,1.0
+450,limit of other types in their first year,1.0
+460,limit of other types in their first year,0.0
+463,limit of other types in their first year,1.0
+464,limit of other types in their first year,1.0
+464,limit of other types in their first year,0.0
+465,limit of other types in their first year,0.0
+465,limit of other types in their first year,1.0
+465,limit of other types in their first year,1.0
+466,limit of other types in their first year,1.0
+467,limit of other types in their first year,1.0
+467,limit of other types in their first year,1.0
+467,limit of other types in their first year,1.0
+468,limit of other types in their first year,1.0
+469,limit of other types in their first year,1.0
+469,limit of other types in their first year,0.0
+472,limit of other types in their first year,1.0
+472,limit of other types in their first year,1.0
+473,limit of other types in their first year,1.0
+476,limit of other types in their first year,1.0
+478,limit of other types in their first year,1.0
+478,limit of other types in their first year,1.0
+478,limit of other types in their first year,1.0
+479,limit of other types in their first year,1.0
+480,limit of other types in their first year,1.0
+480,limit of other types in their first year,1.0
+480,limit of other types in their first year,1.0
+482,limit of other types in their first year,1.0
+482,limit of other types in their first year,1.0
+487,limit of other types in their first year,1.0
+488,limit of other types in their first year,0.0
+489,limit of other types in their first year,0.0
+493,limit of other types in their first year,0.0
+494,limit of other types in their first year,1.0
+494,limit of other types in their first year,1.0
+510,limit of other types in their first year,0.0
+511,limit of other types in their first year,1.0
+511,limit of other types in their first year,0.0
+512,limit of other types in their first year,0.0
+513,limit of other types in their first year,1.0
+514,limit of other types in their first year,1.0
+515,limit of other types in their first year,1.0
+516,limit of other types in their first year,0.0
+517,limit of other types in their first year,1.0
+524,limit of other types in their first year,1.0
+525,limit of other types in their first year,1.0
+525,limit of other types in their first year,1.0
+525,limit of other types in their first year,1.0
+529,limit of other types in their first year,1.0
+532,limit of other types in their first year,1.0
+534,limit of other types in their first year,1.0
+535,limit of other types in their first year,0.0
+535,limit of other types in their first year,1.0
+536,limit of other types in their first year,1.0
+538,limit of other types in their first year,1.0
+541,limit of other types in their first year,1.0
+545,limit of other types in their first year,0.0
+548,limit of other types in their first year,1.0
+549,limit of other types in their first year,1.0
+549,limit of other types in their first year,0.0
+551,limit of other types in their first year,1.0
+552,limit of other types in their first year,1.0
+552,limit of other types in their first year,1.0
+553,limit of other types in their first year,1.0
+553,limit of other types in their first year,1.0
+553,limit of other types in their first year,1.0
+556,limit of other types in their first year,0.0
+557,limit of other types in their first year,1.0
+558,limit of other types in their first year,1.0
+566,limit of other types in their first year,1.0
+577,limit of other types in their first year,1.0
+577,limit of other types in their first year,1.0
+581,limit of other types in their first year,0.0
+582,limit of other types in their first year,0.0
+584,limit of other types in their first year,1.0
+586,limit of other types in their first year,1.0
+587,limit of other types in their first year,0.0
+588,limit of other types in their first year,0.0
+588,limit of other types in their first year,1.0
+589,limit of other types in their first year,1.0
+591,limit of other types in their first year,1.0
+591,limit of other types in their first year,1.0
+593,limit of other types in their first year,1.0
+594,limit of other types in their first year,0.0
+594,limit of other types in their first year,0.0
+596,limit of other types in their first year,0.0
+597,limit of other types in their first year,1.0
+600,limit of other types in their first year,1.0
+602,limit of other types in their first year,0.0
+604,limit of other types in their first year,1.0
+606,limit of other types in their first year,1.0
+609,limit of other types in their first year,0.0
+611,limit of other types in their first year,1.0
+618,limit of other types in their first year,1.0
+619,limit of other types in their first year,1.0
+622,limit of other types in their first year,1.0
+623,limit of other types in their first year,1.0
+623,limit of other types in their first year,1.0
+628,limit of other types in their first year,1.0
+629,limit of other types in their first year,0.0
+634,limit of other types in their first year,0.0
+634,limit of other types in their first year,1.0
+636,limit of other types in their first year,1.0
+639,limit of other types in their first year,1.0
+643,limit of other types in their first year,1.0
+643,limit of other types in their first year,0.0
+644,limit of other types in their first year,0.0
+651,limit of other types in their first year,0.0
+657,limit of other types in their first year,1.0
+657,limit of other types in their first year,0.0
+657,limit of other types in their first year,0.0
+657,limit of other types in their first year,0.0
+662,limit of other types in their first year,1.0
+663,limit of other types in their first year,1.0
+664,limit of other types in their first year,1.0
+664,limit of other types in their first year,1.0
+664,limit of other types in their first year,1.0
+665,limit of other types in their first year,1.0
+665,limit of other types in their first year,1.0
+665,limit of other types in their first year,1.0
+665,limit of other types in their first year,1.0
+665,limit of other types in their first year,1.0
+668,limit of other types in their first year,1.0
+668,limit of other types in their first year,0.0
+671,limit of other types in their first year,0.0
+671,limit of other types in their first year,1.0
+674,limit of other types in their first year,1.0
+674,limit of other types in their first year,0.0
+679,limit of other types in their first year,0.0
+679,limit of other types in their first year,1.0
+682,limit of other types in their first year,1.0
+684,limit of other types in their first year,1.0
+684,limit of other types in their first year,1.0
+687,limit of other types in their first year,1.0
+689,limit of other types in their first year,1.0
+690,limit of other types in their first year,1.0
+692,limit of other types in their first year,1.0
+692,limit of other types in their first year,1.0
+695,limit of other types in their first year,0.0
+698,limit of other types in their first year,0.0
+700,limit of other types in their first year,1.0
+701,limit of other types in their first year,0.0
+705,limit of other types in their first year,1.0
+710,limit of other types in their first year,1.0
+712,limit of other types in their first year,0.0
+712,limit of other types in their first year,1.0
+712,limit of other types in their first year,1.0
+720,limit of other types in their first year,1.0
+724,limit of other types in their first year,1.0
+725,limit of other types in their first year,0.0
+728,limit of other types in their first year,0.0
+101,limit of its own healthy disks so far,1.0
+104,limit of its own healthy disks so far,1.0
+115,limit of its own healthy disks so far,1.0
+116,limit of its own healthy disks so far,1.0
+135,limit of its own healthy disks so far,1.0
+159,limit of its own healthy disks so far,1.0
+161,limit of its own healthy disks so far,0.008
+184,limit of its own healthy disks so far,1.0
+187,limit of its own healthy disks so far,1.0
+189,limit of its own healthy disks so far,1.0
+192,limit of its own healthy disks so far,0.008
+194,limit of its own healthy disks so far,1.0
+195,limit of its own healthy disks so far,1.0
+196,limit of its own healthy disks so far,0.008
+196,limit of its own healthy disks so far,1.0
+202,limit of its own healthy disks so far,0.008
+205,limit of its own healthy disks so far,1.0
+209,limit of its own healthy disks so far,1.0
+212,limit of its own healthy disks so far,1.0
+213,limit of its own healthy disks so far,1.0
+215,limit of its own healthy disks so far,1.0
+221,limit of its own healthy disks so far,0.008
+223,limit of its own healthy disks so far,1.0
+225,limit of its own healthy disks so far,1.0
+235,limit of its own healthy disks so far,1.0
+240,limit of its own healthy disks so far,1.0
+247,limit of its own healthy disks so far,1.0
+247,limit of its own healthy disks so far,1.0
+247,limit of its own healthy disks so far,1.0
+248,limit of its own healthy disks so far,1.0
+250,limit of its own healthy disks so far,1.0
+254,limit of its own healthy disks so far,1.0
+257,limit of its own healthy disks so far,1.0
+261,limit of its own healthy disks so far,1.0
+265,limit of its own healthy disks so far,1.0
+265,limit of its own healthy disks so far,1.0
+268,limit of its own healthy disks so far,0.008
+269,limit of its own healthy disks so far,1.0
+270,limit of its own healthy disks so far,1.0
+273,limit of its own healthy disks so far,0.008
+275,limit of its own healthy disks so far,1.0
+275,limit of its own healthy disks so far,1.0
+289,limit of its own healthy disks so far,1.0
+292,limit of its own healthy disks so far,1.0
+292,limit of its own healthy disks so far,1.0
+293,limit of its own healthy disks so far,1.0
+293,limit of its own healthy disks so far,1.0
+294,limit of its own healthy disks so far,0.009
+298,limit of its own healthy disks so far,0.009
+299,limit of its own healthy disks so far,1.0
+300,limit of its own healthy disks so far,0.009
+303,limit of its own healthy disks so far,1.0
+304,limit of its own healthy disks so far,1.0
+304,limit of its own healthy disks so far,1.0
+305,limit of its own healthy disks so far,1.0
+310,limit of its own healthy disks so far,1.0
+311,limit of its own healthy disks so far,1.0
+312,limit of its own healthy disks so far,1.0
+312,limit of its own healthy disks so far,0.009
+317,limit of its own healthy disks so far,1.0
+321,limit of its own healthy disks so far,1.0
+322,limit of its own healthy disks so far,1.0
+323,limit of its own healthy disks so far,1.0
+324,limit of its own healthy disks so far,1.0
+324,limit of its own healthy disks so far,1.0
+324,limit of its own healthy disks so far,1.0
+324,limit of its own healthy disks so far,1.0
+325,limit of its own healthy disks so far,0.009
+333,limit of its own healthy disks so far,1.0
+335,limit of its own healthy disks so far,1.0
+335,limit of its own healthy disks so far,1.0
+335,limit of its own healthy disks so far,1.0
+335,limit of its own healthy disks so far,1.0
+340,limit of its own healthy disks so far,1.0
+343,limit of its own healthy disks so far,0.009
+345,limit of its own healthy disks so far,0.009
+345,limit of its own healthy disks so far,1.0
+345,limit of its own healthy disks so far,1.0
+345,limit of its own healthy disks so far,1.0
+348,limit of its own healthy disks so far,1.0
+353,limit of its own healthy disks so far,1.0
+353,limit of its own healthy disks so far,0.009
+353,limit of its own healthy disks so far,1.0
+353,limit of its own healthy disks so far,1.0
+353,limit of its own healthy disks so far,1.0
+356,limit of its own healthy disks so far,0.009
+359,limit of its own healthy disks so far,1.0
+360,limit of its own healthy disks so far,1.0
+362,limit of its own healthy disks so far,1.0
+365,limit of its own healthy disks so far,1.0
+373,limit of its own healthy disks so far,1.0
+373,limit of its own healthy disks so far,1.0
+377,limit of its own healthy disks so far,1.0
+378,limit of its own healthy disks so far,1.0
+381,limit of its own healthy disks so far,0.008
+383,limit of its own healthy disks so far,0.008
+392,limit of its own healthy disks so far,1.0
+402,limit of its own healthy disks so far,0.008
+403,limit of its own healthy disks so far,0.008
+404,limit of its own healthy disks so far,1.0
+404,limit of its own healthy disks so far,1.0
+404,limit of its own healthy disks so far,1.0
+408,limit of its own healthy disks so far,1.0
+408,limit of its own healthy disks so far,0.008
+409,limit of its own healthy disks so far,1.0
+410,limit of its own healthy disks so far,1.0
+411,limit of its own healthy disks so far,1.0
+416,limit of its own healthy disks so far,1.0
+419,limit of its own healthy disks so far,0.008
+420,limit of its own healthy disks so far,1.0
+420,limit of its own healthy disks so far,0.008
+422,limit of its own healthy disks so far,1.0
+423,limit of its own healthy disks so far,1.0
+423,limit of its own healthy disks so far,1.0
+424,limit of its own healthy disks so far,1.0
+425,limit of its own healthy disks so far,0.008
+426,limit of its own healthy disks so far,0.008
+427,limit of its own healthy disks so far,0.008
+427,limit of its own healthy disks so far,0.008
+431,limit of its own healthy disks so far,1.0
+432,limit of its own healthy disks so far,1.0
+433,limit of its own healthy disks so far,1.0
+434,limit of its own healthy disks so far,1.0
+436,limit of its own healthy disks so far,1.0
+436,limit of its own healthy disks so far,1.0
+438,limit of its own healthy disks so far,0.008
+439,limit of its own healthy disks so far,0.008
+440,limit of its own healthy disks so far,0.0
+440,limit of its own healthy disks so far,1.0
+441,limit of its own healthy disks so far,1.0
+444,limit of its own healthy disks so far,1.0
+444,limit of its own healthy disks so far,1.0
+445,limit of its own healthy disks so far,1.0
+450,limit of its own healthy disks so far,1.0
+450,limit of its own healthy disks so far,1.0
+450,limit of its own healthy disks so far,1.0
+450,limit of its own healthy disks so far,1.0
+460,limit of its own healthy disks so far,0.008
+463,limit of its own healthy disks so far,1.0
+464,limit of its own healthy disks so far,1.0
+464,limit of its own healthy disks so far,0.008
+465,limit of its own healthy disks so far,0.008
+465,limit of its own healthy disks so far,1.0
+465,limit of its own healthy disks so far,1.0
+466,limit of its own healthy disks so far,1.0
+467,limit of its own healthy disks so far,1.0
+467,limit of its own healthy disks so far,1.0
+467,limit of its own healthy disks so far,1.0
+468,limit of its own healthy disks so far,1.0
+469,limit of its own healthy disks so far,1.0
+469,limit of its own healthy disks so far,0.008
+472,limit of its own healthy disks so far,1.0
+472,limit of its own healthy disks so far,1.0
+473,limit of its own healthy disks so far,1.0
+476,limit of its own healthy disks so far,1.0
+478,limit of its own healthy disks so far,1.0
+478,limit of its own healthy disks so far,1.0
+478,limit of its own healthy disks so far,1.0
+479,limit of its own healthy disks so far,1.0
+480,limit of its own healthy disks so far,1.0
+480,limit of its own healthy disks so far,1.0
+480,limit of its own healthy disks so far,1.0
+482,limit of its own healthy disks so far,1.0
+482,limit of its own healthy disks so far,1.0
+487,limit of its own healthy disks so far,1.0
+488,limit of its own healthy disks so far,0.008
+489,limit of its own healthy disks so far,0.008
+493,limit of its own healthy disks so far,0.008
+494,limit of its own healthy disks so far,1.0
+494,limit of its own healthy disks so far,1.0
+510,limit of its own healthy disks so far,0.008
+511,limit of its own healthy disks so far,1.0
+511,limit of its own healthy disks so far,0.008
+512,limit of its own healthy disks so far,0.008
+513,limit of its own healthy disks so far,1.0
+514,limit of its own healthy disks so far,1.0
+515,limit of its own healthy disks so far,1.0
+516,limit of its own healthy disks so far,0.008
+517,limit of its own healthy disks so far,1.0
+524,limit of its own healthy disks so far,1.0
+525,limit of its own healthy disks so far,1.0
+525,limit of its own healthy disks so far,1.0
+525,limit of its own healthy disks so far,1.0
+529,limit of its own healthy disks so far,1.0
+532,limit of its own healthy disks so far,1.0
+534,limit of its own healthy disks so far,1.0
+535,limit of its own healthy disks so far,0.008
+535,limit of its own healthy disks so far,1.0
+536,limit of its own healthy disks so far,1.0
+538,limit of its own healthy disks so far,1.0
+541,limit of its own healthy disks so far,1.0
+545,limit of its own healthy disks so far,0.008
+548,limit of its own healthy disks so far,1.0
+549,limit of its own healthy disks so far,1.0
+549,limit of its own healthy disks so far,0.008
+551,limit of its own healthy disks so far,1.0
+552,limit of its own healthy disks so far,1.0
+552,limit of its own healthy disks so far,1.0
+553,limit of its own healthy disks so far,1.0
+553,limit of its own healthy disks so far,1.0
+553,limit of its own healthy disks so far,1.0
+556,limit of its own healthy disks so far,0.008
+557,limit of its own healthy disks so far,1.0
+558,limit of its own healthy disks so far,1.0
+566,limit of its own healthy disks so far,1.0
+577,limit of its own healthy disks so far,1.0
+577,limit of its own healthy disks so far,1.0
+581,limit of its own healthy disks so far,0.008
+582,limit of its own healthy disks so far,0.008
+584,limit of its own healthy disks so far,1.0
+586,limit of its own healthy disks so far,1.0
+587,limit of its own healthy disks so far,0.008
+588,limit of its own healthy disks so far,0.008
+588,limit of its own healthy disks so far,1.0
+589,limit of its own healthy disks so far,1.0
+591,limit of its own healthy disks so far,1.0
+591,limit of its own healthy disks so far,1.0
+593,limit of its own healthy disks so far,1.0
+594,limit of its own healthy disks so far,0.008
+594,limit of its own healthy disks so far,0.008
+596,limit of its own healthy disks so far,0.008
+597,limit of its own healthy disks so far,1.0
+600,limit of its own healthy disks so far,1.0
+602,limit of its own healthy disks so far,0.008
+604,limit of its own healthy disks so far,1.0
+606,limit of its own healthy disks so far,1.0
+609,limit of its own healthy disks so far,0.008
+611,limit of its own healthy disks so far,1.0
+618,limit of its own healthy disks so far,1.0
+619,limit of its own healthy disks so far,1.0
+622,limit of its own healthy disks so far,1.0
+623,limit of its own healthy disks so far,1.0
+623,limit of its own healthy disks so far,1.0
+628,limit of its own healthy disks so far,1.0
+629,limit of its own healthy disks so far,0.008
+634,limit of its own healthy disks so far,0.008
+634,limit of its own healthy disks so far,1.0
+636,limit of its own healthy disks so far,1.0
+639,limit of its own healthy disks so far,1.0
+643,limit of its own healthy disks so far,1.0
+643,limit of its own healthy disks so far,0.008
+644,limit of its own healthy disks so far,0.008
+651,limit of its own healthy disks so far,0.008
+657,limit of its own healthy disks so far,1.0
+657,limit of its own healthy disks so far,0.008
+657,limit of its own healthy disks so far,0.008
+657,limit of its own healthy disks so far,0.008
+662,limit of its own healthy disks so far,1.0
+663,limit of its own healthy disks so far,1.0
+664,limit of its own healthy disks so far,1.0
+664,limit of its own healthy disks so far,1.0
+664,limit of its own healthy disks so far,1.0
+665,limit of its own healthy disks so far,1.0
+665,limit of its own healthy disks so far,1.0
+665,limit of its own healthy disks so far,1.0
+665,limit of its own healthy disks so far,1.0
+665,limit of its own healthy disks so far,1.0
+668,limit of its own healthy disks so far,1.0
+668,limit of its own healthy disks so far,0.008
+671,limit of its own healthy disks so far,0.008
+671,limit of its own healthy disks so far,1.0
+674,limit of its own healthy disks so far,1.0
+674,limit of its own healthy disks so far,0.008
+679,limit of its own healthy disks so far,0.008
+679,limit of its own healthy disks so far,1.0
+682,limit of its own healthy disks so far,1.0
+684,limit of its own healthy disks so far,1.0
+684,limit of its own healthy disks so far,1.0
+687,limit of its own healthy disks so far,1.0
+689,limit of its own healthy disks so far,1.0
+690,limit of its own healthy disks so far,1.0
+692,limit of its own healthy disks so far,1.0
+692,limit of its own healthy disks so far,1.0
+695,limit of its own healthy disks so far,0.008
+698,limit of its own healthy disks so far,0.008
+700,limit of its own healthy disks so far,1.0
+701,limit of its own healthy disks so far,0.008
+705,limit of its own healthy disks so far,1.0
+710,limit of its own healthy disks so far,1.0
+712,limit of its own healthy disks so far,0.008
+712,limit of its own healthy disks so far,1.0
+712,limit of its own healthy disks so far,1.0
+720,limit of its own healthy disks so far,1.0
+724,limit of its own healthy disks so far,1.0
+725,limit of its own healthy disks so far,0.008
+728,limit of its own healthy disks so far,0.008
+11,wait for 50 failures of its own,0.0
+22,wait for 50 failures of its own,0.0
+101,wait for 50 failures of its own,0.0
+104,wait for 50 failures of its own,0.0
+115,wait for 50 failures of its own,0.0
+116,wait for 50 failures of its own,0.0
+135,wait for 50 failures of its own,0.0
+159,wait for 50 failures of its own,0.0
+161,wait for 50 failures of its own,0.0
+184,wait for 50 failures of its own,0.0
+187,wait for 50 failures of its own,0.0
+189,wait for 50 failures of its own,0.0
+192,wait for 50 failures of its own,0.0
+194,wait for 50 failures of its own,0.0
+195,wait for 50 failures of its own,0.0
+196,wait for 50 failures of its own,0.0
+196,wait for 50 failures of its own,0.0
+202,wait for 50 failures of its own,0.0
+205,wait for 50 failures of its own,0.0
+209,wait for 50 failures of its own,0.0
+212,wait for 50 failures of its own,0.0
+213,wait for 50 failures of its own,0.0
+215,wait for 50 failures of its own,0.0
+221,wait for 50 failures of its own,0.0
+223,wait for 50 failures of its own,0.0
+225,wait for 50 failures of its own,0.0
+235,wait for 50 failures of its own,0.0
+240,wait for 50 failures of its own,0.0
+247,wait for 50 failures of its own,0.0
+247,wait for 50 failures of its own,0.0
+247,wait for 50 failures of its own,0.0
+248,wait for 50 failures of its own,0.0
+250,wait for 50 failures of its own,0.0
+254,wait for 50 failures of its own,0.0
+257,wait for 50 failures of its own,0.0
+261,wait for 50 failures of its own,0.0
+265,wait for 50 failures of its own,0.0
+265,wait for 50 failures of its own,0.0
+268,wait for 50 failures of its own,0.0
+269,wait for 50 failures of its own,0.0
+270,wait for 50 failures of its own,0.0
+273,wait for 50 failures of its own,0.0
+275,wait for 50 failures of its own,0.0
+275,wait for 50 failures of its own,0.0
+289,wait for 50 failures of its own,0.0
+292,wait for 50 failures of its own,0.0
+292,wait for 50 failures of its own,0.0
+293,wait for 50 failures of its own,0.0
+293,wait for 50 failures of its own,0.0
+294,wait for 50 failures of its own,0.0
+298,wait for 50 failures of its own,0.009
+299,wait for 50 failures of its own,1.0
+300,wait for 50 failures of its own,0.009
+303,wait for 50 failures of its own,1.0
+304,wait for 50 failures of its own,1.0
+304,wait for 50 failures of its own,1.0
+305,wait for 50 failures of its own,1.0
+310,wait for 50 failures of its own,1.0
+311,wait for 50 failures of its own,1.0
+312,wait for 50 failures of its own,1.0
+312,wait for 50 failures of its own,0.009
+317,wait for 50 failures of its own,1.0
+321,wait for 50 failures of its own,1.0
+322,wait for 50 failures of its own,1.0
+323,wait for 50 failures of its own,1.0
+324,wait for 50 failures of its own,1.0
+324,wait for 50 failures of its own,1.0
+324,wait for 50 failures of its own,1.0
+324,wait for 50 failures of its own,1.0
+325,wait for 50 failures of its own,0.009
+333,wait for 50 failures of its own,1.0
+335,wait for 50 failures of its own,1.0
+335,wait for 50 failures of its own,1.0
+335,wait for 50 failures of its own,1.0
+335,wait for 50 failures of its own,1.0
+340,wait for 50 failures of its own,1.0
+343,wait for 50 failures of its own,0.009
+345,wait for 50 failures of its own,0.009
+345,wait for 50 failures of its own,1.0
+345,wait for 50 failures of its own,1.0
+345,wait for 50 failures of its own,1.0
+348,wait for 50 failures of its own,1.0
+353,wait for 50 failures of its own,1.0
+353,wait for 50 failures of its own,0.009
+353,wait for 50 failures of its own,1.0
+353,wait for 50 failures of its own,1.0
+353,wait for 50 failures of its own,1.0
+356,wait for 50 failures of its own,0.009
+359,wait for 50 failures of its own,1.0
+360,wait for 50 failures of its own,1.0
+362,wait for 50 failures of its own,1.0
+365,wait for 50 failures of its own,1.0
+373,wait for 50 failures of its own,1.0
+373,wait for 50 failures of its own,1.0
+377,wait for 50 failures of its own,1.0
+378,wait for 50 failures of its own,1.0
+381,wait for 50 failures of its own,0.009
+383,wait for 50 failures of its own,0.009
+392,wait for 50 failures of its own,1.0
+402,wait for 50 failures of its own,0.009
+403,wait for 50 failures of its own,0.009
+404,wait for 50 failures of its own,1.0
+404,wait for 50 failures of its own,1.0
+404,wait for 50 failures of its own,1.0
+408,wait for 50 failures of its own,1.0
+408,wait for 50 failures of its own,0.009
+409,wait for 50 failures of its own,1.0
+410,wait for 50 failures of its own,1.0
+411,wait for 50 failures of its own,1.0
+416,wait for 50 failures of its own,1.0
+419,wait for 50 failures of its own,0.009
+420,wait for 50 failures of its own,1.0
+420,wait for 50 failures of its own,0.009
+422,wait for 50 failures of its own,1.0
+423,wait for 50 failures of its own,1.0
+423,wait for 50 failures of its own,1.0
+424,wait for 50 failures of its own,1.0
+425,wait for 50 failures of its own,0.009
+426,wait for 50 failures of its own,0.009
+427,wait for 50 failures of its own,0.009
+427,wait for 50 failures of its own,0.009
+431,wait for 50 failures of its own,1.0
+432,wait for 50 failures of its own,1.0
+433,wait for 50 failures of its own,1.0
+434,wait for 50 failures of its own,1.0
+436,wait for 50 failures of its own,1.0
+436,wait for 50 failures of its own,1.0
+438,wait for 50 failures of its own,0.009
+439,wait for 50 failures of its own,0.009
+440,wait for 50 failures of its own,0.0
+440,wait for 50 failures of its own,1.0
+441,wait for 50 failures of its own,1.0
+444,wait for 50 failures of its own,1.0
+444,wait for 50 failures of its own,1.0
+445,wait for 50 failures of its own,1.0
+450,wait for 50 failures of its own,1.0
+450,wait for 50 failures of its own,1.0
+450,wait for 50 failures of its own,1.0
+450,wait for 50 failures of its own,1.0
+460,wait for 50 failures of its own,0.009
+463,wait for 50 failures of its own,1.0
+464,wait for 50 failures of its own,1.0
+464,wait for 50 failures of its own,0.009
+465,wait for 50 failures of its own,0.009
+465,wait for 50 failures of its own,1.0
+465,wait for 50 failures of its own,1.0
+466,wait for 50 failures of its own,1.0
+467,wait for 50 failures of its own,1.0
+467,wait for 50 failures of its own,1.0
+467,wait for 50 failures of its own,1.0
+468,wait for 50 failures of its own,1.0
+469,wait for 50 failures of its own,1.0
+469,wait for 50 failures of its own,0.009
+472,wait for 50 failures of its own,1.0
+472,wait for 50 failures of its own,1.0
+473,wait for 50 failures of its own,1.0
+476,wait for 50 failures of its own,1.0
+478,wait for 50 failures of its own,1.0
+478,wait for 50 failures of its own,1.0
+478,wait for 50 failures of its own,1.0
+479,wait for 50 failures of its own,1.0
+480,wait for 50 failures of its own,1.0
+480,wait for 50 failures of its own,1.0
+480,wait for 50 failures of its own,1.0
+482,wait for 50 failures of its own,1.0
+482,wait for 50 failures of its own,1.0
+487,wait for 50 failures of its own,1.0
+488,wait for 50 failures of its own,0.009
+489,wait for 50 failures of its own,0.009
+493,wait for 50 failures of its own,0.009
+494,wait for 50 failures of its own,1.0
+494,wait for 50 failures of its own,1.0
+510,wait for 50 failures of its own,0.009
+511,wait for 50 failures of its own,1.0
+511,wait for 50 failures of its own,0.009
+512,wait for 50 failures of its own,0.009
+513,wait for 50 failures of its own,1.0
+514,wait for 50 failures of its own,1.0
+515,wait for 50 failures of its own,1.0
+516,wait for 50 failures of its own,0.009
+517,wait for 50 failures of its own,1.0
+524,wait for 50 failures of its own,1.0
+525,wait for 50 failures of its own,1.0
+525,wait for 50 failures of its own,1.0
+525,wait for 50 failures of its own,1.0
+529,wait for 50 failures of its own,1.0
+532,wait for 50 failures of its own,1.0
+534,wait for 50 failures of its own,1.0
+535,wait for 50 failures of its own,0.009
+535,wait for 50 failures of its own,1.0
+536,wait for 50 failures of its own,1.0
+538,wait for 50 failures of its own,1.0
+541,wait for 50 failures of its own,1.0
+545,wait for 50 failures of its own,0.009
+548,wait for 50 failures of its own,1.0
+549,wait for 50 failures of its own,1.0
+549,wait for 50 failures of its own,0.009
+551,wait for 50 failures of its own,1.0
+552,wait for 50 failures of its own,1.0
+552,wait for 50 failures of its own,1.0
+553,wait for 50 failures of its own,1.0
+553,wait for 50 failures of its own,1.0
+553,wait for 50 failures of its own,1.0
+556,wait for 50 failures of its own,0.009
+557,wait for 50 failures of its own,1.0
+558,wait for 50 failures of its own,1.0
+566,wait for 50 failures of its own,1.0
+577,wait for 50 failures of its own,1.0
+577,wait for 50 failures of its own,1.0
+581,wait for 50 failures of its own,0.009
+582,wait for 50 failures of its own,0.009
+584,wait for 50 failures of its own,1.0
+586,wait for 50 failures of its own,1.0
+587,wait for 50 failures of its own,0.009
+588,wait for 50 failures of its own,0.009
+588,wait for 50 failures of its own,1.0
+589,wait for 50 failures of its own,1.0
+591,wait for 50 failures of its own,1.0
+591,wait for 50 failures of its own,1.0
+593,wait for 50 failures of its own,1.0
+594,wait for 50 failures of its own,0.009
+594,wait for 50 failures of its own,0.009
+596,wait for 50 failures of its own,0.009
+597,wait for 50 failures of its own,1.0
+600,wait for 50 failures of its own,1.0
+602,wait for 50 failures of its own,0.009
+604,wait for 50 failures of its own,1.0
+606,wait for 50 failures of its own,1.0
+609,wait for 50 failures of its own,0.009
+611,wait for 50 failures of its own,1.0
+618,wait for 50 failures of its own,1.0
+619,wait for 50 failures of its own,1.0
+622,wait for 50 failures of its own,1.0
+623,wait for 50 failures of its own,1.0
+623,wait for 50 failures of its own,1.0
+628,wait for 50 failures of its own,1.0
+629,wait for 50 failures of its own,0.009
+634,wait for 50 failures of its own,0.009
+634,wait for 50 failures of its own,1.0
+636,wait for 50 failures of its own,1.0
+639,wait for 50 failures of its own,1.0
+643,wait for 50 failures of its own,1.0
+643,wait for 50 failures of its own,0.008
+644,wait for 50 failures of its own,0.008
+651,wait for 50 failures of its own,0.008
+657,wait for 50 failures of its own,1.0
+657,wait for 50 failures of its own,0.008
+657,wait for 50 failures of its own,0.008
+657,wait for 50 failures of its own,0.008
+662,wait for 50 failures of its own,1.0
+663,wait for 50 failures of its own,1.0
+664,wait for 50 failures of its own,1.0
+664,wait for 50 failures of its own,1.0
+664,wait for 50 failures of its own,1.0
+665,wait for 50 failures of its own,1.0
+665,wait for 50 failures of its own,1.0
+665,wait for 50 failures of its own,1.0
+665,wait for 50 failures of its own,1.0
+665,wait for 50 failures of its own,1.0
+668,wait for 50 failures of its own,1.0
+668,wait for 50 failures of its own,0.008
+671,wait for 50 failures of its own,0.008
+671,wait for 50 failures of its own,1.0
+674,wait for 50 failures of its own,1.0
+674,wait for 50 failures of its own,0.008
+679,wait for 50 failures of its own,0.008
+679,wait for 50 failures of its own,1.0
+682,wait for 50 failures of its own,1.0
+684,wait for 50 failures of its own,1.0
+684,wait for 50 failures of its own,1.0
+687,wait for 50 failures of its own,1.0
+689,wait for 50 failures of its own,1.0
+690,wait for 50 failures of its own,1.0
+692,wait for 50 failures of its own,1.0
+692,wait for 50 failures of its own,1.0
+695,wait for 50 failures of its own,0.008
+698,wait for 50 failures of its own,0.008
+700,wait for 50 failures of its own,1.0
+701,wait for 50 failures of its own,0.008
+705,wait for 50 failures of its own,1.0
+710,wait for 50 failures of its own,1.0
+712,wait for 50 failures of its own,0.008
+712,wait for 50 failures of its own,1.0
+712,wait for 50 failures of its own,1.0
+720,wait for 50 failures of its own,1.0
+724,wait for 50 failures of its own,1.0
+725,wait for 50 failures of its own,0.008
+728,wait for 50 failures of its own,0.008

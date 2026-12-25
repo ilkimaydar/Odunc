@@ -1,0 +1,9 @@
+SHA-256 of the program and of the rule by which a disk type counts, written on 2026-12-25T15:51:19Z, before a run had given any count. The rule stands in the first lines of newtype/count.py.
+d86a72ee98abca585665d428480d5057453739c568a89f663cb068184dea1926  newtype/__init__.py
+7aa8535152f049235b1db2cda5ac4dfe4ccafffb341772417e64c2f8f5f5fe17  newtype/record.py
+74d2432cc1b446397ad302899d29960c02fffefddfe8a10eadc8a39a6bb509e4  newtype/count.py
+d9f64ab2888095334e9fd3ede843b7e2ed66e2364c11549cccc95335bd83f838  run.sh
+81cc16dd8c320f7373843e37f9b3515bf8c814a50b74b63fc166e40cedff7ffd  tests/test_count.py
+7ba3c52fba7265a42dd2a1e9435de448dddd4deb757fe7f2f2493058985e6f50  tests/make_record.py
+Two earlier starts of this program ended without a count, because one table of the record ends its lines with carriage returns. The rule was the same in all three.
+The count gave 24 types in 16 families, so the tests take the 50th failure. SHA-256 of the list of types, families and days: 9a71e521e0bade345ce13b01960b04fb84b8a4e6eadbb79e2a5deedb8db78cec

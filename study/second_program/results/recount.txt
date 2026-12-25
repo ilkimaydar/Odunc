@@ -1,0 +1,31 @@
+HMS5C4040ALE640    failures   37 healthy  19162 | N 0.3243 O 0.3261 | miss common 3.40 own 1.17 | largest difference to the run 0.000000
+HMS5C4040BLE640    failures   85 healthy  19161 | N 0.2941 O 0.2983 | miss common 6.71 own 1.23 | largest difference to the run 0.000000
+HUH721212ALE600    failures   31 healthy   9976 | N 0.8710 O 0.8710 | miss common 1.08 own 1.06 | largest difference to the run 0.000000
+HUH721212ALE604    failures   69 healthy  19173 | N 0.2561 O 0.2572 | miss common 5.31 own 1.23 | largest difference to the run 0.000000
+HUH721212ALN604    failures   42 healthy  19214 | N 0.5952 O 0.5952 | miss common 7.46 own 1.31 | largest difference to the run 0.000000
+MG07ACA14TA        failures  136 healthy  19071 | N 0.2206 O 0.2217 | miss common 18.25 own 1.36 | largest difference to the run 0.000000
+MG08ACA16TA        failures  432 healthy  19491 | N 0.6200 O 0.6331 | miss common 9.80 own 1.31 | largest difference to the run 0.000000
+MG08ACA16TE        failures   66 healthy  19246 | N 0.6515 O 0.6212 | miss common 2.57 own 1.22 | largest difference to the run 0.000000
+MG10ACA20TE        failures  170 healthy  19097 | N 0.6573 O 0.6530 | miss common 7.09 own 1.17 | largest difference to the run 0.000000
+ST10000NM0086      failures   33 healthy   4563 | N 0.5758 O 0.6061 | miss common 11.41 own 1.28 | largest difference to the run 0.000000
+ST12000NM0007      failures  449 healthy  19237 | N 0.5991 O 0.5857 | miss common 1.45 own 1.50 | largest difference to the run 0.000000
+ST12000NM0008      failures  161 healthy  19378 | N 0.6087 O 0.6149 | miss common 4.15 own 1.85 | largest difference to the run 0.000000
+ST12000NM001G      failures   69 healthy  19185 | N 0.5652 O 0.5797 | miss common 3.99 own 1.32 | largest difference to the run 0.000000
+ST14000NM001G      failures   93 healthy  19259 | N 0.6667 O 0.6774 | miss common 1.77 own 1.33 | largest difference to the run 0.000000
+ST14000NM0138      failures   87 healthy   6078 | N 0.8391 O 0.8851 | miss common 3.12 own 1.38 | largest difference to the run 0.000000
+ST16000NM001G      failures  140 healthy  19208 | N 0.7571 O 0.7571 | miss common 2.61 own 1.25 | largest difference to the run 0.000000
+ST24000NM002H      failures  322 healthy  19189 | N 0.1708 O 0.1677 | miss common 2.89 own 1.47 | largest difference to the run 0.000000
+ST4000DM000        failures  237 healthy  19248 | N 0.4743 O 0.4713 | miss common 6.80 own 1.16 | largest difference to the run 0.000000
+ST8000DM002        failures   99 healthy  18964 | N 0.5224 O 0.5037 | miss common 1.30 own 1.66 | largest difference to the run 0.000000
+ST8000NM0055       failures  130 healthy  19136 | N 0.5615 O 0.5769 | miss common 1.63 own 1.40 | largest difference to the run 0.000000
+WUH721414ALE6L4    failures   34 healthy  19110 | N 0.3824 O 0.3919 | miss common 7.64 own 1.12 | largest difference to the run 0.000000
+WUH721816ALE6L0    failures   56 healthy  11396 | N 0.4821 O 0.4821 | miss common 2.57 own 1.28 | largest difference to the run 0.000000
+WUH721816ALE6L4    failures   86 healthy  19229 | N 0.4542 O 0.4548 | miss common 7.84 own 1.34 | largest difference to the run 0.000000
+WUH722222ALE6L4    failures  110 healthy  10795 | N 0.7113 O 0.7114 | miss common 13.22 own 1.03 | largest difference to the run 0.000000
+largest difference of all 0
+O minus N, points 0.342 [-0.297, 0.980]  | 24 types, 16 families, jackknife over families
+log of the ratio of the misses 1.181 [0.830, 1.531] | as a factor 3.26 [2.29, 4.62] | 24 types, 16 families, jackknife over families
+
+real	15m3.235s
+user	6m3.897s
+sys	0m6.936s

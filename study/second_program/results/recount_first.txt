@@ -1,0 +1,11 @@
+HMS5C4040ALE640 | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+HUH721212ALE604 | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+MG07ACA14TA | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+MG09ACA16TE | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000
+ST10000NM0086 | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+ST12000NM000J | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+ST14000NM0138 | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+ST4000DM000 | largest difference by first day of the interval: 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+ST8000NM0055 | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+WUH721816ALE6L4 | largest difference by first day of the interval: 1: 0.0000, 30: 0.0000, 90: 0.0000, 180: 0.0000, 365: 0.0000
+types 10 numbers 246 largest difference 0

@@ -1,0 +1,26 @@
+SHA-256 of the files of the main run as they were fixed on 2026-12-25T17:16:33Z, before a result of the closed months was computed (DESIGN.md is PLAN.md here, recount.py, recount_first.py, chosen.py and compare_with_count.py lie in second_program).
+873efe7b9f963c5524b6cd87799fc704ed27e9aa4c13cd2493954be72e4ac3d3  DESIGN.md
+5016711a1eedf471a46bb2d96b8a1510ea3ed372f8ed46e63d1eb5b8297b3843  design.json
+85e907a1682c686c0ea5b8017cb3e711e6f530b8e1a7cf81c41822cc446d4d28  run.sh
+d86a72ee98abca585665d428480d5057453739c568a89f663cb068184dea1926  newtype/__init__.py
+0c64b01dc9a7be3861c0e37d9358633c001ed1ce3eaaa4bc6e66cd6d4271c440  newtype/evaluate.py
+df3f97439f4f1eb23ae52b0184e603a73cd0a74b820a22769ced6a4ff1bfde78  newtype/main.py
+4598cf4cf8450c0505f3b799f8a991310392022166d9e3ad21787a543cd06372  newtype/models.py
+b9bd4b997808799903b46217a5cdbe2ee25b2eb2be3cb5a1d46e30d15fa0ff04  newtype/pack.py
+7aa8535152f049235b1db2cda5ac4dfe4ccafffb341772417e64c2f8f5f5fe17  newtype/record.py
+d7ee9dae21a7946760fadabf65514dd3b02d08e537ff2793621c1205494d1b64  newtype/settings.py
+7a2c0872219cf26f228eb51136c46ef06ff3ec0419fced52690ded7560fb045c  newtype/windows.py
+7de08380836f44857e86f477f122f4190f63aedca857239cd4efdc352640abed  tests/make_record.py
+81cc16dd8c320f7373843e37f9b3515bf8c814a50b74b63fc166e40cedff7ffd  tests/test_count.py
+f03e578121ef7c302fc32d38ad23879ebd45f5637ab9d648cf8009d67b6ed1ad  tests/test_main.py
+67821348170edd0e1b00250a60f9ae0c24cd807b2f2a0092d43b8c2de3c41100  tests/test_models.py
+221f5db91ad87d96bbabcb341f57e86394831cd30fc37eb0b48e5b9934d1527e  tests/test_pilot7.py
+196b6b51c59dc77fcfee682b5abf645e68c2b9e4e09af9d8d5e794aacd0156e8  tests/test_windows.py
+74d2432cc1b446397ad302899d29960c02fffefddfe8a10eadc8a39a6bb509e4  newtype/count.py
+3cfc35916c0ffa11b79582d8377db5da7836a305a52402587da8a31a060cb9c8  newtype/pilot7.py
+92357ed2bc79267b0dc037960166c3cf706e3e7b8cd21343acd5f05c3c43eeb1  newtype/design.py
+6f7ea38340400bfa172db5e1bf257d1b2a6e2a390376d5eb173b4fe3a9055efa  recount.py
+7a13ce976b8cf8a9171cf99e3963d934a952cbc2e898387b9626affaa7d8f648  chosen.py
+ff1cb9744ff246821e593f48e4b987471ec015385c18e20251ce4b0917fb5379  recount_first.py
+82f7b51a0b64a920cd48ac49b9a382b7ede08f11fdc381bf50c6b31dc7ae25c2  compare_with_count.py
+An earlier list was written at 16:38:57Z; the run that belongs to it stopped with an error before any result (CHANGES.md, point 1). DESIGN.md, the models, the limits and the evaluation are the same files in both.

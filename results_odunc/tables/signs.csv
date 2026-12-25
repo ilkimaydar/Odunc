@@ -1,0 +1,13 @@
+counter,when,types,low,median,high
+reallocated sectors (5),in the two weeks before a failure,30,3.23,50.19,93.96
+reallocated sectors (5),in two healthy weeks,30,0.05,1.39,46.4
+uncorrectable errors (187),in the two weeks before a failure,30,0.0,0.0,90.78
+uncorrectable errors (187),in two healthy weeks,30,0.0,0.0,7.48
+command timeouts (188),in the two weeks before a failure,30,0.0,0.0,62.47
+command timeouts (188),in two healthy weeks,30,0.0,0.01,6.23
+pending sectors (197),in the two weeks before a failure,30,18.2,53.86,85.08
+pending sectors (197),in two healthy weeks,30,0.17,0.89,5.62
+sectors that cannot be read (198),in the two weeks before a failure,30,0.0,27.27,82.81
+sectors that cannot be read (198),in two healthy weeks,30,0.0,0.54,4.33
+transfer errors (199),in the two weeks before a failure,30,0.0,1.59,8.16
+transfer errors (199),in two healthy weeks,30,0.0,0.93,5.45

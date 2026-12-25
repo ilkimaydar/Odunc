@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Odunc, please cite the software. A manuscript that describes the method is in preparation."
+title: "Odunc: failure alarms for hard disk types that have not failed yet: a borrowed score and a limit from your own healthy disks"
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - family-names: "Aydar"
+    given-names: "Ilkim"
+    affiliation: "University of the District of Columbia"
+repository-code: "https://github.com/ilkimaydar/Odunc"
