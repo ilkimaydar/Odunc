@@ -52,7 +52,7 @@ def main():
         r = run("tables_from_results.py", d, cwd=os.path.join(ROOT, "study"))
         here = sorted(f for f in os.listdir(d) if f.endswith(".csv"))
         off = [f for f in here if not filecmp.cmp(os.path.join(d, f), os.path.join(ROOT, "results_odunc", "tables", f), shallow=False)]
-        check("tables made again from the stored rows equal the stored ones", r.returncode == 0 and len(here) == 8 and not off, f"{len(here)} tables {off or ''}{r.stderr[-500:]}")
+        check("tables made again from the stored rows equal the stored ones", r.returncode == 0 and here == sorted(t["source"] for t in json.loads(text("results_odunc", "tables", "tables.json"))) and not off, f"{len(here)} tables {off or ''}{r.stderr[-500:]}")
         r = run("export_odunc_tables.py", "--out", d)
         check("printed tables equal the stored ones", r.returncode == 0 and text("results_odunc", "tables", "tables.md") == open(os.path.join(d, "tables.md"), encoding="utf-8").read(), last(r))
         r = run("plot_odunc_figures.py", "--out", d)

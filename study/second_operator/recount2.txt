@@ -1,0 +1,21 @@
+                   type     family    his    own  his_sure  own_sure
+0       HTE545032A7E380  HTE545032  1.194  1.459     1.194     1.152
+1       HUS726020ALE610  HUS726020  1.175  1.321     1.175     1.321
+2       HUS726040ALE610  HUS726040  2.390  3.956     2.390     3.943
+3   ST2000NM0033-9ZM175   ST2000NM  1.539  1.203     1.527     1.203
+4   ST4000NM0033-9ZM170   ST4000NM  2.101  1.075     2.101     1.075
+5     WD1003FBYZ-010FB0  WD1003FBY  2.773  1.242     2.773     1.213
+6    WD2000FYYZ-01UL1B0  WD2000FYY  3.086  1.192     3.086     1.223
+7    WD2000FYYZ-01UL1B1  WD2000FYY  4.505  1.595     4.505     1.545
+8    WD2000FYYZ-01UL1B2  WD2000FYY  2.272  1.278     2.272     1.235
+9     WD2003FYYS-02W0B1  WD2003FYY  3.411  2.016     3.411     1.950
+10   WD2004FBYZ-01YCBB0  WD2004FBY  1.826  1.137     1.826     1.826
+11   WD2004FBYZ-01YCBB1  WD2004FBY  2.627  1.196     2.627     1.715
+12   WD4000FYYZ-01UL1B1  WD4000FYY  5.737  1.451     5.735     1.435
+13   WD4000FYYZ-01UL1B2  WD4000FYY  2.795  1.331     2.795     1.277
+14   WD4000FYYZ-01UL1B3  WD4000FYY  1.316  1.615     1.316     1.707
+15   WD4002FYYZ-01B7CB0  WD4002FYY  2.537  1.325     2.537     1.325
+H2b: ratio 1.63 [1.23, 2.16] | without lot 1.58 [1.17, 2.12] jackknife over families
+H1b: 391 failures; found by N 25.28, by O 28.94 of 100; difference +3.65 [-0.70, +8.01] jackknife over families
+numbers compared 310 | largest difference to the run 0.001451
+largest difference: shares of false calls 0.0 | failures found at the limits 0.0 | sums of stored calls (4 decimals each) (np.float64(0.0014514707633681567), 47) | largest that rounding alone allows there 0.0044

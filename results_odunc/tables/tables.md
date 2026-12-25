@@ -135,33 +135,33 @@ Written by `export_odunc_tables.py` from the files in this folder.
 
 **The rule of this package on the same scores: only disks above the limit are called, none of those that stand exactly at it (four quarters after the 50th failure)** (`package_rule.csv`)
 
-| Disk type | Failures | Called in time | Found, of 100 | False alarms per 100 | Counted |
-|---|---|---|---|---|---|
-| ST4000DM000 | 281 | 150 | 53.4 | 0.76 | yes |
-| HMS5C4040BLE640 | 89 | 24 | 27.0 | 0.90 | yes |
-| HMS5C4040ALE640 | 22 | 9 | 40.9 | 0.96 | yes |
-| ST8000DM002 | 91 | 53 | 58.2 | 1.55 | yes |
-| ST8000NM0055 | 125 | 71 | 56.8 | 1.26 | yes |
-| ST10000NM0086 | 35 | 20 | 57.1 | 1.14 | yes |
-| ST12000NM0007 | 621 | 407 | 65.5 | 1.46 | yes |
-| MG07ACA14TA | 151 | 36 | 23.8 | 1.16 | yes |
-| HUH721212ALN604 | 40 | 23 | 57.5 | 1.30 | yes |
-| HUH721212ALE600 | 31 | 27 | 87.1 | 0.95 | beside |
-| ST12000NM0008 | 177 | 112 | 63.3 | 1.56 | yes |
-| ST12000NM001G | 87 | 46 | 52.9 | 1.19 | yes |
-| HUH721212ALE604 | 75 | 25 | 33.3 | 1.21 | yes |
-| ST14000NM001G | 99 | 69 | 69.7 | 1.23 | yes |
-| WUH721414ALE6L4 | 38 | 17 | 44.7 | 0.94 | beside |
-| ST14000NM0138 | 94 | 74 | 78.7 | 1.33 | yes |
-| ST16000NM001G | 148 | 116 | 78.4 | 1.00 | yes |
-| WUH721816ALE6L0 | 68 | 32 | 47.1 | 1.32 | yes |
-| MG08ACA16TE | 65 | 44 | 67.7 | 1.16 | yes |
-| WUH721816ALE6L4 | 94 | 44 | 46.8 | 1.04 | beside |
-| MG08ACA16TA | 474 | 295 | 62.2 | 0.85 | beside |
-| WUH722222ALE6L4 | 152 | 110 | 72.4 | 0.28 | yes |
-| MG10ACA20TE | 201 | 137 | 68.2 | 0.99 | yes |
-| ST24000NM002H | 334 | 54 | 16.2 | 1.32 | yes |
-| mean of the twenty types | 2,955 | 1,612 | 54.4 | 1.15 | – |
+| Disk type | Quarters | Failures | Called in time | Found, of 100 | False alarms per 100 | Counted |
+|---|---|---|---|---|---|---|
+| ST4000DM000 | 4 | 281 | 150 | 53.4 | 0.76 | yes |
+| HMS5C4040BLE640 | 4 | 89 | 24 | 27.0 | 0.90 | yes |
+| HMS5C4040ALE640 | 4 | 22 | 9 | 40.9 | 0.96 | yes |
+| ST8000DM002 | 4 | 91 | 53 | 58.2 | 1.55 | yes |
+| ST8000NM0055 | 4 | 125 | 71 | 56.8 | 1.26 | yes |
+| ST10000NM0086 | 4 | 35 | 20 | 57.1 | 1.14 | yes |
+| ST12000NM0007 | 4 | 621 | 407 | 65.5 | 1.46 | yes |
+| MG07ACA14TA | 4 | 151 | 36 | 23.8 | 1.16 | yes |
+| HUH721212ALN604 | 4 | 40 | 23 | 57.5 | 1.30 | yes |
+| HUH721212ALE600 | 4 | 31 | 27 | 87.1 | 0.95 | beside |
+| ST12000NM0008 | 4 | 177 | 112 | 63.3 | 1.56 | yes |
+| ST12000NM001G | 4 | 87 | 46 | 52.9 | 1.19 | yes |
+| HUH721212ALE604 | 4 | 75 | 25 | 33.3 | 1.21 | yes |
+| ST14000NM001G | 4 | 99 | 69 | 69.7 | 1.23 | yes |
+| WUH721414ALE6L4 | 4 | 38 | 17 | 44.7 | 0.94 | beside |
+| ST14000NM0138 | 4 | 94 | 74 | 78.7 | 1.33 | yes |
+| ST16000NM001G | 4 | 148 | 116 | 78.4 | 1.00 | yes |
+| WUH721816ALE6L0 | 4 | 68 | 32 | 47.1 | 1.32 | yes |
+| MG08ACA16TE | 4 | 65 | 44 | 67.7 | 1.16 | yes |
+| WUH721816ALE6L4 | 4 | 94 | 44 | 46.8 | 1.04 | beside |
+| MG08ACA16TA | 4 | 474 | 295 | 62.2 | 0.85 | beside |
+| WUH722222ALE6L4 | 3 | 152 | 110 | 72.4 | 0.28 | yes |
+| MG10ACA20TE | 4 | 201 | 137 | 68.2 | 0.99 | yes |
+| ST24000NM002H | 4 | 334 | 54 | 16.2 | 1.32 | yes |
+| mean of the twenty types | – | 2,955 | 1,612 | 54.4 | 1.15 | – |
 
 **What each rule gives an operator, over up to four quarters after the 50th failure of 20 disk types (counted after the tests). Asked for was one false alarm per 100 healthy disks in two weeks** (`rules.csv`)
 
@@ -174,3 +174,52 @@ Written by `export_odunc_tables.py` from the files in this folder.
 | limit of all other disk types | 20 | 51.2 | 0.33 | 0.04 | 11.49 | 13 | 4 | 3 | 21 | 49.5 | 0.43 |
 | limit of other types of the same series and capacity | 10 | 54.7 | 0.58 | 0.25 | 5.26 | 5 | 3 | 2 | 50 | 55.6 | 0.77 |
 | own limit, a third of a false alarm accepted | 20 | 47.3 | 0.46 | 0.30 | 0.69 | 16 | 4 | 0 | 20 | 47.1 | 0.44 |
+
+**What each rule gives a second operator: 16 disk types of ZTE, 304 failures, June 2017 to February 2018. Asked for was one false alarm per 100 healthy disks in two weeks** (`second_rules.csv`)
+
+| Rule | Score | Failures found, of 100 (all together) | False alarms per 100: middle type | lowest | highest | Types below half of what was asked | near | above twice | Off by | False alarms for each right one (all together) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| any error count is an alarm | none | 35.9 | 2.38 | 0.39 | 16.88 | 2 | 6 | 8 | 2.88 | 304 |
+| limit of the first operator | the points of this package | 36.8 | 2.25 | 0.32 | 5.40 | 3 | 3 | 10 | 2.37 | 166 |
+| own limit: the rule of this package | the points of this package | 33.6 | 1.19 | 0.58 | 5.32 | 0 | 15 | 1 | 1.51 | 115 |
+| own limit, ties by lot | the points of this package | 33.6 | 1.26 | 0.86 | 5.33 | 0 | 15 | 1 | 1.47 | 120 |
+| own limit, ties by lot | equal weights | 32.6 | 1.25 | 0.86 | 5.37 | 0 | 15 | 1 | 1.57 | 125 |
+| limit of the first operator | learned from the first operator up to February 2017 | 37.5 | 2.21 | 0.39 | 5.75 | 2 | 5 | 9 | 2.34 | 168 |
+| limit of its other disk types | learned from the first operator up to February 2017 | 32.1 | 0.90 | 0.06 | 3.24 | 6 | 8 | 2 | 2.38 | 86 |
+| own limit, ties by lot | learned from the first operator up to February 2017 | 33.4 | 1.23 | 0.86 | 5.33 | 0 | 15 | 1 | 1.44 | 123 |
+
+**Failures found at the second operator by ten ways to score disks, at one false alarm per 100 healthy disks of the same half-year (391 failures, all together; difference to the score learned from the first operator up to February 2017 with 95 percent interval)** (`second_scores.csv`)
+
+| Score | Learned from failures of | Found, of 100 | Difference | In the order of time, second half-year alone | Difference |
+|---|---|---|---|---|---|
+| boosted trees | both operators | 28.9 | +3.7 [-0.3, +8.5] | 29.3 | +4.8 [+0.0, +12.9] |
+| ridge regression: the points of this package | the first operator, up to September 2026 | 27.3 | +2.0 [-1.7, +5.0] | 27.8 | +3.4 [-1.7, +7.1] |
+| boosted trees | the second operator alone | 25.7 | +0.4 [-5.1, +7.1] | 24.9 | +0.5 [-7.4, +9.9] |
+| ridge regression | the first operator, up to February 2017 | 25.3 | – | 24.5 | – |
+| equal weights | nobody | 24.6 | -0.7 [-4.3, +1.3] | 24.5 | +0.0 [-3.1, +1.4] |
+| ridge regression | both operators | 24.3 | -1.0 [-2.2, +0.4] | 23.5 | -1.0 [-1.9, +0.0] |
+| boosted trees | the first operator, up to February 2017 | 24.0 | -1.3 [-6.6, +0.4] | 24.7 | +0.2 [-4.3, +1.9] |
+| ridge regression | the second operator alone | 23.9 | -1.4 [-2.3, +0.0] | 22.6 | -1.8 [-3.5, +0.0] |
+| TrAdaBoost | both operators | 23.1 | -2.2 [-4.3, +2.0] | 22.6 | -1.9 [-4.6, +4.2] |
+| number of counters above zero | nobody | 17.6 | -7.7 [-11.6, -3.2] | 17.9 | -6.6 [-11.1, -1.4] |
+
+**The 16 disk types of the second operator, one by one, with the points of this package** (`second_types.csv`)
+
+| Disk type | Quarters | Failures | False alarms per 100: any error count | limit of the first operator | own limit | Found: any error count | limit of the first operator | own limit |
+|---|---|---|---|---|---|---|---|---|
+| HTE545032A7E380 | 2 | 7 | 0.89 | 0.89 | 1.15 | 1.0 | 1.0 | 1.0 |
+| HUS726020ALE610 | 2 | 6 | 1.65 | 1.19 | 1.01 | 1.0 | 0.0 | 0.0 |
+| HUS726040ALE610 | 2 | 12 | 0.43 | 0.42 | 5.32 | 1.0 | 1.0 | 8.0 |
+| ST2000NM0033-9ZM175 | 3 | 0 | 10.37 | 2.07 | 0.90 | 0.0 | 0.0 | 0.0 |
+| ST4000NM0033-9ZM170 | 3 | 0 | 16.88 | 2.62 | 0.96 | 0.0 | 0.0 | 0.0 |
+| WD1003FBYZ-010FB0 | 2 | 9 | 2.94 | 2.42 | 1.22 | 3.0 | 3.0 | 3.0 |
+| WD2000FYYZ-01UL1B0 | 2 | 1 | 2.87 | 2.76 | 1.55 | 1.0 | 1.0 | 1.0 |
+| WD2000FYYZ-01UL1B1 | 3 | 10 | 4.59 | 4.05 | 1.66 | 5.0 | 5.0 | 3.0 |
+| WD2000FYYZ-01UL1B2 | 3 | 31 | 1.93 | 2.07 | 1.26 | 14.0 | 14.0 | 13.0 |
+| WD2003FYYS-02W0B1 | 2 | 6 | 3.47 | 2.75 | 1.03 | 4.0 | 4.0 | 2.0 |
+| WD2004FBYZ-01YCBB0 | 2 | 9 | 0.60 | 0.46 | 0.60 | 0.0 | 0.0 | 0.0 |
+| WD2004FBYZ-01YCBB1 | 3 | 55 | 0.39 | 0.32 | 0.58 | 3.0 | 2.0 | 3.0 |
+| WD4000FYYZ-01UL1B1 | 3 | 14 | 5.76 | 5.40 | 1.28 | 6.0 | 6.0 | 2.0 |
+| WD4000FYYZ-01UL1B2 | 3 | 114 | 2.83 | 2.60 | 1.26 | 67.0 | 66.0 | 57.0 |
+| WD4000FYYZ-01UL1B3 | 3 | 3 | 1.08 | 1.04 | 1.04 | 1.0 | 1.0 | 1.0 |
+| WD4002FYYZ-01B7CB0 | 3 | 27 | 1.15 | 2.58 | 1.29 | 2.0 | 8.0 | 8.0 |

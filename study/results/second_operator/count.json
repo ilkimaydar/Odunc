@@ -1,0 +1,1127 @@
+{
+"files": [
+{
+"name": "Code_collect_disk_data.sh",
+"size": 47602,
+"sha256": "52421c131e4d96865982c0c573cc1e6e14a9185bad6b82cf66c2ca19808e4d96",
+"url": "https://osf.io/download/67uaj/"
+},
+{
+"name": "log_hdsmart_base.csv",
+"size": 1388712411,
+"sha256": "99722146d6f348f923dc72595664c265515ec26f538fc4abd9530af97cbe22ac",
+"url": "https://osf.io/download/us5mb/"
+},
+{
+"name": "log_hdsmart_param.zip",
+"size": 1155916283,
+"sha256": "1725071c510b958726ea061a3ab1f2c4d69a3aac77fbb35b633a808197b231d2",
+"url": "https://osf.io/download/6w5hv/"
+},
+{
+"name": "example script/1_classification.py",
+"size": 789,
+"sha256": "dc0792effa52eef79c574729473df0498b79508b1853b7ba42e6f48326133926",
+"url": "https://osf.io/download/xjkqp/"
+},
+{
+"name": "example script/2_filter_feature.py",
+"size": 876,
+"sha256": "c4968c3ab6eafc74a673f8047afed7b1285caa9de88484469ddad446e24e4b65",
+"url": "https://osf.io/download/3xj4n/"
+},
+{
+"name": "example script/3_XGBoost.py",
+"size": 2676,
+"sha256": "73804db40850b3dd4c8e4c7fe69b378443ac679c74509464f67905fb909ab10f",
+"url": "https://osf.io/download/4eh2w/"
+},
+{
+"name": "example script/Readme.txt",
+"size": 790,
+"sha256": "b42f5ecc1bd24f2d79307b173eb61a8b0c943599d419f1d4f293a050d1eeeb08",
+"url": "https://osf.io/download/q38h7/"
+},
+{
+"name": "offline_hdsmart.csv",
+"size": 75710,
+"sha256": "d9658517aa1b0f1937ec928fd076eee8be2234985033b7fca6f17ad5c265a006",
+"url": "https://osf.io/download/6d42n/"
+}
+],
+"scans": {
+"rows": 14525830,
+"disks": 147496,
+"first_day": "2017-03-08",
+"last_day": "2018-02-28",
+"disk_days": 13581584,
+"classes": {
+"SAS_HD": 68216,
+"SATA_SSD": 7655,
+"": 1,
+"SATA_HD": 71624
+}
+},
+"offline": {
+"disks": 711,
+"scanned later": 465
+},
+"types": [
+{
+"type": "HGST HTE545032A7E380",
+"class": "SATA_HD",
+"disks": 884,
+"scan_days": 117163,
+"offline": 11,
+"offline_by_quarter": [
+1,
+3,
+7,
+0
+]
+},
+{
+"type": "HGST HTE545032A7E680",
+"class": "SATA_HD",
+"disks": 490,
+"scan_days": 35326,
+"offline": 4,
+"offline_by_quarter": [
+0,
+1,
+1,
+2
+]
+},
+{
+"type": "HGST HUH728080AL5200",
+"class": "SAS_HD",
+"disks": 120,
+"scan_days": 120,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "HGST HUS724020ALS640",
+"class": "SAS_HD",
+"disks": 9880,
+"scan_days": 879765,
+"offline": 26,
+"offline_by_quarter": [
+1,
+5,
+17,
+3
+]
+},
+{
+"type": "HGST HUS724040ALS640",
+"class": "SAS_HD",
+"disks": 3775,
+"scan_days": 662072,
+"offline": 6,
+"offline_by_quarter": [
+1,
+0,
+1,
+4
+]
+},
+{
+"type": "HGST HUS726020AL5210",
+"class": "SAS_HD",
+"disks": 14121,
+"scan_days": 388857,
+"offline": 12,
+"offline_by_quarter": [
+3,
+3,
+6,
+0
+]
+},
+{
+"type": "HGST HUS726020ALE610",
+"class": "SATA_HD",
+"disks": 3255,
+"scan_days": 120985,
+"offline": 8,
+"offline_by_quarter": [
+0,
+2,
+4,
+2
+]
+},
+{
+"type": "HGST HUS726040AL5210",
+"class": "SAS_HD",
+"disks": 15575,
+"scan_days": 470822,
+"offline": 89,
+"offline_by_quarter": [
+5,
+12,
+15,
+57
+]
+},
+{
+"type": "HGST HUS726040ALE610",
+"class": "SATA_HD",
+"disks": 4794,
+"scan_days": 166698,
+"offline": 25,
+"offline_by_quarter": [
+0,
+13,
+12,
+0
+]
+},
+{
+"type": "HGST HUS726060AL5210",
+"class": "SAS_HD",
+"disks": 5881,
+"scan_days": 227973,
+"offline": 12,
+"offline_by_quarter": [
+1,
+4,
+5,
+2
+]
+},
+{
+"type": "Hitachi HTE543232A7A384",
+"class": "SATA_HD",
+"disks": 6,
+"scan_days": 825,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "INTEL SSDSC2BB240G4",
+"class": "SATA_SSD",
+"disks": 207,
+"scan_days": 13808,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "INTEL SSDSC2BB300G4",
+"class": "SATA_SSD",
+"disks": 2,
+"scan_days": 50,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "INTEL SSDSC2BB480G4",
+"class": "SATA_SSD",
+"disks": 1859,
+"scan_days": 218709,
+"offline": 18,
+"offline_by_quarter": [
+1,
+8,
+5,
+4
+]
+},
+{
+"type": "INTEL SSDSC2BB480G6",
+"class": "SATA_SSD",
+"disks": 2418,
+"scan_days": 221000,
+"offline": 9,
+"offline_by_quarter": [
+1,
+5,
+2,
+1
+]
+},
+{
+"type": "INTEL SSDSC2BB480G7O",
+"class": "SATA_SSD",
+"disks": 12,
+"scan_days": 30,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "INTEL SSDSC2BB800G7",
+"class": "SATA_SSD",
+"disks": 282,
+"scan_days": 858,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "INTEL SSDSC2BX200G4",
+"class": "SATA_SSD",
+"disks": 676,
+"scan_days": 63013,
+"offline": 47,
+"offline_by_quarter": [
+0,
+5,
+20,
+22
+]
+},
+{
+"type": "INTEL SSDSC2BX400G4",
+"class": "SATA_SSD",
+"disks": 30,
+"scan_days": 63,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "MG04ACA600E",
+"class": "SATA_HD",
+"disks": 465,
+"scan_days": 465,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "SDLF1DAM800G-1HHS",
+"class": "SATA_SSD",
+"disks": 220,
+"scan_days": 220,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "SDLF1DAR-480G-1HA1",
+"class": "SATA_SSD",
+"disks": 1880,
+"scan_days": 60633,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "SEAGATE ST1000NM0023",
+"class": "SAS_HD",
+"disks": 1382,
+"scan_days": 120779,
+"offline": 5,
+"offline_by_quarter": [
+0,
+2,
+3,
+0
+]
+},
+{
+"type": "SEAGATE ST2000NM0023",
+"class": "SAS_HD",
+"disks": 5,
+"scan_days": 170,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "SEAGATE ST300MM0006",
+"class": "SAS_HD",
+"disks": 373,
+"scan_days": 42242,
+"offline": 1,
+"offline_by_quarter": [
+0,
+0,
+0,
+1
+]
+},
+{
+"type": "SEAGATE ST4000NM0023",
+"class": "SAS_HD",
+"disks": 12683,
+"scan_days": 2121409,
+"offline": 41,
+"offline_by_quarter": [
+5,
+19,
+7,
+10
+]
+},
+{
+"type": "SEAGATE ST4000NM0025",
+"class": "SAS_HD",
+"disks": 174,
+"scan_days": 228,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "ST2000NM0011",
+"class": "SATA_HD",
+"disks": 251,
+"scan_days": 60289,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "ST2000NM0033-9ZM175",
+"class": "SATA_HD",
+"disks": 3709,
+"scan_days": 455274,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "ST2000NM0055-1V4104",
+"class": "SATA_HD",
+"disks": 263,
+"scan_days": 849,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "ST4000NM0033-9ZM170",
+"class": "SATA_HD",
+"disks": 4806,
+"scan_days": 684170,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "ST4000NM0035-1V4107",
+"class": "SATA_HD",
+"disks": 71,
+"scan_days": 214,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "ST6000NM0115-1YZ110",
+"class": "SATA_HD",
+"disks": 576,
+"scan_days": 1728,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "ST9500620NS",
+"class": "SATA_HD",
+"disks": 32,
+"scan_days": 1087,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "TOSHIBA AL13SEB300",
+"class": "SAS_HD",
+"disks": 412,
+"scan_days": 33385,
+"offline": 4,
+"offline_by_quarter": [
+0,
+4,
+0,
+0
+]
+},
+{
+"type": "TOSHIBA THNSN8200PCSE",
+"class": "SATA_SSD",
+"disks": 69,
+"scan_days": 1436,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WD WD1001FYYG-01SL3",
+"class": "SAS_HD",
+"disks": 3,
+"scan_days": 253,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WD WD2001FYYG-01SL3",
+"class": "SAS_HD",
+"disks": 949,
+"scan_days": 69938,
+"offline": 6,
+"offline_by_quarter": [
+0,
+2,
+1,
+3
+]
+},
+{
+"type": "WD WD4001FYYG-01SL3",
+"class": "SAS_HD",
+"disks": 2862,
+"scan_days": 55449,
+"offline": 36,
+"offline_by_quarter": [
+6,
+10,
+19,
+1
+]
+},
+{
+"type": "WD WD4001FYYG-79SL3",
+"class": "SAS_HD",
+"disks": 21,
+"scan_days": 2251,
+"offline": 1,
+"offline_by_quarter": [
+0,
+1,
+0,
+0
+]
+},
+{
+"type": "WDC WD1003FBYX-01Y7B1",
+"class": "SATA_HD",
+"disks": 81,
+"scan_days": 3908,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD1003FBYZ-010FB0",
+"class": "SATA_HD",
+"disks": 2260,
+"scan_days": 297426,
+"offline": 16,
+"offline_by_quarter": [
+1,
+6,
+7,
+2
+]
+},
+{
+"type": "WDC WD2000FYYZ-01UL1B0",
+"class": "SATA_HD",
+"disks": 924,
+"scan_days": 121508,
+"offline": 5,
+"offline_by_quarter": [
+1,
+3,
+0,
+1
+]
+},
+{
+"type": "WDC WD2000FYYZ-01UL1B1",
+"class": "SATA_HD",
+"disks": 1233,
+"scan_days": 167594,
+"offline": 13,
+"offline_by_quarter": [
+3,
+2,
+7,
+1
+]
+},
+{
+"type": "WDC WD2000FYYZ-01UL1B2",
+"class": "SATA_HD",
+"disks": 9265,
+"scan_days": 1314510,
+"offline": 44,
+"offline_by_quarter": [
+13,
+12,
+16,
+3
+]
+},
+{
+"type": "WDC WD2000FYYZ-01UL1B3",
+"class": "SATA_HD",
+"disks": 3,
+"scan_days": 304,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD2000FYYZ-03UL1B3",
+"class": "SATA_HD",
+"disks": 12,
+"scan_days": 734,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD2002FYPS-01U1B1",
+"class": "SATA_HD",
+"disks": 1,
+"scan_days": 4,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD2002FYPS-02W3B1",
+"class": "SATA_HD",
+"disks": 1,
+"scan_days": 24,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD2003FYPS-27Y2B0",
+"class": "SATA_HD",
+"disks": 1,
+"scan_days": 3,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD2003FYYS-02W0B0",
+"class": "SATA_HD",
+"disks": 8,
+"scan_days": 1128,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD2003FYYS-02W0B1",
+"class": "SATA_HD",
+"disks": 871,
+"scan_days": 105037,
+"offline": 12,
+"offline_by_quarter": [
+3,
+3,
+6,
+0
+]
+},
+{
+"type": "WDC WD2004FBYZ-01YCBB0",
+"class": "SATA_HD",
+"disks": 1445,
+"scan_days": 159166,
+"offline": 12,
+"offline_by_quarter": [
+1,
+2,
+7,
+2
+]
+},
+{
+"type": "WDC WD2004FBYZ-01YCBB1",
+"class": "SATA_HD",
+"disks": 8832,
+"scan_days": 644523,
+"offline": 58,
+"offline_by_quarter": [
+3,
+8,
+36,
+11
+]
+},
+{
+"type": "WDC WD2005FBYZ-01YCBB1",
+"class": "SATA_HD",
+"disks": 98,
+"scan_days": 5867,
+"offline": 2,
+"offline_by_quarter": [
+0,
+1,
+1,
+0
+]
+},
+{
+"type": "WDC WD2005FBYZ-01YCBB2",
+"class": "SATA_HD",
+"disks": 32,
+"scan_days": 634,
+"offline": 1,
+"offline_by_quarter": [
+0,
+0,
+1,
+0
+]
+},
+{
+"type": "WDC WD2500BHTZ-04JCPV1",
+"class": "SATA_HD",
+"disks": 16,
+"scan_days": 551,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD4000FYYZ-01UL1B0",
+"class": "SATA_HD",
+"disks": 440,
+"scan_days": 87832,
+"offline": 4,
+"offline_by_quarter": [
+1,
+1,
+2,
+0
+]
+},
+{
+"type": "WDC WD4000FYYZ-01UL1B1",
+"class": "SATA_HD",
+"disks": 2418,
+"scan_days": 396226,
+"offline": 17,
+"offline_by_quarter": [
+3,
+7,
+6,
+1
+]
+},
+{
+"type": "WDC WD4000FYYZ-01UL1B2",
+"class": "SATA_HD",
+"disks": 13648,
+"scan_days": 2231777,
+"offline": 125,
+"offline_by_quarter": [
+11,
+26,
+60,
+28
+]
+},
+{
+"type": "WDC WD4000FYYZ-01UL1B3",
+"class": "SATA_HD",
+"disks": 2587,
+"scan_days": 218761,
+"offline": 4,
+"offline_by_quarter": [
+1,
+2,
+1,
+0
+]
+},
+{
+"type": "WDC WD4000FYYZ-03UL1B3",
+"class": "SATA_HD",
+"disks": 72,
+"scan_days": 3134,
+"offline": 4,
+"offline_by_quarter": [
+0,
+0,
+3,
+1
+]
+},
+{
+"type": "WDC WD4001FFSX-68JNUN0",
+"class": "SATA_HD",
+"disks": 3,
+"scan_days": 509,
+"offline": 0,
+"offline_by_quarter": [
+0,
+0,
+0,
+0
+]
+},
+{
+"type": "WDC WD4002FYYZ-01B7CB0",
+"class": "SATA_HD",
+"disks": 7771,
+"scan_days": 519817,
+"offline": 33,
+"offline_by_quarter": [
+6,
+14,
+11,
+2
+]
+}
+],
+"in service": {
+"HTE545032A7E380": [
+372,
+677,
+669,
+662
+],
+"HTE545032A7E680": [
+85,
+268,
+355,
+304
+],
+"HUS726020ALE610": [
+383,
+1666,
+2433,
+2792
+],
+"HUS726040ALE610": [
+187,
+2094,
+3517,
+2943
+],
+"HTE543232A7A384": [
+6,
+5,
+5,
+4
+],
+"MG04ACA600E": [
+0,
+0,
+0,
+0
+],
+"ST2000NM0011": [
+199,
+170,
+249,
+249
+],
+"ST2000NM0033-9ZM175": [
+1660,
+2547,
+3065,
+2645
+],
+"ST2000NM0055-1V4104": [
+0,
+0,
+0,
+71
+],
+"ST4000NM0033-9ZM170": [
+2949,
+3862,
+4145,
+3394
+],
+"ST4000NM0035-1V4107": [
+0,
+0,
+0,
+19
+],
+"ST6000NM0115-1YZ110": [
+0,
+0,
+0,
+81
+],
+"ST9500620NS": [
+0,
+15,
+17,
+12
+],
+"WD1003FBYX-01Y7B1": [
+13,
+37,
+70,
+48
+],
+"WD1003FBYZ-010FB0": [
+225,
+2095,
+1500,
+2082
+],
+"WD2000FYYZ-01UL1B0": [
+227,
+635,
+453,
+593
+],
+"WD2000FYYZ-01UL1B1": [
+558,
+784,
+787,
+743
+],
+"WD2000FYYZ-01UL1B2": [
+4069,
+7488,
+7054,
+7117
+],
+"WD2000FYYZ-01UL1B3": [
+1,
+1,
+3,
+2
+],
+"WD2000FYYZ-03UL1B3": [
+0,
+3,
+7,
+4
+],
+"WD2002FYPS-01U1B1": [
+0,
+0,
+0,
+0
+],
+"WD2002FYPS-02W3B1": [
+0,
+0,
+0,
+1
+],
+"WD2003FYPS-27Y2B0": [
+0,
+0,
+0,
+0
+],
+"WD2003FYYS-02W0B0": [
+8,
+7,
+7,
+3
+],
+"WD2003FYYS-02W0B1": [
+383,
+618,
+705,
+622
+],
+"WD2004FBYZ-01YCBB0": [
+349,
+1040,
+1145,
+438
+],
+"WD2004FBYZ-01YCBB1": [
+1576,
+5814,
+6713,
+5754
+],
+"WD2005FBYZ-01YCBB1": [
+0,
+41,
+95,
+67
+],
+"WD2005FBYZ-01YCBB2": [
+0,
+0,
+3,
+16
+],
+"WD2500BHTZ-04JCPV1": [
+8,
+11,
+6,
+10
+],
+"WD4000FYYZ-01UL1B0": [
+304,
+324,
+409,
+355
+],
+"WD4000FYYZ-01UL1B1": [
+1069,
+1980,
+1673,
+1845
+],
+"WD4000FYYZ-01UL1B2": [
+8562,
+10051,
+11099,
+9674
+],
+"WD4000FYYZ-01UL1B3": [
+863,
+1166,
+1110,
+1108
+],
+"WD4000FYYZ-03UL1B3": [
+4,
+14,
+18,
+38
+],
+"WD4001FFSX-68JNUN0": [
+0,
+1,
+2,
+3
+],
+"WD4002FYYZ-01B7CB0": [
+2081,
+4509,
+5706,
+4783
+]
+}
+}

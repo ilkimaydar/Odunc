@@ -89,9 +89,28 @@ def rules(folder):
     from recount_from_scores import OPERATOR, count
     say = {"plain": "any error count is an alarm", "package": "own limit: the rule of this package", "own": "own limit, ties by lot", "equal": "own limit, equal weights in place of the score", "others": "limit of all other disk types", "family": "limit of other types of the same series and capacity", "own_third": "own limit, a third of a false alarm accepted"}
     N = count()
-    put(folder, "rules", ["rule", "types", "found", "middle", "low", "high", "below", "near", "above", "each", "fleet_found", "fleet_false"], [[say[k], N[f"rule.{k}.types"], *(number(N[f"rule.{k}.{x}"], 2) for x in ("found", "middle", "low", "high")), *(N[f"rule.{k}.types_{x}"] for x in ("below_half", "near", "above_twice")), number(N[f"rule.{k}.false_for_each_right_one"], 0), number(N[f"fleet.{k}.found"], 1), number(N[f"fleet.{k}.false"], 2)] for k, *_ in OPERATOR])
+    put(folder, "rules", ["rule", "types", "found", "middle", "low", "high", "below", "near", "above", "each", "fleet_found", "fleet_false"], [[say[k], N[f"rule.{k}.types"], *(number(N[f"rule.{k}.{x}"], 4) for x in ("found", "middle", "low", "high")), *(N[f"rule.{k}.types_{x}"] for x in ("below_half", "near", "above_twice")), number(N[f"rule.{k}.false_for_each_right_one"], 4), number(N[f"fleet.{k}.found"], 4), number(N[f"fleet.{k}.false"], 4)] for k, *_ in OPERATOR])
+
+
+def second(folder):
+    """the second operator: rules, scores and disk types, from the stored scores"""
+    from recount_from_scores import load
+    from recount_second_operator import BORROWED, FIRST, OTHER, OWN, PARTS, WHOLE, Operator, second, table_line
+    S, C, N = Operator(), load("results", "second_operator", "count.json"), second()
+    old, new = "learned from the first operator up to February 2017", "the points of this package"
+    L = [("any error count is an alarm", "none", "first error", False), ("limit of the first operator", new, WHOLE + ", his limit", False), ("own limit: the rule of this package", new, WHOLE + ", its own disks", True), ("own limit, ties by lot", new, WHOLE + ", its own disks", False), ("own limit, ties by lot", "equal weights", "equal weights, its own disks", False),
+         ("limit of the first operator", old, FIRST, False), ("limit of its other disk types", old, OTHER, False), ("own limit, ties by lot", old, OWN, False)]
+    put(folder, "second_rules", ["rule", "score", "found", "middle", "low", "high", "below", "near", "above", "miss", "each"], [[r, w, *(number(x[k], 4) for k in ("found", "median", "low", "high")), *(x[k] for k in ("below_half", "near", "above_twice")), number(x["miss"], 4), number(x["false_for_each_right"], 4)] for r, w, rule, sure in L for x in [table_line(S, C, rule, sure)]])
+    say = {BORROWED: ("ridge regression", "the first operator, up to February 2017"), "first operator before March 2017, trees": ("boosted trees", "the first operator, up to February 2017"), "first operator, whole record, ridge regression": ("ridge regression: the points of this package", "the first operator, up to September 2026"), "both operators, trees (O)": ("boosted trees", "both operators"),
+           "both operators, ridge regression": ("ridge regression", "both operators"), "both operators, transfer by weights": ("TrAdaBoost", "both operators"), "second operator only, ridge regression": ("ridge regression", "the second operator alone"), "second operator only, trees": ("boosted trees", "the second operator alone"), "equal weights": ("equal weights", "nobody"), "number of the five counters above zero": ("number of counters above zero", "nobody")}
+    both, late = list(PARTS)[:2]
+    cell = lambda p, m, k: number(N.get(f"second.model.{p}.{m}.{k}", ""), 1)      # noqa: E731
+    put(folder, "second_scores", ["score", "learned", "found", "more", "low", "high", "found_late", "more_late", "low_late", "high_late"], [[*say[m], *(cell(p, m, k) if k == "found" or m != BORROWED else "" for p in (both, late) for k in ("found", "minus_N", "low", "high"))] for m in sorted(say, key=lambda m: -N[f"second.model.{both}.{m}.found"])])
+    rate, hit = (lambda t, r, i=0: round(100 * float(np.mean([x[i] for x in S.T[t][r]])), 2)), (lambda t, r, i=2: round(sum(x[i] for x in S.T[t][r]), 1))
+    put(folder, "second_types", ["type", "quarters", "failures", "false_any", "false_first", "false_own", "found_any", "found_first", "found_own"], [[t, len(S.T[t]["quarters"]), sum(x[4] for x in S.T[t][OWN]), rate(t, "first error"), rate(t, WHOLE + ", his limit"), rate(t, WHOLE + ", its own disks", 1), hit(t, "first error"), hit(t, WHOLE + ", his limit"), hit(t, WHOLE + ", its own disks", 3)] for t in S.T])
 
 
 if __name__ == "__main__":
     main(sys.argv[1])
     rules(sys.argv[1])
+    second(sys.argv[1])

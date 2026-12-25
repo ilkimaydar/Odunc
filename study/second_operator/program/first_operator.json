@@ -1,0 +1,197 @@
+{
+"before": {
+"failures": 4600,
+"healthy": 370590,
+"types": [
+"HDS5C3030ALA630",
+"HDS5C4040ALE630",
+"HDS722020ALA330",
+"HDS723030ALA640",
+"HMS5C4040ALE640",
+"HMS5C4040BLE640",
+"HUH728080ALE600",
+"ST3000DM001",
+"ST4000DM000",
+"ST6000DX000",
+"ST8000DM002",
+"ST8000NM0055",
+"WD30EFRX"
+],
+"setting": "('ridge', 100, 0)"
+},
+"limits": {
+"before ridge 2016-12-01": {
+"healthy_fortnights": 16542,
+"types": 10,
+"limit": [
+0.042721806,
+0.710875428885363
+]
+},
+"before ridge 2017-03-01": {
+"healthy_fortnights": 17156,
+"types": 10,
+"limit": [
+0.046735262,
+0.10710089520794543
+]
+},
+"before ridge 2017-06-01": {
+"healthy_fortnights": 15189,
+"types": 10,
+"limit": [
+0.053575609,
+0.9558208902750828
+]
+},
+"before ridge 2017-09-01": {
+"healthy_fortnights": 15425,
+"types": 10,
+"limit": [
+0.056140626,
+0.9001841335231644
+]
+},
+"before equal 2016-12-01": {
+"healthy_fortnights": 16542,
+"types": 10,
+"limit": [
+7.790264214,
+0.9993117729967846
+]
+},
+"before equal 2017-03-01": {
+"healthy_fortnights": 17156,
+"types": 10,
+"limit": [
+7.553206989,
+0.079084802972572
+]
+},
+"before equal 2017-06-01": {
+"healthy_fortnights": 15189,
+"types": 10,
+"limit": [
+6.129270518,
+0.39905697631933373
+]
+},
+"before equal 2017-09-01": {
+"healthy_fortnights": 15425,
+"types": 10,
+"limit": [
+7.848490678,
+0.5094817291252279
+]
+},
+"all ridge 2016-12-01": {
+"healthy_fortnights": 16542,
+"types": 10,
+"limit": [
+0.023800231,
+0.9874156021650377
+]
+},
+"all ridge 2017-03-01": {
+"healthy_fortnights": 17156,
+"types": 10,
+"limit": [
+0.025264645,
+0.5318995870343185
+]
+},
+"all ridge 2017-06-01": {
+"healthy_fortnights": 15189,
+"types": 10,
+"limit": [
+0.023800231,
+0.3281231279849443
+]
+},
+"all ridge 2017-09-01": {
+"healthy_fortnights": 15425,
+"types": 10,
+"limit": [
+0.03354603,
+0.9001841335231644
+]
+},
+"all equal 2016-12-01": {
+"healthy_fortnights": 16542,
+"types": 10,
+"limit": [
+8.045192023,
+0.528047433165249
+]
+},
+"all equal 2017-03-01": {
+"healthy_fortnights": 17156,
+"types": 10,
+"limit": [
+7.762492008,
+0.7727825562449776
+]
+},
+"all equal 2017-06-01": {
+"healthy_fortnights": 15189,
+"types": 10,
+"limit": [
+6.916882247,
+0.03418933480438236
+]
+},
+"all equal 2017-09-01": {
+"healthy_fortnights": 15425,
+"types": 10,
+"limit": [
+7.883573193,
+0.9000433722894124
+]
+}
+},
+"all": {
+"failures": 31468,
+"healthy": 2908092,
+"types": [
+"HDS5C3030ALA630",
+"HDS5C4040ALE630",
+"HDS722020ALA330",
+"HDS723030ALA640",
+"HMS5C4040ALE640",
+"HMS5C4040BLE640",
+"HUH721212ALE600",
+"HUH721212ALE604",
+"HUH721212ALN604",
+"HUH728080ALE600",
+"MG07ACA14TA",
+"MG07ACA14TEY",
+"MG08ACA16TA",
+"MG08ACA16TE",
+"MG08ACA16TEY",
+"MG09ACA16TE",
+"MG10ACA20TE",
+"MG11ACA24TE",
+"ST10000NM0086",
+"ST12000NM0007",
+"ST12000NM0008",
+"ST12000NM000J",
+"ST12000NM001G",
+"ST14000NM001G",
+"ST14000NM0138",
+"ST16000NM001G",
+"ST24000NM002H",
+"ST3000DM001",
+"ST4000DM000",
+"ST6000DX000",
+"ST8000DM002",
+"ST8000NM0055",
+"WD30EFRX",
+"WUH721414ALE6L4",
+"WUH721816ALE6L0",
+"WUH721816ALE6L4",
+"WUH722222ALE6L4",
+"WUH722626ALE6L4"
+],
+"setting": "('ridge', 100, 0)"
+}
+}

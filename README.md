@@ -12,7 +12,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Odunc-demo)
 <!-- end -->
 
-**Odunc** (from Turkish *ödünç*, borrowed) is for people who run many hard disks. A failure alarm has two parts: a score that says which disk looks worst, and a limit above which somebody is called. Learning a score takes failures, and a new disk type has none: in the public record of Backblaze the fiftieth came about a year after the 500th disk. We tried on 24 disk types which part can be taken from others. The score can. The limit cannot, because healthy disks of one type often count errors that healthy disks of another type hardly ever show.
+**Odunc** (from Turkish *ödünç*, borrowed) is for people who run many hard disks. A failure alarm has two parts: a score that says which disk looks worst, and a limit above which somebody is called. Learning a score takes failures, and a new disk type has none: in the public record of Backblaze the fiftieth came about a year after the 500th disk. We tried on 24 disk types which part can be taken from others. The score can. The limit cannot, because healthy disks of one type often count errors that healthy disks of another type hardly ever show. At a second operator the limit again had to come from the type itself; whether a borrowed score is enough there stayed open.
 
 <p align="center"><img src="results_odunc/figures/origins.png" width="760" alt="Left: failures found of 100 in 24 disk types, with and without failures of their own; all dots lie on the diagonal. Right: false alarms per 100 healthy disks in two weeks. With a limit taken from other types they spread from 0.04 to 11.5, with a limit set on the type's own healthy disks they stay between 0.9 and 1.7. Asked for was 1."></p>
 
@@ -132,6 +132,24 @@ A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter
 
 Odunc begins with the plainest rule and changes to an own limit as soon as 100 healthy disks are known. Replayed over the first two years of 30 types this found 59 of 100 of their 4,860 failures, and in no type more than 2.4 false alarms per 100 came. The plainest rule alone found 60, with up to 20.
 
+## At another operator
+
+We asked both questions once more on the public record of ZTE, which stores video on them: 71,624 disks with a SATA connection, March 2017 to February 2018. The borrowed score had learned from the first operator's failures up to February 2017, and none of its types occurs here. Plan, bars and programs were fixed before a score was computed there. A failure is a disk on the operator's list of disks that went offline.
+
+* **The limit: the same answer.** The first operator's limit was off by a factor of 2.3, the type's own by 1.4. The ratio of both, 1.6, has a 95 percent interval from 1.2 to 2.0 (16 types). At home most borrowed limits had called too few disks; here 9 of 16 called more than twice as many as asked for. Nobody knows the direction beforehand.
+* **The score: open.** The borrowed one found 25.3 of 100 failures, half as many as at home. One that had also learned from this operator's failures found 28.9. The gain of 3.7 points has an interval from -0.3 to +8.5, so it may be nothing or worth the trouble.
+
+What the rules gave, with the points of this package (they come from the first operator's whole record; none of its 38 types occurs here either):
+
+| rule | failures found, of 100 | false alarms per 100: middle type | lowest and highest type | off by |
+|---|---|---|---|---|
+| any error count is an alarm | 35.9 | 2.4 | 0.4 and 16.9 | 2.9 |
+| limit of the first operator | 36.8 | 2.2 | 0.3 and 5.4 | 2.4 |
+| **own limit, as this package sets it** | 33.6 | 1.2 | 0.6 and 5.3 | 1.5 |
+| own limit, equal weights in place of the score | 32.6 | 1.2 | 0.9 and 5.4 | 1.6 |
+
+An own limit found no more there than the plainest rule. What it gave was fewer false alarms over all types together, and a number near the one that was asked for in 15 of 16 types. In the last one it let 5.3 of 100 healthy disks through.
+
 ## Where it does not help
 
 * **Half of the failures come without a sign.** In five of the 20 types fewer than a third could be found, with or without failures of their own.
@@ -140,18 +158,19 @@ Odunc begins with the plainest rule and changes to an own limit as soon as 100 h
 * **The first three months.** Before a type has healthy disks to set a limit on, any error count finds as many failures as the score does. In six of the 20 types this plain rule also calls fewer healthy disks than an own limit does, and there it stays the best; `print(alarm)` tells how many it would call.
 * **A maker that we have not seen.** Without lenders of the same maker the question stays open: own failures then added 1.2 points, with an interval from -1.2 to +3.4. The record holds HGST, Seagate, Toshiba and WDC, disks of 2 TB and more.
 * **All types as one fleet.** An own limit makes the false alarms of each type predictable. If you only care for the sum over many types, one limit for all is as good or slightly better: 49.5 of 100 failures at 0.43 false alarms per 100, against 47.1 at 0.44 with own limits of the same total.
-* **One operator.** The failures are his: he takes a disk out when it stops, or when its counters look bad. Nothing here was tried on another fleet, and nothing on solid-state disks, which count other things.
+* **At the second operator two of three failures came without a sign:** any error count at all found 36 of 100. For each right alarm of an own limit there were 115 false ones.
+* **Two operators, no more.** A failure is what they say it is. The first takes a disk out when it stops, or when its counters look bad. The second lists disks most often because they read or wrote slowly, but also for bad counters. Nothing was tried on solid-state disks and on disks with a SAS connection, which count other things.
 
 ## Notebooks for Google Colab
 
-[`Odunc_Quickstart.ipynb`](Odunc_Quickstart.ipynb) lets two invented disk types exchange their limits and shows what happens, in under a minute. [`Odunc_Benchmarks.ipynb`](Odunc_Benchmarks.ipynb) counts all 658 stored numbers of our experiments again, one line each, PASS or FAIL; with `MODE = "FULL"` it fetches the 46 archives from Backblaze and repeats the main run (about half an hour on eight processors). No sign-in to any service is needed.
+[`Odunc_Quickstart.ipynb`](Odunc_Quickstart.ipynb) lets two invented disk types exchange their limits and shows what happens, in under a minute. [`Odunc_Benchmarks.ipynb`](Odunc_Benchmarks.ipynb) counts all 1139 stored numbers of our experiments at both operators again, one line each, PASS or FAIL; with `MODE = "FULL"` it fetches the 46 archives from Backblaze and repeats the main run (about half an hour on eight processors). No sign-in to any service is needed.
 
 ## Repeating the experiments
 
 | part | machine | time |
 |---|---|---|
 | package, verification, tables, figure | any computer with Python | two minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | an hour together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | an hour and a half together |
 
 ```bash
 git clone https://github.com/ilkimaydar/Odunc && cd Odunc
@@ -164,7 +183,7 @@ python run_odunc_benchmarks.py --list # the runs with their commands and minutes
 ## What is where
 
 * [`odunc/`](odunc): the package. `core.py` (readings, score, limit, alarm, replay), `borrowed.json` (the points), `made_up.py` (invented disks), `__main__.py` (command line), `selftest.py`.
-* [`study/`](study): programs, plans and results of the experiments; start with [`study/README.md`](study/README.md). [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) names the data and their terms.
+* [`study/`](study): programs, plans and results of the experiments, with [`study/second_operator/`](study/second_operator) for the other fleet; start with [`study/README.md`](study/README.md). [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) names the data and their terms.
 * [`results_odunc/`](results_odunc): tables, figure, list of the runs.
 * [`tests/`](tests): every part of the package against plain loops.
 * [`project.json`](project.json) with name, author, version and addresses; [`sync_metadata.py`](sync_metadata.py) writes them into all other files.
@@ -190,7 +209,7 @@ Open an issue at https://github.com/ilkimaydar/Odunc/issues with the command, it
 
 ## Licence
 
-Programs: [MIT](LICENSE). Texts, plans, figure and results: [CC BY 4.0](LICENSE-TEXTS.md). The counts and scores come from Drive Stats by Backblaze, free to use if you name Backblaze as the source and do not sell the data. No daily row is contained; the programs fetch the archives from the operator. See [`THIRD_PARTY.md`](THIRD_PARTY.md).
+Programs: [MIT](LICENSE). Texts, plans, figure and results: [CC BY 4.0](LICENSE-TEXTS.md). The counts and scores come from Drive Stats by Backblaze, free to use if you name Backblaze as the source and do not sell the data, and those of the second operator from [SMART-Z](https://doi.org/10.17605/OSF.IO/24Y6G) by S. Wei, H. Yang, Z. Chen and P. Wang, CC BY 4.0. No daily row is contained; the programs fetch the records themselves. See [`THIRD_PARTY.md`](THIRD_PARTY.md).
 
 ## How it was made
 

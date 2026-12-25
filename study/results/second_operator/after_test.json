@@ -1,0 +1,300 @@
+{
+ "halves, all": {
+  "types": 16,
+  "median": 1.6019586035930031,
+  "low": 1.3842927539707235,
+  "high": 1.8769654168015224
+ },
+ "halves, types with 10,000 healthy windows or more": {
+  "types": 5,
+  "median": 1.2570103435070061,
+  "low": 1.1661018928106044,
+  "high": 1.402727876327968
+ },
+ "halves, smaller types": {
+  "types": 11,
+  "median": 1.7685013288532796,
+  "low": 1.470205336934503,
+  "high": 2.2631059546692933
+ },
+ "still, all": {
+  "types": 16,
+  "median": 1.401415976991598,
+  "low": 1.280612520850809,
+  "high": 1.5411609090219822
+ },
+ "still, types with 10,000 healthy windows or more": {
+  "types": 5,
+  "median": 1.2204682356107925,
+  "low": 1.1339362125539614,
+  "high": 1.3350476221362562
+ },
+ "still, smaller types": {
+  "types": 11,
+  "median": 1.5022585326990265,
+  "low": 1.3147075192271152,
+  "high": 1.711786855126775
+ },
+ "own limit, all": 1.4386779795522358,
+ "own limit, types with 10,000 healthy windows or more": 1.2371262171495967,
+ "own limit, smaller types": 1.5408446777205251,
+ "fifteen types, ratio": [
+  1.631041640597393,
+  1.2067577446715534,
+  2.0009005265114332
+ ],
+ "sixteen types, ratio": [
+  1.6294677010041427,
+  1.2307592627634585,
+  1.9662486266638677
+ ],
+ "without the type whose own limit failed (HUS726040ALE610), ratio": [
+  1.7409154272710368,
+  1.37369542510366,
+  2.0358203820443985
+ ],
+ "signs": {
+  "failures here": 391,
+  "of these without any scan in the window": 48,
+  "failures at the first operator": 4600,
+  "share with a sign, failures here": 0.4194373401534527,
+  "share with a sign, failures here with a scan": 0.478134110787172,
+  "share with a sign, failures of the first operator": 0.7365217391304347,
+  "share with a sign, healthy here (types weighted by failures)": 0.0916113765094513,
+  "counters": {
+   "5": {
+    "failures here": 0.119533527696793,
+    "failures of the first operator": 0.33108695652173914,
+    "healthy here": 0.004135012577964845,
+    "risen, failures here": 0.043731778425655975,
+    "risen, failures of the first operator": 0.2617391304347826,
+    "risen, healthy here": 0.0006735925764736856
+   },
+   "187": {
+    "failures here": 0.0,
+    "failures of the first operator": 0.32717391304347826,
+    "healthy here": 0.0,
+    "risen, failures here": 0.0,
+    "risen, failures of the first operator": 0.1884782608695652,
+    "risen, healthy here": 0.0
+   },
+   "188": {
+    "failures here": 0.0,
+    "failures of the first operator": 0.33108695652173914,
+    "healthy here": 0.0,
+    "risen, failures here": 0.0,
+    "risen, failures of the first operator": 0.057608695652173914,
+    "risen, healthy here": 0.0
+   },
+   "197": {
+    "failures here": 0.358600583090379,
+    "failures of the first operator": 0.46260869565217394,
+    "healthy here": 0.018437859639386725,
+    "risen, failures here": 0.16034985422740525,
+    "risen, failures of the first operator": 0.315,
+    "risen, healthy here": 0.002530926142346408
+   },
+   "198": {
+    "failures here": 0.0728862973760933,
+    "failures of the first operator": 0.33652173913043476,
+    "healthy here": 0.003877635708558887,
+    "risen, failures here": 0.03498542274052478,
+    "risen, failures of the first operator": 0.2393478260869565,
+    "risen, healthy here": 0.0006224222199806123
+   },
+   "199": {
+    "failures here": 0.13119533527696792,
+    "failures of the first operator": 0.1884782608695652,
+    "healthy here": 0.07293745971374803,
+    "risen, failures here": 0.026239067055393587,
+    "risen, failures of the first operator": 0.025869565217391303,
+    "risen, healthy here": 0.0031456199939393402
+   }
+  }
+ },
+ "gain": {
+  "WD4000FYYZ-01UL1B2": {
+   "failures": 125,
+   "N": 46.0,
+   "O": 51.532631578947374
+  },
+  "HUS726040ALE610": {
+   "failures": 25,
+   "N": 2.0066489361702127,
+   "O": 7.015500442869796
+  },
+  "WD4002FYYZ-01B7CB0": {
+   "failures": 33,
+   "N": 8.0,
+   "O": 12.0
+  },
+  "HUS726020ALE610": {
+   "failures": 8,
+   "N": 0.0,
+   "O": 1.3733333333333324
+  },
+  "WD4000FYYZ-01UL1B0": {
+   "failures": 4,
+   "N": 1.0,
+   "O": 2.0
+  },
+  "WD2000FYYZ-01UL1B0": {
+   "failures": 5,
+   "N": 3.59,
+   "O": 4.0
+  },
+  "WD2004FBYZ-01YCBB1": {
+   "failures": 58,
+   "N": 3.1896051562735686,
+   "O": 3.223825399771936
+  },
+  "HTE545032A7E380": {
+   "failures": 11,
+   "N": 1.012898272552783,
+   "O": 1.0232170993984855
+  },
+  "WD4000FYYZ-01UL1B3": {
+   "failures": 4,
+   "N": 1.0,
+   "O": 1.0012772427774963
+  },
+  "HTE545032A7E680": {
+   "failures": 4,
+   "N": 0.0,
+   "O": 0.0
+  },
+  "WD1003FBYZ-010FB0": {
+   "failures": 16,
+   "N": 5.0,
+   "O": 5.0
+  },
+  "WD2004FBYZ-01YCBB0": {
+   "failures": 12,
+   "N": 1.058299185602958,
+   "O": 1.058299185602958
+  },
+  "WD4000FYYZ-01UL1B1": {
+   "failures": 17,
+   "N": 3.0,
+   "O": 3.0
+  },
+  "WD2000FYYZ-01UL1B1": {
+   "failures": 13,
+   "N": 3.0,
+   "O": 2.9175
+  },
+  "WD2000FYYZ-01UL1B2": {
+   "failures": 44,
+   "N": 16.0,
+   "O": 15.0
+  },
+  "WD2003FYYS-02W0B1": {
+   "failures": 12,
+   "N": 5.0,
+   "O": 3.0
+  }
+ },
+ "windows that only one of the two calls": {
+  "only with own failures": {
+   "WD4000FYYZ-01UL1B0: counters above zero 5+197": 1,
+   "WD4002FYYZ-01B7CB0: counters above zero 199": 6,
+   "HUS726020ALE610: counters above zero 199": 1,
+   "HUS726040ALE610: counters above zero 199": 5,
+   "WD4000FYYZ-01UL1B2: counters above zero 197": 8,
+   "WD4000FYYZ-01UL1B2: counters above zero 197+199": 1
+  },
+  "only borrowed": {
+   "WD2000FYYZ-01UL1B2: counters above zero 197+198": 1,
+   "WD2003FYYS-02W0B1: counters above zero 5+197": 1,
+   "WD2003FYYS-02W0B1: counters above zero 197+199": 1,
+   "WD4002FYYZ-01B7CB0: counters above zero 199": 2,
+   "WD4000FYYZ-01UL1B2: counters above zero 197": 3,
+   "WD4000FYYZ-01UL1B2: counters above zero 197+198": 1
+  }
+ },
+ "difference without one type": {
+  "WD4000FYYZ-01UL1B2": 3.291541786900181,
+  "HUS726040ALE610": 2.5353227391809483,
+  "WD4002FYYZ-01B7CB0": 2.8737800927658816,
+  "WD2003FYYS-02W0B1": 4.297660351478063
+ },
+ "healthy HUS726040ALE610, share with counter above zero or risen, by quarter": {
+  "0": {
+   "windows": 187
+  },
+  "1": {
+   "windows": 2088,
+   "5": 0.0014,
+   "197": 0.0034,
+   "198": 0.0024,
+   "199": 0.0057,
+   "5 risen": 0.0005,
+   "197 risen": 0.001,
+   "198 risen": 0.001
+  },
+  "2": {
+   "windows": 3509,
+   "5": 0.0017,
+   "197": 0.0034,
+   "198": 0.0026,
+   "199": 0.0852,
+   "197 risen": 0.0003,
+   "198 risen": 0.0014,
+   "199 risen": 0.0017
+  },
+  "3": {
+   "windows": 2116,
+   "5": 0.0024,
+   "197": 0.0028,
+   "198": 0.0028,
+   "199": 0.0974,
+   "5 risen": 0.0009,
+   "198 risen": 0.0019,
+   "199 risen": 0.0014
+  }
+ },
+ "healthy WD4000FYYZ-01UL1B2, share with counter above zero or risen, by quarter": {
+  "0": {
+   "windows": 4997,
+   "5": 0.0024,
+   "197": 0.018,
+   "198": 0.0032,
+   "199": 0.1323,
+   "5 risen": 0.0004,
+   "197 risen": 0.0026,
+   "198 risen": 0.0006
+  },
+  "1": {
+   "windows": 4992,
+   "5": 0.003,
+   "197": 0.022,
+   "198": 0.0038,
+   "199": 0.1506,
+   "5 risen": 0.0004,
+   "197 risen": 0.001,
+   "198 risen": 0.0004,
+   "199 risen": 0.0002
+  },
+  "2": {
+   "windows": 4986,
+   "5": 0.0024,
+   "197": 0.0267,
+   "198": 0.0052,
+   "199": 0.1436,
+   "5 risen": 0.0004,
+   "197 risen": 0.0032,
+   "198 risen": 0.0006,
+   "199 risen": 0.0006
+  },
+  "3": {
+   "windows": 3947,
+   "5": 0.0058,
+   "197": 0.0322,
+   "198": 0.0038,
+   "199": 0.1429,
+   "5 risen": 0.0015,
+   "197 risen": 0.0048,
+   "198 risen": 0.0008
+  }
+ }
+}

@@ -3294,5 +3294,2434 @@
 "key": "two_years.package.types_above_twice",
 "value": 2,
 "file": "results/two_years.csv"
+},
+{
+"key": "second.record.rows",
+"value": 14525830,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.disks",
+"value": 147496,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.first_day",
+"value": "2017-03-08",
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.last_day",
+"value": "2018-02-28",
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.disk_days",
+"value": 13581584,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.sata_disks",
+"value": 71624,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.sas_disks",
+"value": 68216,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.ssd_disks",
+"value": 7655,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.offline_disks",
+"value": 711,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.offline_scanned_again",
+"value": 465,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.offline_sata",
+"value": 398,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.sata.types",
+"value": 37,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.disks",
+"value": 71624,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.offline_disks",
+"value": 398,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.fortnights",
+"value": 145932,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.failing",
+"value": 398,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.failing_without_a_scan",
+"value": 49,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.failing_scanned_again_later",
+"value": 302,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.scan_days_in_a_fortnight.healthy",
+"value": 6.0028,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.sata.scan_days_in_a_fortnight.failing",
+"value": 6.0226,
+"file": "results/second_operator/note.json"
+},
+{
+"key": "second.record.sata_disks_of_WD",
+"value": 52022,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.offline_sata_of_WD",
+"value": 350,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.sata_disks_of_Seagate",
+"value": 9708,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.offline_sata_of_Seagate",
+"value": 0,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.record.offline_sata_of_Seagate_expected_at_the_rate_of_WD",
+"value": 67.0698,
+"file": "results/second_operator/count.json"
+},
+{
+"key": "second.h1b.own_failures_learned_from.first_half_year_judged",
+"value": 226,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.h1b.own_failures_learned_from.second_half_year_judged",
+"value": 123,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.h2b.limit_of_the_same_quarter.miss",
+"value": 1.9059,
+"file": "results/second_operator/types2.csv"
+},
+{
+"key": "second.h2b.alarms_by_lot_in_the_WD_types",
+"value": 8.9953,
+"file": "results/second_operator/types2.csv"
+},
+{
+"key": "second.h2b.ratio",
+"value": 1.6295,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b.low",
+"value": 1.2308,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b.high",
+"value": 1.9662,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b.families",
+"value": 11,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b.nearer",
+"value": 12,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b.verdict",
+"value": "held",
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b.p_holm",
+"value": 0.003,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b without lot.ratio",
+"value": 1.5783,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b without lot.low",
+"value": 1.196,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b without lot.high",
+"value": 1.9373,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b without lot.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b without lot.families",
+"value": 11,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b without lot.nearer",
+"value": 12,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, limit of February 2017.ratio",
+"value": 1.6866,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, limit of February 2017.low",
+"value": 1.2724,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, limit of February 2017.high",
+"value": 2.034,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, limit of February 2017.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, limit of February 2017.families",
+"value": 11,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, limit of February 2017.nearer",
+"value": 12,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, model and limits of the whole record.ratio",
+"value": 1.6134,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, model and limits of the whole record.low",
+"value": 1.2192,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, model and limits of the whole record.high",
+"value": 1.9387,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, model and limits of the whole record.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, model and limits of the whole record.families",
+"value": 11,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h2b, model and limits of the whole record.nearer",
+"value": 12,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.other types of the second operator against own.ratio",
+"value": 1.653,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.other types of the second operator against own.low",
+"value": 1.0617,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.other types of the second operator against own.high",
+"value": 2.9859,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.other types of the second operator against own.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.other types of the second operator against own.families",
+"value": 11,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.other types of the second operator against own.nearer",
+"value": 10,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.points",
+"value": 3.6539,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.low",
+"value": -0.2655,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.high",
+"value": 8.5165,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.failures",
+"value": 391,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.families",
+"value": 9,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.verdict",
+"value": "open",
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b.p_holm",
+"value": 0.721,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, in the order of time: second half-year, own failures of the first.points",
+"value": 4.8109,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, in the order of time: second half-year, own failures of the first.low",
+"value": 0.0378,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, in the order of time: second half-year, own failures of the first.high",
+"value": 12.9356,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, in the order of time: second half-year, own failures of the first.failures",
+"value": 238,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, in the order of time: second half-year, own failures of the first.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, in the order of time: second half-year, own failures of the first.families",
+"value": 9,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, first half-year, own failures of the second.points",
+"value": 1.8542,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, first half-year, own failures of the second.low",
+"value": -5.0327,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, first half-year, own failures of the second.high",
+"value": 8.4961,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, first half-year, own failures of the second.failures",
+"value": 153,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, first half-year, own failures of the second.types",
+"value": 16,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.h1b, first half-year, own failures of the second.families",
+"value": 9,
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.by_scans_after.both half-years, each judged with own failures of the other | never scanned again after their day in the list",
+"value": [
+96,
+17.78,
+24.05
+],
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.by_scans_after.both half-years, each judged with own failures of the other | scanned again",
+"value": [
+295,
+27.72,
+30.53
+],
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.by_scans_after.in the order of time: second half-year, own failures of the first | never scanned again after their day in the list",
+"value": [
+63,
+20.73,
+25.52
+],
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.by_scans_after.in the order of time: second half-year, own failures of the first | scanned again",
+"value": [
+175,
+25.8,
+30.62
+],
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.by_scans_after.first half-year, own failures of the second | never scanned again after their day in the list",
+"value": [
+33,
+12.15,
+21.25
+],
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.by_scans_after.first half-year, own failures of the second | scanned again",
+"value": [
+120,
+30.53,
+30.4
+],
+"file": "results/second_operator/verdicts2.json"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, ridge regression (N).found",
+"value": 25.2831,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, ridge regression (N).found_low",
+"value": 11.4842,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, ridge regression (N).found_high",
+"value": 32.8821,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, ridge regression (N).minus_N",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, ridge regression (N).low",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, ridge regression (N).high",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, trees.found",
+"value": 24.0092,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, trees.found_low",
+"value": 8.8994,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, trees.found_high",
+"value": 32.6835,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, trees.minus_N",
+"value": -1.2739,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, trees.low",
+"value": -6.5708,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator before March 2017, trees.high",
+"value": 0.3947,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator, whole record, ridge regression.found",
+"value": 27.3276,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator, whole record, ridge regression.found_low",
+"value": 11.4478,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator, whole record, ridge regression.found_high",
+"value": 36.5366,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator, whole record, ridge regression.minus_N",
+"value": 2.0445,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator, whole record, ridge regression.low",
+"value": -1.7443,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first operator, whole record, ridge regression.high",
+"value": 4.9505,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.equal weights.found",
+"value": 24.6207,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.equal weights.found_low",
+"value": 11.0918,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.equal weights.found_high",
+"value": 32.6108,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.equal weights.minus_N",
+"value": -0.6624,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.equal weights.low",
+"value": -4.3314,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.equal weights.high",
+"value": 1.3484,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.number of the five counters above zero.found",
+"value": 17.5818,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.number of the five counters above zero.found_low",
+"value": 6.5739,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.number of the five counters above zero.found_high",
+"value": 24.1702,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.number of the five counters above zero.minus_N",
+"value": -7.7014,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.number of the five counters above zero.low",
+"value": -11.5619,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.number of the five counters above zero.high",
+"value": -3.1998,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, trees (O).found",
+"value": 28.9371,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, trees (O).found_low",
+"value": 14.9019,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, trees (O).found_high",
+"value": 36.3451,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, trees (O).minus_N",
+"value": 3.6539,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, trees (O).low",
+"value": -0.2655,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, trees (O).high",
+"value": 8.5165,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, ridge regression.found",
+"value": 24.2793,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, ridge regression.found_low",
+"value": 11.5212,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, ridge regression.found_high",
+"value": 31.6435,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, ridge regression.minus_N",
+"value": -1.0038,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, ridge regression.low",
+"value": -2.1567,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, ridge regression.high",
+"value": 0.3565,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, ridge regression.found",
+"value": 23.9197,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, ridge regression.found_low",
+"value": 11.4874,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, ridge regression.found_high",
+"value": 30.9228,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, ridge regression.minus_N",
+"value": -1.3634,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, ridge regression.low",
+"value": -2.2997,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, ridge regression.high",
+"value": 0.0029,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, trees.found",
+"value": 25.6966,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, trees.found_low",
+"value": 13.3843,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, trees.found_high",
+"value": 33.1762,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, trees.minus_N",
+"value": 0.4135,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, trees.low",
+"value": -5.139,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.second operator only, trees.high",
+"value": 7.1061,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, transfer by weights.found",
+"value": 23.0883,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, transfer by weights.found_low",
+"value": 11.8162,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, transfer by weights.found_high",
+"value": 29.2905,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, transfer by weights.minus_N",
+"value": -2.1948,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, transfer by weights.low",
+"value": -4.2874,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.both operators, transfer by weights.high",
+"value": 2.0102,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first error, no limit.found",
+"value": 32.2251,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first error, no limit.found_low",
+"value": 8.2598,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.both half-years, each judged with own failures of the other.first error, no limit.found_high",
+"value": 46.7273,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, ridge regression (N).found",
+"value": 24.4565,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, ridge regression (N).found_low",
+"value": 10.5821,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, ridge regression (N).found_high",
+"value": 33.3333,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, ridge regression (N).minus_N",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, ridge regression (N).low",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, ridge regression (N).high",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, trees.found",
+"value": 24.7012,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, trees.found_low",
+"value": 9.5023,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, trees.found_high",
+"value": 34.3225,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, trees.minus_N",
+"value": 0.2447,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, trees.low",
+"value": -4.293,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator before March 2017, trees.high",
+"value": 1.9302,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator, whole record, ridge regression.found",
+"value": 27.8178,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator, whole record, ridge regression.found_low",
+"value": 10.5209,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator, whole record, ridge regression.found_high",
+"value": 39.4836,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator, whole record, ridge regression.minus_N",
+"value": 3.3613,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator, whole record, ridge regression.low",
+"value": -1.6949,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first operator, whole record, ridge regression.high",
+"value": 7.0845,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.equal weights.found",
+"value": 24.4565,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.equal weights.found_low",
+"value": 10.0074,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.equal weights.found_high",
+"value": 33.7121,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.equal weights.minus_N",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.equal weights.low",
+"value": -3.1496,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.equal weights.high",
+"value": 1.3736,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.number of the five counters above zero.found",
+"value": 17.8828,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.number of the five counters above zero.found_low",
+"value": 8.2791,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.number of the five counters above zero.found_high",
+"value": 24.1407,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.number of the five counters above zero.minus_N",
+"value": -6.5737,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.number of the five counters above zero.low",
+"value": -11.1461,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.number of the five counters above zero.high",
+"value": -1.3888,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, trees (O).found",
+"value": 29.2674,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, trees (O).found_low",
+"value": 14.2868,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, trees (O).found_high",
+"value": 38.9647,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, trees (O).minus_N",
+"value": 4.8109,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, trees (O).low",
+"value": 0.0378,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, trees (O).high",
+"value": 12.9356,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, ridge regression.found",
+"value": 23.4754,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, ridge regression.found_low",
+"value": 10.5821,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, ridge regression.found_high",
+"value": 32.0326,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, ridge regression.minus_N",
+"value": -0.9811,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, ridge regression.low",
+"value": -1.8882,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, ridge regression.high",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, ridge regression.found",
+"value": 22.6367,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, ridge regression.found_low",
+"value": 10.5867,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, ridge regression.found_high",
+"value": 31.2375,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, ridge regression.minus_N",
+"value": -1.8197,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, ridge regression.low",
+"value": -3.5055,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, ridge regression.high",
+"value": 0.0048,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, trees.found",
+"value": 24.9357,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, trees.found_low",
+"value": 12.1699,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, trees.found_high",
+"value": 34.7075,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, trees.minus_N",
+"value": 0.4792,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, trees.low",
+"value": -7.4,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.second operator only, trees.high",
+"value": 9.9108,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, transfer by weights.found",
+"value": 22.5874,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, transfer by weights.found_low",
+"value": 12.3318,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, transfer by weights.found_high",
+"value": 30.3495,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, transfer by weights.minus_N",
+"value": -1.869,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, transfer by weights.low",
+"value": -4.6464,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.both operators, transfer by weights.high",
+"value": 4.1688,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first error, no limit.found",
+"value": 35.7143,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first error, no limit.found_low",
+"value": 10.7382,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.in the order of time: second half-year, own failures of the first.first error, no limit.found_high",
+"value": 52.4304,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, ridge regression (N).found",
+"value": 26.5691,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, ridge regression (N).found_low",
+"value": 12.8225,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, ridge regression (N).found_high",
+"value": 32.8906,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, ridge regression (N).minus_N",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, ridge regression (N).low",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, ridge regression (N).high",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, trees.found",
+"value": 22.9328,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, trees.found_low",
+"value": 6.8053,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, trees.found_high",
+"value": 31.4628,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, trees.minus_N",
+"value": -3.6363,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, trees.low",
+"value": -9.9879,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator before March 2017, trees.high",
+"value": 0.6911,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator, whole record, ridge regression.found",
+"value": 26.5652,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator, whole record, ridge regression.found_low",
+"value": 12.8225,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator, whole record, ridge regression.found_high",
+"value": 33.0358,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator, whole record, ridge regression.minus_N",
+"value": -0.0039,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator, whole record, ridge regression.low",
+"value": -1.8295,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first operator, whole record, ridge regression.high",
+"value": 1.3761,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.equal weights.found",
+"value": 24.8763,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.equal weights.found_low",
+"value": 12.7205,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.equal weights.found_high",
+"value": 31.7599,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.equal weights.minus_N",
+"value": -1.6928,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.equal weights.low",
+"value": -6.5872,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.equal weights.high",
+"value": 1.3761,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.number of the five counters above zero.found",
+"value": 17.1135,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.number of the five counters above zero.found_low",
+"value": 2.7158,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.number of the five counters above zero.found_high",
+"value": 24.8761,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.number of the five counters above zero.minus_N",
+"value": -9.4556,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.number of the five counters above zero.low",
+"value": -13.4763,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.number of the five counters above zero.high",
+"value": -5.1786,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, trees (O).found",
+"value": 28.4233,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, trees (O).found_low",
+"value": 12.1554,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, trees (O).found_high",
+"value": 34.9821,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, trees (O).minus_N",
+"value": 1.8542,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, trees (O).low",
+"value": -5.0327,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, trees (O).high",
+"value": 8.4961,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, ridge regression.found",
+"value": 25.5299,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, ridge regression.found_low",
+"value": 12.8225,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, ridge regression.found_high",
+"value": 31.9899,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, ridge regression.minus_N",
+"value": -1.0392,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, ridge regression.low",
+"value": -2.7586,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, ridge regression.high",
+"value": 0.7456,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, ridge regression.found",
+"value": 25.9155,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, ridge regression.found_low",
+"value": 12.8225,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, ridge regression.found_high",
+"value": 32.0338,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, ridge regression.minus_N",
+"value": -0.6536,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, ridge regression.low",
+"value": -1.8349,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, ridge regression.high",
+"value": 0.0,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, trees.found",
+"value": 26.8803,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, trees.found_low",
+"value": 11.215,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, trees.found_high",
+"value": 33.9089,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, trees.minus_N",
+"value": 0.3112,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, trees.low",
+"value": -6.1625,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.second operator only, trees.high",
+"value": 7.9701,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, transfer by weights.found",
+"value": 23.8675,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, transfer by weights.found_low",
+"value": 9.3571,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, transfer by weights.found_high",
+"value": 29.7907,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, transfer by weights.minus_N",
+"value": -2.7016,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, transfer by weights.low",
+"value": -6.2221,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.both operators, transfer by weights.high",
+"value": 0.4498,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first error, no limit.found",
+"value": 26.7974,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first error, no limit.found_low",
+"value": 3.5706,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.model.first half-year, own failures of the second.first error, no limit.found_high",
+"value": 38.696,
+"file": "results/second_operator/models2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.miss",
+"value": 1.4387,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.miss_low",
+"value": 1.2697,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.miss_high",
+"value": 1.741,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.miss_without_lot",
+"value": 1.4845,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.false_mean",
+"value": 1.4562,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.false_low",
+"value": 0.8566,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.false_high",
+"value": 5.3343,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.by_lot",
+"value": 0.0672,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.types_above",
+"value": 2.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.types_below",
+"value": 0.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.found",
+"value": 33.3991,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.found_low",
+"value": 14.3496,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.found_high",
+"value": 44.1363,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.its own disks, quarter before.found_without_lot",
+"value": 33.2237,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.miss",
+"value": 2.3443,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.miss_low",
+"value": 1.8907,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.miss_high",
+"value": 2.7391,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.miss_without_lot",
+"value": 2.3431,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.false_mean",
+"value": 2.2207,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.false_low",
+"value": 0.3865,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.false_high",
+"value": 5.745,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.by_lot",
+"value": 0.0003,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.types_above",
+"value": 10.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.types_below",
+"value": 3.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.found",
+"value": 37.5,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.found_low",
+"value": 11.5376,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.found_high",
+"value": 52.2352,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, quarter before.found_without_lot",
+"value": 37.5,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.miss",
+"value": 2.4265,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.miss_low",
+"value": 1.9718,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.miss_high",
+"value": 2.8029,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.miss_without_lot",
+"value": 2.4265,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.false_mean",
+"value": 2.29,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.false_low",
+"value": 0.3865,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.false_high",
+"value": 5.76,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.by_lot",
+"value": 0.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.types_above",
+"value": 10.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.types_below",
+"value": 3.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.found",
+"value": 37.5,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.found_low",
+"value": 11.5376,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.found_high",
+"value": 52.2352,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first operator, February 2017.found_without_lot",
+"value": 37.5,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.miss",
+"value": 2.3781,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.miss_low",
+"value": 1.6217,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.miss_high",
+"value": 4.0298,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.miss_without_lot",
+"value": 2.3733,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.false_mean",
+"value": 1.0353,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.false_low",
+"value": 0.0564,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.false_high",
+"value": 3.2436,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.by_lot",
+"value": 0.0092,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.types_above",
+"value": 4.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.types_below",
+"value": 7.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.found",
+"value": 32.1491,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.found_low",
+"value": 10.2812,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.found_high",
+"value": 44.3012,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.other types of the second operator.found_without_lot",
+"value": 31.9079,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.miss",
+"value": 1.5667,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.miss_low",
+"value": 1.3823,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.miss_high",
+"value": 1.8996,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.miss_without_lot",
+"value": 1.6043,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.false_mean",
+"value": 1.508,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.false_low",
+"value": 0.8566,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.false_high",
+"value": 5.3658,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.by_lot",
+"value": 0.0647,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.types_above",
+"value": 3.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.types_below",
+"value": 0.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.found",
+"value": 32.6419,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.found_low",
+"value": 13.8686,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.found_high",
+"value": 43.8499,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.equal weights, its own disks.found_without_lot",
+"value": 32.5658,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.miss",
+"value": 1.4662,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.miss_low",
+"value": 1.2808,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.miss_high",
+"value": 1.77,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.miss_without_lot",
+"value": 1.5125,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.false_mean",
+"value": 1.4729,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.false_low",
+"value": 0.8566,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.false_high",
+"value": 5.3343,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.by_lot",
+"value": 0.0609,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.types_above",
+"value": 3.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.types_below",
+"value": 0.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.found",
+"value": 33.6287,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.found_low",
+"value": 13.9419,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.found_high",
+"value": 44.6502,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, its own disks.found_without_lot",
+"value": 33.5526,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.miss",
+"value": 2.3655,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.miss_low",
+"value": 1.9498,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.miss_high",
+"value": 2.6603,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.miss_without_lot",
+"value": 2.3652,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.false_mean",
+"value": 2.1027,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.false_low",
+"value": 0.3189,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.false_high",
+"value": 5.4008,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.by_lot",
+"value": 0.0001,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.types_above",
+"value": 10.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.types_below",
+"value": 3.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.found",
+"value": 36.8421,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.found_low",
+"value": 10.5752,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.found_high",
+"value": 51.6598,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.whole record of the first operator, his limit.found_without_lot",
+"value": 36.8421,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.miss",
+"value": 2.8831,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.miss_low",
+"value": 2.1227,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.miss_high",
+"value": 4.1806,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.miss_without_lot",
+"value": 2.8831,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.false_mean",
+"value": 3.6136,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.false_low",
+"value": 0.3865,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.false_high",
+"value": 16.876,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.by_lot",
+"value": 0.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.types_above",
+"value": 10.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.types_below",
+"value": 3.0,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.found",
+"value": 35.8553,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.found_low",
+"value": 8.9742,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.found_high",
+"value": 51.8951,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.first error.found_without_lot",
+"value": 35.8553,
+"file": "results/second_operator/rules2.csv"
+},
+{
+"key": "second.rule.any error count.types",
+"value": 16,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.failures",
+"value": 304,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.found",
+"value": 35.8553,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.median",
+"value": 2.3761,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.low",
+"value": 0.3865,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.high",
+"value": 16.876,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.below_half",
+"value": 2,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.near",
+"value": 6,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.above_twice",
+"value": 8,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.miss",
+"value": 2.8831,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.by_lot",
+"value": 0.0,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.any error count.false_for_each_right",
+"value": 304.0302,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.types",
+"value": 16,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.failures",
+"value": 304,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.found",
+"value": 37.5,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.median",
+"value": 2.2088,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.low",
+"value": 0.3865,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.high",
+"value": 5.745,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.below_half",
+"value": 2,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.near",
+"value": 5,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.above_twice",
+"value": 9,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.miss",
+"value": 2.3443,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.by_lot",
+"value": 0.0343,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator.false_for_each_right",
+"value": 167.8929,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.types",
+"value": 16,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.failures",
+"value": 304,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.found",
+"value": 37.5,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.median",
+"value": 2.4497,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.low",
+"value": 0.3865,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.high",
+"value": 5.76,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.below_half",
+"value": 2,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.near",
+"value": 5,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.above_twice",
+"value": 9,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.miss",
+"value": 2.4265,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.by_lot",
+"value": 0.0,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of the first operator, never renewed.false_for_each_right",
+"value": 174.4146,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.types",
+"value": 16,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.failures",
+"value": 304,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.found",
+"value": 32.1491,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.median",
+"value": 0.8975,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.low",
+"value": 0.0564,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.high",
+"value": 3.2436,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.below_half",
+"value": 6,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.near",
+"value": 8,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.above_twice",
+"value": 2,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.miss",
+"value": 2.3781,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.by_lot",
+"value": 0.9222,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.limit of its other types.false_for_each_right",
+"value": 85.5078,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.types",
+"value": 16,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.failures",
+"value": 304,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.found",
+"value": 33.3991,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.median",
+"value": 1.2256,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.low",
+"value": 0.8566,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.high",
+"value": 5.3343,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.below_half",
+"value": 0,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.near",
+"value": 15,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.above_twice",
+"value": 1,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.miss",
+"value": 1.4387,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.by_lot",
+"value": 6.7246,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit.false_for_each_right",
+"value": 123.1635,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.types",
+"value": 16,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.failures",
+"value": 304,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.found",
+"value": 33.2237,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.median",
+"value": 1.1289,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.low",
+"value": 0.5838,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.high",
+"value": 5.32,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.below_half",
+"value": 0,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.near",
+"value": 15,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.above_twice",
+"value": 1,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.miss",
+"value": 1.4845,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.by_lot",
+"value": 0.0,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, none at the limit.false_for_each_right",
+"value": 117.2394,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.types",
+"value": 16,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.failures",
+"value": 304,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.found",
+"value": 32.6419,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.median",
+"value": 1.2487,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.low",
+"value": 0.8566,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.high",
+"value": 5.3658,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.below_half",
+"value": 0,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.near",
+"value": 15,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.above_twice",
+"value": 1,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.miss",
+"value": 1.5667,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.by_lot",
+"value": 6.4666,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.rule.own limit, equal weights.false_for_each_right",
+"value": 125.323,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, own limit minus limit of the first operator.points",
+"value": -4.1009,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, own limit minus limit of the first operator.low",
+"value": -10.09,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, own limit minus limit of the first operator.high",
+"value": 11.1711,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, own limit minus any error count.points",
+"value": -2.4562,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, own limit minus any error count.low",
+"value": -9.7858,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, own limit minus any error count.high",
+"value": 15.5956,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, limit of the first operator minus any error count.points",
+"value": 1.6447,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, limit of the first operator minus any error count.low",
+"value": -1.3045,
+"file": "results/second_operator/result2.json"
+},
+{
+"key": "second.found, limit of the first operator minus any error count.high",
+"value": 9.2603,
+"file": "results/second_operator/result2.json"
 }
 ]

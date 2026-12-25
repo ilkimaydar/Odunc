@@ -1,0 +1,11 @@
+score,learned,found,more,low,high,found_late,more_late,low_late,high_late
+boosted trees,both operators,28.9,3.7,-0.3,8.5,29.3,4.8,0.0,12.9
+ridge regression: the points of this package,"the first operator, up to September 2026",27.3,2.0,-1.7,5.0,27.8,3.4,-1.7,7.1
+boosted trees,the second operator alone,25.7,0.4,-5.1,7.1,24.9,0.5,-7.4,9.9
+ridge regression,"the first operator, up to February 2017",25.3,,,,24.5,,,
+equal weights,nobody,24.6,-0.7,-4.3,1.3,24.5,0.0,-3.1,1.4
+ridge regression,both operators,24.3,-1.0,-2.2,0.4,23.5,-1.0,-1.9,0.0
+boosted trees,"the first operator, up to February 2017",24.0,-1.3,-6.6,0.4,24.7,0.2,-4.3,1.9
+ridge regression,the second operator alone,23.9,-1.4,-2.3,0.0,22.6,-1.8,-3.5,0.0
+TrAdaBoost,both operators,23.1,-2.2,-4.3,2.0,22.6,-1.9,-4.6,4.2
+number of counters above zero,nobody,17.6,-7.7,-11.6,-3.2,17.9,-6.6,-11.1,-1.4

@@ -1,0 +1,12 @@
+"""The whole chain for the second operator on made records in which the answer is known. Usage: test_judge.py SCRATCH_FOLDER first_operator.npz
+Record 1: the second operator's disks show the first operator's signs (counters 5 and 197): own failures must bring nothing. In record 1 one type has many healthy disks with an old count and one has none: the own limit must be nearer to the promise than the first operator's.
+Record 2: his disks show a sign that the first operator's model hardly knows (counter 199), and 6 of 100 healthy disks hold old counts of one that it trusts (counter 5): own failures must win clearly."""
+import json, os, shutil, subprocess, sys
+here = os.path.dirname(os.path.abspath(__file__)); up = os.path.dirname(here); sys.path[:0] = [here]
+import make_second as M
+def chain(work, first, signs, seed, old=None):
+    shutil.rmtree(work, ignore_errors=True); os.makedirs(work + "/run"); T, choice = M.T, M.SIGNS; M.T, M.SIGNS = [(a, b, int(n * 2.4), s, *(old or (o, c))) for a, b, n, s, o, c in T], signs; M.make(work + "/rec", seed, gap=.3); M.T, M.SIGNS = T, choice
+    env = dict(os.environ, SO_LOCAL=work + "/rec", PYTHONPATH=os.pathsep.join([os.path.dirname(up), up + "/program", os.environ.get("PYTHONPATH", "")])); go = lambda *a: subprocess.run([sys.executable, "-B", *a], cwd=work + "/run", env=env, check=True, stdout=subprocess.DEVNULL); go(up + "/program/count2.py", "keep"); go(up + "/program/second.py", "keep", "fort"); go(up + "/program/judge.py", "fort/pack", first, up + "/program/plan.json", "out"); V = json.load(open(work + "/run/out/verdicts2.json")); shutil.rmtree(work, ignore_errors=True); return V
+def test(work, first):
+    a, b = chain(work, first, (0, 3), 3), chain(work, first, (5,), 4, (.06, 0)); d = lambda v: [round(100 * x, 1) for x in v["h1b"]["difference"]]; print("shared sign: own failures bring", d(a), a["h1b"]["verdict"], "| own limit", [round(x, 1) for x in a["h2b"]["ratio"]], a["h2b"]["verdict"]); print("sign of its own: own failures bring", d(b), b["h1b"]["verdict"], "| own limit", [round(x, 1) for x in b["h2b"]["ratio"]], b["h2b"]["verdict"]); return a["h1b"]["verdict"] == "held" and abs(a["h1b"]["difference"][0]) < .02 and b["h1b"]["verdict"] == "refuted" and b["h1b"]["difference"][0] > .2 and a["h2b"]["verdict"] == "held"
+if __name__ == "__main__": ok = test(sys.argv[1], sys.argv[2]); print("PASS" if ok else "FAIL", "test_judge"); sys.exit(not ok)

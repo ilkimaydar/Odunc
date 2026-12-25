@@ -1,0 +1,9 @@
+rule,score,found,middle,low,high,below,near,above,miss,each
+any error count is an alarm,none,35.8553,2.3761,0.3865,16.876,2,6,8,2.8831,304.0302
+limit of the first operator,the points of this package,36.8421,2.245,0.3189,5.4008,3,3,10,2.3655,166.4538
+own limit: the rule of this package,the points of this package,33.5526,1.1877,0.5838,5.32,0,15,1,1.5125,115.4371
+"own limit, ties by lot",the points of this package,33.6287,1.265,0.8566,5.3343,0,15,1,1.4662,120.2505
+"own limit, ties by lot",equal weights,32.6419,1.2487,0.8566,5.3658,0,15,1,1.5667,125.323
+limit of the first operator,learned from the first operator up to February 2017,37.5,2.2088,0.3865,5.745,2,5,9,2.3443,167.8929
+limit of its other disk types,learned from the first operator up to February 2017,32.1491,0.8975,0.0564,3.2436,6,8,2,2.3781,85.5078
+"own limit, ties by lot",learned from the first operator up to February 2017,33.3991,1.2256,0.8566,5.3343,0,15,1,1.4387,123.1635

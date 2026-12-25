@@ -1,5 +1,6 @@
 """Every number of results/numbers.json once more, from the stored rows, one line each: PASS or FAIL. Half a minute.
-What is counted from scores (results/scores_tests.npz, results/scores_first_years.npz): both tests type by type, the four limits of the first two years, the age of a limit. What is counted from the rows of
+What is counted from scores (results/scores_tests.npz, results/scores_first_years.npz): both tests type by type, the four limits of the first two years, the age of a limit; the numbers of the second operator
+come from recount_second_operator.py. What is counted from the rows of
 the run (results/main.json: one share for each type, model and draw; one call for each failure): the further models, limits from fewer disks, relatives, silent failures.
 This program shares no code with newtype/evaluate.py; only the way in which whole families are drawn (4,000 draws, seed 20261225) is the same, because the intervals depend on it.
 Usage: python recount_from_scores.py [--quiet]      --quiet: only the summary and what differs"""
@@ -273,13 +274,16 @@ def count():
 
 
 def same(a, b):
+    if isinstance(b, list) and b and all(isinstance(x, (int, float)) for x in b):
+        return isinstance(a, list) and len(a) == len(b) and all(abs(x - y) <= .00501 for x, y in zip(a, b))      # two decimals are kept in a list
     if isinstance(b, (int, float)) and not isinstance(b, bool) and isinstance(a, (int, float)):
         return abs(a - b) <= 0.5000001e-4 + 1e-6 * abs(b)                    # numbers.json keeps four decimals
     return a == b
 
 
 def main():
-    got, quiet, bad, n = count(), "--quiet" in sys.argv, [], 0
+    from recount_second_operator import second
+    got, quiet, bad, n = {**count(), **second()}, "--quiet" in sys.argv, [], 0
     for x in load("results", "numbers.json"):
         good = x["key"] in got and same(got[x["key"]], x["value"])
         n += 1

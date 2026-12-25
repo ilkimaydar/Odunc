@@ -5,7 +5,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 Two questions were asked of a large public disk record, disk type by disk type and in the order of time. Must the score of a failure alarm learn from failures of the new type itself? And must the limit above which it calls be set on this type? Both tests, their bars and the list of types were fixed before the years that decide them were read ([`plans/`](plans)).
 
 ## Start here
-`python recount_from_scores.py` counts all 658 numbers of [`results/numbers.json`](results/numbers.json) again from the stored scores and rows, one line each, PASS or FAIL. It takes a few seconds and needs numpy alone.
+`python recount_from_scores.py` counts all 1139 numbers of [`results/numbers.json`](results/numbers.json) again from the stored scores and rows, one line each, PASS or FAIL. It takes a few seconds and needs numpy alone. Names that begin with `second.` belong to the second operator.
 
 ## Folders
 | folder | content |
@@ -17,10 +17,13 @@ Two questions were asked of a large public disk record, disk type by disk type a
 | [`results/`](results) | `main.json` (one share for each type, model and draw, and one call for each failure), `note.json` (the 46 archives with size and SHA-256, disks in service by week), `tables/` (as the main run wrote them), `scores_tests.npz` and `scores_first_years.npz` (the scores behind the limits), the CSV files that were added after the run (among them `rule_rows.csv`: one row for each disk type, rule and quarter, and `two_years.csv`: the first two years of thirty types), `numbers.json` |
 | [`added_later/`](added_later) | programs written after the main run: they keep its scores, learn the points that the package lends, make the four descriptions that are marked as added later, and count what each rule gives an operator (`rules_table.py`, `two_years.py`; `rules_recount.py` counts both again without shared code) |
 | [`second_program/`](second_program) | both tests and a third of the first two years once more with own reader, solver and limits; what it printed is stored beside it |
-| `recount_from_scores.py`, `tables_from_results.py` | the numbers again from the stored rows; the tables of the front page |
+| [`second_operator/`](second_operator) | the same two questions at a second operator (ZTE, record SMART-Z): `program/` as it ran (`count2.py` fetches the files and counts disks, `second.py` draws the two weeks, `judge.py` makes both tests, `prepare_first.py` makes what the first operator hands over, `power.py` was run before the plan was fixed), `tests/` on made records with known answers, `recount2.py` with its output (other reader, solver, limits and trees), `after_test.py` (looked at afterwards), `keep_second.py` (keeps the scores) |
+| `recount_from_scores.py`, `recount_second_operator.py`, `tables_from_results.py` | the numbers again from the stored rows; the tables of the front page |
 
 ## What is stored, and what is not
 The daily rows of the operator are not in this repository, and neither are the drawn two weeks of single disks. Stored are counts, shares and scores. In `scores_tests.npz` a name such as `ST8000DM002/quarter2/healthy` holds the different scores of the healthy windows of this type in this quarter, from high to low, and `healthy_number` says how often each occurs; `sets` are the windows on which the own limit is set, `others` those of all other types with the disks in service as weights (the highest fifth score by score, the rest as one sum). `year/borrowed` and `year/own50` hold the scores of the year after the 50th failure by the two models.
+
+Of the second operator `results/second_operator/` holds the shares and calls of the run (`result2.json`), its tables and verdicts, the numbers of disks by type (`count.json`) and what was looked at afterwards (`after_test.json`); `scores_second_operator.npz` holds the scores behind the limits in the same form, and for each of ten models the highest healthy scores of a half-year and the score of every failure. `second_operator/program/first_operator_models.npz` holds the models and limits that the first operator hands over. The file `first_operator.npz` of the run also holds windows of his disks and is not contained.
 
 ## Repeating the runs
 Eight processors, 16 GB of memory and 60 GB of disk are enough. The programs download 46 archives (37 GB) from the operator and print size and SHA-256 of each; compare them with `results/note.json`.
@@ -32,6 +35,8 @@ python -m newtype.main fort data/design.json main.json                       # 8
 python -m newtype.evaluate main.json tables                                  # verdicts, intervals, tables
 ```
 What each rule gives an operator comes from the packed windows of the main run: `python -m newtype.pack fort pack`, then `python added_later/rules_table.py pack`, `python added_later/two_years.py pack`, and the second count `python added_later/rules_recount.py .` (needs pandas and scipy).
+
+The second operator: `python run_odunc_benchmarks.py --list` in the folder above names the four commands of that run. Its programs are tested on made records with `PYTHONPATH=$PWD python second_operator/tests/test_second.py SCRATCH_FOLDER` and, with the file `first_operator.npz`, `PYTHONPATH=$PWD python second_operator/tests/test_judge.py SCRATCH_FOLDER first_operator.npz` (a minute each; they need polars, pyarrow and scikit-learn).
 
 A smaller run: name a few archives in `NT_FILES`, and the number of processors in `NT_WORKERS`.
 

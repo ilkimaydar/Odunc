@@ -29,6 +29,13 @@
    "command": "python second_program/recount.py pack data/design.json results/main.json"
   },
   {
+   "name": "second operator",
+   "minutes": 21,
+   "what": "fetches the record of the second operator (2.5 GB), counts its disks (20 minutes) and makes both tests there (1 minute); needs first_operator.npz, which prepare_first.py makes from the packed windows of the run 'main'",
+   "command": "PYTHONPATH=. python second_operator/program/prepare_first.py pack first_operator.npz && PYTHONPATH=. python second_operator/program/count2.py kept && PYTHONPATH=. python second_operator/program/second.py kept fort2 && PYTHONPATH=.:second_operator/program python second_operator/program/judge.py fort2/pack first_operator.npz second_operator/program/plan.json out2",
+   "alone": false
+  },
+  {
    "name": "scores",
    "minutes": 4,
    "what": "keeps the scores behind the tests and the first two years, and learns the points that the package lends (on one processor)",

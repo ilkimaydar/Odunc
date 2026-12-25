@@ -1,0 +1,20 @@
+SHA-256 of the plan, the settings and the programs for the second operator, written on 2026-12-25T22:41:21Z, before a score, a limit or a call on his disks was computed (PLAN_2.md is PLAN_SECOND_OPERATOR.md here; the programs lie in second_operator, newtype/ is the folder of the first study. first_operator.npz holds windows of the first operator and is not contained: program/prepare_first.py makes it from the packed windows of the main run; its models and limits stand in first_operator_models.npz).
+92c31a42d31f89210f54738e2f4d27e31039970553abaaf315048ce31eddf27d  PLAN_2.md
+46c1811703511438cdb42b9502f04e63d7bd1e159a63aadb251c3adc3aaac6d0  plan.json
+6749f673ecb1b27b72bf5e8de7387fc7269c0a92ad62ef9f43382d27235087c8  first_operator.npz
+74bd96b9e17b6d6993eec2ac984ba92f4bcc39f6b1965c697b52895eaf5b7ad2  second.py
+61694a5ea49a4562f8309c28354e2f586b0015195631aee8e73fbd51791e9617  judge.py
+1a3752379d23cfdff3b9f2749f10a89b85a41ac942cb254b312ffa638d87063d  count2.py
+e5e0171509dd0c8ffcb6bb56ff58f62902f7d006f554bd40dc3e6bbdf198f3a3  run.sh
+d86a72ee98abca585665d428480d5057453739c568a89f663cb068184dea1926  newtype/__init__.py
+df3f97439f4f1eb23ae52b0184e603a73cd0a74b820a22769ced6a4ff1bfde78  newtype/main.py
+4598cf4cf8450c0505f3b799f8a991310392022166d9e3ad21787a543cd06372  newtype/models.py
+b9bd4b997808799903b46217a5cdbe2ee25b2eb2be3cb5a1d46e30d15fa0ff04  newtype/pack.py
+7aa8535152f049235b1db2cda5ac4dfe4ccafffb341772417e64c2f8f5f5fe17  newtype/record.py
+d7ee9dae21a7946760fadabf65514dd3b02d08e537ff2793621c1205494d1b64  newtype/settings.py
+11085ee1695ad3ce220e58e33c968e56bcbf2feed6c1670846a820a0a1cbf980  program/prepare_first.py
+da416878238d556b5dc0c71bad435138e4e777979409e424d32027ae824cb2e5  program/power.py
+5c1df8501d8f96b866f11913ccacd10407fa42f16d33015cf2ee627bd347ec93  check/recount2.py
+bacb52df9647951fcf819e8200f8ac411975f1403c7ede08d8b373914aaa6c2b  tests/make_second.py
+5df5797de535101fe1f6ad662fa521f1f5e14fb5f3eea65d4a3cb259ebeba4bc  tests/test_judge.py
+42c6a95ddcdd2e6598c4f149f163f719402edf74e164876f3706e7ac7edd97df  tests/test_second.py

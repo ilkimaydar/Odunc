@@ -1,0 +1,150 @@
+{
+ "h2b": {
+  "ratio": [
+   1.6294677010041427,
+   1.2307592627634585,
+   1.9662486266638677
+  ],
+  "types": 16,
+  "families": 11,
+  "nearer": 12,
+  "p": {
+   "held": 0.0015,
+   "refuted": 1.0
+  },
+  "verdict": "held",
+  "p_holm": 0.003
+ },
+ "h2b without lot": {
+  "ratio": [
+   1.5783207776079557,
+   1.1959933843064101,
+   1.9372887239224041
+  ],
+  "types": 16,
+  "families": 11,
+  "nearer": 12,
+  "p": {
+   "held": 0.002,
+   "refuted": 1.0
+  }
+ },
+ "h2b, limit of February 2017": {
+  "ratio": [
+   1.6866017448671926,
+   1.27235406721708,
+   2.033971773621171
+  ],
+  "types": 16,
+  "families": 11,
+  "nearer": 12,
+  "p": {
+   "held": 0.001,
+   "refuted": 1.0
+  }
+ },
+ "h2b, model and limits of the whole record": {
+  "ratio": [
+   1.613363418124205,
+   1.2191557883198707,
+   1.9386652840065315
+  ],
+  "types": 16,
+  "families": 11,
+  "nearer": 12,
+  "p": {
+   "held": 0.002,
+   "refuted": 1.0
+  }
+ },
+ "other types of the second operator against own": {
+  "ratio": [
+   1.6529788488145627,
+   1.0617167433607997,
+   2.9859159145090697
+  ],
+  "types": 16,
+  "families": 11,
+  "nearer": 10,
+  "p": {
+   "held": 0.014,
+   "refuted": 1.0
+  }
+ },
+ "h1b": {
+  "difference": [
+   0.03653913043478261,
+   -0.00265532006802721,
+   0.085165380859375
+  ],
+  "failures": 391,
+  "types": 16,
+  "families": 9,
+  "p": {
+   "held": 1.0,
+   "refuted": 0.721
+  },
+  "verdict": "open",
+  "p_holm": 0.721
+ },
+ "by_scans_after": {
+  "both half-years, each judged with own failures of the other | never scanned again after their day in the list": [
+   96,
+   0.17784166666666668,
+   0.24050104166666664
+  ],
+  "both half-years, each judged with own failures of the other | scanned again": [
+   295,
+   0.27723491525423727,
+   0.30527389830508483
+  ],
+  "in the order of time: second half-year, own failures of the first | never scanned again after their day in the list": [
+   63,
+   0.20734444444444444,
+   0.2551555555555555
+  ],
+  "in the order of time: second half-year, own failures of the first | scanned again": [
+   175,
+   0.257964,
+   0.30618
+  ],
+  "first half-year, own failures of the second | never scanned again after their day in the list": [
+   33,
+   0.1215181818181818,
+   0.21252424242424242
+  ],
+  "first half-year, own failures of the second | scanned again": [
+   120,
+   0.3053383333333333,
+   0.3039525
+  ]
+ },
+ "h1b, in the order of time: second half-year, own failures of the first": {
+  "difference": [
+   0.048108823529411704,
+   0.00037831548319898625,
+   0.1293556015316206
+  ],
+  "failures": 238,
+  "types": 16,
+  "families": 9,
+  "p": {
+   "held": 1.0,
+   "refuted": 0.4435
+  }
+ },
+ "h1b, first half-year, own failures of the second": {
+  "difference": [
+   0.018541830065359477,
+   -0.05032717248113334,
+   0.08496088487197984
+  ],
+  "failures": 153,
+  "types": 16,
+  "families": 9,
+  "p": {
+   "held": 0.6615,
+   "refuted": 1.0
+  }
+ }
+}
