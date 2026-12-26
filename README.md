@@ -121,7 +121,7 @@ The gain of 0.3 points has a 95 percent interval from -0.4 to +1.0, and no singl
 
 A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter, 4.8 after three years. All tables: [`results_odunc/tables/tables.md`](results_odunc/tables/tables.md).
 
-**And the plainest rule?** Any error count is an alarm, without score and limit: this finds the most failures. What it cannot do is keep a promise. Over the same 20 types, counted after the tests:
+**And the plainest rule?** Any error count is an alarm, without score and limit: this finds the most failures. What it cannot do is keep a promise: in one type it calls 2 of 1,000 healthy disks, in another every second one. Over the same 20 types, counted after the tests:
 
 | rule | failures found, of 100 | false alarms per 100: middle type | lowest and highest type |
 |---|---|---|---|
@@ -132,11 +132,14 @@ A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter
 
 Odunc begins with the plainest rule and changes to an own limit as soon as 100 healthy disks are known. Replayed over the first two years of 30 types this found 59 of 100 of their 4,860 failures, and in no type more than 2.4 false alarms per 100 came. The plainest rule alone found 60, with up to 20.
 
+Do not expect a score to find more. If it may call as many healthy disks as the plainest rule does, type by type, the borrowed score finds 60.6 of 100 failures, the rule 60.2 and equal weights 60.0. What you get from a score with a limit is a number of false alarms that you choose, and that you can plan for.
+
 ## At another operator
 
-We asked both questions once more on the public record of ZTE, which stores video on them: 71,624 disks with a SATA connection, March 2017 to February 2018. The borrowed score had learned from the first operator's failures up to February 2017, and none of its types occurs here. Plan, bars and programs were fixed before a score was computed there. A failure is a disk on the operator's list of disks that went offline.
+We asked both questions once more on the public record of ZTE, whose disks serve its video business: 71,624 of them with a SATA connection, March 2017 to February 2018. The borrowed score had learned from the first operator's failures up to February 2017, and none of its types occurs here. Plan, bars and programs were fixed before a score was computed there. A failure is a disk on the operator's list of disks that went offline.
 
-* **The limit: the same answer.** The first operator's limit was off by a factor of 2.3, the type's own by 1.4. The ratio of both, 1.6, has a 95 percent interval from 1.2 to 2.0 (16 types). At home most borrowed limits had called too few disks; here 9 of 16 called more than twice as many as asked for. Nobody knows the direction beforehand.
+* **The limit: the same answer.** The first operator's limit was off by a factor of 2.3, the type's own by 1.4. The ratio of both, 1.6, has a 95 percent interval from 1.2 to 2.0 (16 types).
+* **Which way it errs.** Inside a fleet a limit from other types mostly called too few disks, less than half of what was asked for in 13 of 20 types of the first operator and in 6 of 16 of the second. A limit carried from one operator to the other mostly called too many, more than twice as many in 9 of 16. Nobody can tell beforehand.
 * **The score: open.** The borrowed one found 25.3 of 100 failures, half as many as at home. One that had also learned from this operator's failures found 28.9. The gain of 3.7 points has an interval from -0.3 to +8.5, so it may be nothing or worth the trouble.
 
 What the rules gave, with the points of this package (they come from the first operator's whole record; none of its 38 types occurs here either):
@@ -158,12 +161,12 @@ An own limit found no more there than the plainest rule. What it gave was fewer 
 * **The first three months.** Before a type has healthy disks to set a limit on, any error count finds as many failures as the score does. In six of the 20 types this plain rule also calls fewer healthy disks than an own limit does, and there it stays the best; `print(alarm)` tells how many it would call.
 * **A maker that we have not seen.** Without lenders of the same maker the question stays open: own failures then added 1.2 points, with an interval from -1.2 to +3.4. The record holds HGST, Seagate, Toshiba and WDC, disks of 2 TB and more.
 * **All types as one fleet.** An own limit makes the false alarms of each type predictable. If you only care for the sum over many types, one limit for all is as good or slightly better: 49.5 of 100 failures at 0.43 false alarms per 100, against 47.1 at 0.44 with own limits of the same total.
-* **At the second operator two of three failures came without a sign:** any error count at all found 36 of 100. For each right alarm of an own limit there were 115 false ones.
+* **At the second operator most failures came without a sign:** of those with a scan in their last two weeks 48 of 100 showed one of the six counters above zero, and any error count found 36 of 100. For each right alarm of an own limit there were 115 false ones.
 * **Two operators, no more.** A failure is what they say it is. The first takes a disk out when it stops, or when its counters look bad. The second lists disks most often because they read or wrote slowly, but also for bad counters. Nothing was tried on solid-state disks and on disks with a SAS connection, which count other things.
 
 ## Notebooks for Google Colab
 
-[`Odunc_Quickstart.ipynb`](Odunc_Quickstart.ipynb) lets two invented disk types exchange their limits and shows what happens, in under a minute. [`Odunc_Benchmarks.ipynb`](Odunc_Benchmarks.ipynb) counts all 1139 stored numbers of our experiments at both operators again, one line each, PASS or FAIL; with `MODE = "FULL"` it fetches the 46 archives from Backblaze and repeats the main run (about half an hour on eight processors). No sign-in to any service is needed.
+[`Odunc_Quickstart.ipynb`](Odunc_Quickstart.ipynb) lets two invented disk types exchange their limits and shows what happens, in under a minute. [`Odunc_Benchmarks.ipynb`](Odunc_Benchmarks.ipynb) counts all 1149 stored numbers of our experiments at both operators again, one line each, PASS or FAIL; with `MODE = "FULL"` it fetches the 46 archives from Backblaze and repeats the main run (about half an hour on eight processors). No sign-in to any service is needed.
 
 ## Repeating the experiments
 

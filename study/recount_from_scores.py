@@ -267,6 +267,15 @@ def count():
         rate = [100 * sum(float(q["alarms"]) for q in v) / sum(int(q["windows"]) for q in v) for v in by.values()]
         n = sum(int(q["failures"]) for v in by.values() for q in v)
         got.update({f"two_years.{name}.{k}": x for k, x in (("types", len(by)), ("failures", n), ("found", 100 * sum(float(q["found"]) for v in by.values() for q in v) / n), ("highest", max(rate)), ("types_above_twice", sum(x > 2 for x in rate)))})
+    # the plainest rule and the scores at the same number of false alarms: in every type and quarter the score gets the limit at which it calls as many healthy windows as the rule
+    found = {}
+    for r in R:
+        if r["rule"] == "error-count rule":
+            k, rate = f"{r['type']}/quarter{r['quarter']}", float(r["alarms"]) / int(r["windows"])
+            f = Z[k + "/failures"]
+            found.setdefault(r["type"], []).append((called(f, limit(Z[k + "/healthy"], Z[k + "/healthy_number"], rate)) if rate else 0.0, float(r["found"]), len(f), 100 * rate))
+    share = lambda i: mean(100 * sum(x[i] for x in v) / sum(x[2] for x in v) for v in found.values())      # noqa: E731
+    got.update({"equal_rate.types": len(found), "equal_rate.borrowed": share(0), "equal_rate.plain": share(1), "equal_rate.middle": float(np.median([mean(x[3] for x in v) for v in found.values()])), "equal_rate.equal": mean(float(r["equal_weights"]) for r in rows("results", "equal_rate.csv"))})
     d = [r for r in rows("results", "days_of_warning.csv") if r["type"] in main]
     got.update({f"days_of_warning.{k}": mean(float(r[k]) for r in d) for k in ("called_two_days_before_or_more", "called_seven_days_before_or_more")})
     got["days_of_warning.median_of_the_medians"] = float(np.median([float(r["median_days_before_the_flag"]) for r in d]))

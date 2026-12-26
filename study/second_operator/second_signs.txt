@@ -1,0 +1,13 @@
+same      failures of test 1                                   391          391         
+same      without a scan                                       48           48          
+same      share with a sign, scanned                           0.478134     0.478134    
+same      failures of the first operator before March 2017     4600         4600        
+same      share with a sign there                              0.736522     0.736522    
+same      found only with own failures                         22           22          
+same      found only by the borrowed model                     9            9           
+same      of the first, nothing but transfer errors            12           12          
+same      of the second, nothing but transfer errors           2            2           
+same      HUS726040ALE610, healthy windows, quarter 1          2088         2088        
+same      HUS726040ALE610, share with transfer errors, quarter 1 0.00574713   0.0057      
+same      HUS726040ALE610, healthy windows, quarter 2          3509         3509        
+same      HUS726040ALE610, share with transfer errors, quarter 2 0.0852095    0.0852      

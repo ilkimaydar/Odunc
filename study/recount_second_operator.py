@@ -140,6 +140,12 @@ def second():
     for m, h in enumerate(order):
         worst = max(worst, min(1.0, min(p[h]) * (len(order) - m)))
         got.update({f"{h}.p_holm": worst, f"{h}.verdict": ("held", "refuted")[p[h].index(min(p[h]))] if worst <= .05 else "open"})
+    # ---- signs: a window without any counter above zero has the lowest score, one without a scan has none
+    y = [r for r in Y]
+    f = np.concatenate([S.Z[f"{r[0]}/half{r[2]}/0/failures"] for r in y])
+    seen = f[np.isfinite(f)]
+    more, less = (sum(int((r[3][a] - r[3][b] > .5).sum()) for r in y) for a, b in ((BOTH, BORROWED), (BORROWED, BOTH)))
+    got.update({"signs.failures": len(f), "signs.without_a_scan": len(f) - len(seen), "signs.share_with_a_sign": 100 * float((seen > seen.min()).mean()), "signs.found_only_with_own_failures": more, "signs.found_only_by_the_borrowed_score": less})
     for r in S.R["learned_from"]:
         got[f"h1b.own_failures_learned_from.{('first', 'second')[r['tested']]}_half_year_judged"] = r["own_failures"]
 

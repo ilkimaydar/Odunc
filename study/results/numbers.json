@@ -3296,6 +3296,31 @@
 "file": "results/two_years.csv"
 },
 {
+"key": "equal_rate.types",
+"value": 20,
+"file": "results/equal_rate.csv"
+},
+{
+"key": "equal_rate.plain",
+"value": 60.2268,
+"file": "results/equal_rate.csv"
+},
+{
+"key": "equal_rate.borrowed",
+"value": 60.5501,
+"file": "results/equal_rate.csv"
+},
+{
+"key": "equal_rate.equal",
+"value": 59.9664,
+"file": "results/equal_rate.csv"
+},
+{
+"key": "equal_rate.middle",
+"value": 2.2139,
+"file": "results/equal_rate.csv"
+},
+{
 "key": "second.record.rows",
 "value": 14525830,
 "file": "results/second_operator/count.json"
@@ -5723,5 +5748,30 @@
 "key": "second.found, limit of the first operator minus any error count.high",
 "value": 9.2603,
 "file": "results/second_operator/result2.json"
+},
+{
+"key": "second.signs.failures",
+"value": 391,
+"file": "results/second_operator/after_test.json"
+},
+{
+"key": "second.signs.without_a_scan",
+"value": 48,
+"file": "results/second_operator/after_test.json"
+},
+{
+"key": "second.signs.share_with_a_sign",
+"value": 47.8134,
+"file": "results/second_operator/after_test.json"
+},
+{
+"key": "second.signs.found_only_with_own_failures",
+"value": 22,
+"file": "results/second_operator/after_test.json"
+},
+{
+"key": "second.signs.found_only_by_the_borrowed_score",
+"value": 9,
+"file": "results/second_operator/after_test.json"
 }
 ]
