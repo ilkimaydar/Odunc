@@ -276,6 +276,13 @@ def count():
             found.setdefault(r["type"], []).append((called(f, limit(Z[k + "/healthy"], Z[k + "/healthy_number"], rate)) if rate else 0.0, float(r["found"]), len(f), 100 * rate))
     share = lambda i: mean(100 * sum(x[i] for x in v) / sum(x[2] for x in v) for v in found.values())      # noqa: E731
     got.update({"equal_rate.types": len(found), "equal_rate.borrowed": share(0), "equal_rate.plain": share(1), "equal_rate.middle": float(np.median([mean(x[3] for x in v) for v in found.values()])), "equal_rate.equal": mean(float(r["equal_weights"]) for r in rows("results", "equal_rate.csv"))})
+    # the limits at a target of 0.1 percent, from the shares of every type and quarter that added_later/strict_limit.py has written (added_later/strict_recount.py counts these shares again from the packed windows)
+    strict = {}
+    for r in rows("results", "strict_rows.csv"):
+        if r["strict_type"] == "1":
+            strict.setdefault(r["type"], []).append((float(r["borrowed"]), float(r["local"])))
+    off = [math.exp(mean(mean(abs(math.log(max(x[i], AIM / 200) / (AIM / 10))) for x in v) for v in strict.values())) for i in (0, 1)]
+    got.update({"strict.types": len(strict), "strict.borrowed": off[0], "strict.own": off[1]})
     d = [r for r in rows("results", "days_of_warning.csv") if r["type"] in main]
     got.update({f"days_of_warning.{k}": mean(float(r[k]) for r in d) for k in ("called_two_days_before_or_more", "called_seven_days_before_or_more")})
     got["days_of_warning.median_of_the_medians"] = float(np.median([float(r["median_days_before_the_flag"]) for r in d]))

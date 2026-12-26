@@ -3321,6 +3321,21 @@
 "file": "results/equal_rate.csv"
 },
 {
+"key": "strict.types",
+"value": 18,
+"file": "results/strict_rows.csv"
+},
+{
+"key": "strict.borrowed",
+"value": 5.4906,
+"file": "results/strict_rows.csv"
+},
+{
+"key": "strict.own",
+"value": 1.9088,
+"file": "results/strict_rows.csv"
+},
+{
 "key": "second.record.rows",
 "value": 14525830,
 "file": "results/second_operator/count.json"

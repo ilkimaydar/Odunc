@@ -1,0 +1,43 @@
+{
+ "0.1 percent, 18 types": {
+  "types": 18,
+  "borrowed": 5.490571255249835,
+  "local": 1.9088340912155697,
+  "ratio": 2.876400458540308,
+  "low_high": [
+   1.753,
+   4.594
+  ],
+  "nearer": 14
+ },
+ "0.1 percent, 20 types": {
+  "types": 20,
+  "borrowed": 5.778179598496979,
+  "local": 2.0043530284778157,
+  "ratio": 2.8828153106766594,
+  "low_high": [
+   1.9,
+   4.494
+  ],
+  "nearer": 16
+ },
+ "1 percent without the lot, 20 types": {
+  "types": 20,
+  "borrowed": 4.099526989181747,
+  "local": 1.3918900323722851,
+  "ratio": 2.94529516975897,
+  "low_high": [
+   2.151,
+   4.181
+  ],
+  "nearer": 18
+ },
+ "part that goes with age, from day 180": {
+  "types": 27,
+  "percent": 58.24588697318345
+ },
+ "part that goes with age, from day 365": {
+  "types": 25,
+  "percent": 43.639456383877146
+ }
+}

@@ -119,6 +119,8 @@ The gain of 0.3 points has a 95 percent interval from -0.4 to +1.0, and no singl
 | only 100 of its own healthy disks | 1.95 | |
 | 1,000 of its own healthy disks | 1.4 | |
 
+**Part of the miss is age.** In the second year of a new type a limit from all other types was off by a factor of 4.3, one from disks of other types that were just as new by 2.7, and one from its own disks by 1.5. So age explains a part, and a borrowed limit still misses by more than two. If only one healthy disk in a thousand may be called in place of ten, the factors are 5.5 with other types and 1.9 with its own disks (18 types, counted after the tests).
+
 A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter, 4.8 after three years. All tables: [`results_odunc/tables/tables.md`](results_odunc/tables/tables.md).
 
 **And the plainest rule?** Any error count is an alarm, without score and limit: this finds the most failures. What it cannot do is keep a promise: in one type it calls 2 of 1,000 healthy disks, in another every second one. Over the same 20 types, counted after the tests:
@@ -166,7 +168,7 @@ An own limit found no more there than the plainest rule. What it gave was fewer 
 
 ## Notebooks for Google Colab
 
-[`Odunc_Quickstart.ipynb`](Odunc_Quickstart.ipynb) lets two invented disk types exchange their limits and shows what happens, in under a minute. [`Odunc_Benchmarks.ipynb`](Odunc_Benchmarks.ipynb) counts all 1149 stored numbers of our experiments at both operators again, one line each, PASS or FAIL; with `MODE = "FULL"` it fetches the 46 archives from Backblaze and repeats the main run (about half an hour on eight processors). No sign-in to any service is needed.
+[`Odunc_Quickstart.ipynb`](Odunc_Quickstart.ipynb) lets two invented disk types exchange their limits and shows what happens, in under a minute. [`Odunc_Benchmarks.ipynb`](Odunc_Benchmarks.ipynb) counts all 1152 stored numbers of our experiments at both operators again, one line each, PASS or FAIL; with `MODE = "FULL"` it fetches the 46 archives from Backblaze and repeats the main run (about half an hour on eight processors). No sign-in to any service is needed.
 
 ## Repeating the experiments
 
