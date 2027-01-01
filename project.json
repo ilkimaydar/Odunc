@@ -50,6 +50,7 @@
   "arxiv": "",
   "doi_preprint": "",
   "doi_software": "",
-  "space": "https://huggingface.co/spaces/ilkimaydar/Odunc-demo"
+  "space": "https://huggingface.co/spaces/ilkimaydar/Odunc-demo",
+  "website": "https://ilkimaydar.github.io/Odunc/"
  }
 }
