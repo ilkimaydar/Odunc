@@ -124,7 +124,7 @@ The gain of 0.3 points has a 95 percent interval from -0.4 to +1.0, and no singl
 
 A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter, 4.8 after three years. All tables: [`results_odunc/tables/tables.md`](results_odunc/tables/tables.md).
 
-**And the plainest rule?** Any error count is an alarm, without score and limit: this finds the most failures. What it cannot do is keep a promise: in one type it calls 2 of 1,000 healthy disks, in another every second one. Over the same 20 types, counted after the tests:
+**And the plainest rule?** Any error count is an alarm, without score and limit: this finds the most failures. What it cannot do is keep a promise: in one type it calls 2 of 1,000 healthy disks, in another every second one. Nearly all of the failures that it finds beyond an own limit come from four types, and on those it calls between 8 and 54 of every 100 healthy disks. We counted this after the tests. Over the same 20 types, counted after the tests:
 
 | rule | failures found, of 100 | false alarms per 100: middle type | lowest and highest type |
 |---|---|---|---|
