@@ -13,9 +13,9 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Odunc-demo)
 <!-- end -->
 
-**Odunc** (from Turkish *ödünç*, borrowed) is for people who run many hard disks. A failure alarm has two parts: a score that says which disk looks worst, and a limit above which somebody is called. Learning a score takes failures, and a new disk type has none: in the public record of Backblaze the fiftieth came about a year after the 500th disk. We tried on 24 disk types which part can be taken from others. The score can. The limit cannot, because healthy disks of one type often count errors that healthy disks of another type hardly ever show. At a second operator the limit again had to come from the type itself; whether a borrowed score is enough there stayed open.
+**Odunc** (from Turkish *ödünç*, borrowed) is for people who run many hard disks. A failure alarm has two parts: a score that says which disk looks worst, and a limit above which somebody is called. Learning a score takes failures, and a new disk type has none: in the public record of Backblaze, in the median type, the fiftieth came about a year after the 500th disk. We tried on 24 disk types which part can be taken from others. At Backblaze, the score can. The limit cannot, because healthy disks of one type often count errors that healthy disks of another type hardly ever show. At a second operator the limit again had to come from the type itself; whether a borrowed score is enough there stayed open.
 
-<p align="center"><img src="results_odunc/figures/origins.png" width="760" alt="Left: failures found of 100 in 24 disk types, with and without failures of their own; all dots lie on the diagonal. Right: false alarms per 100 healthy disks in two weeks. With a limit taken from other types they spread from 0.04 to 11.5, with a limit set on the type's own healthy disks they stay between 0.9 and 1.7. Asked for was 1."></p>
+<p align="center"><img src="results_odunc/figures/origins.png" width="760" alt="Left: failures found of 100 in 24 disk types, with and without failures of their own; all dots lie close to the diagonal. Right: false alarms per 100 healthy disks in two weeks. With a limit taken from other types they spread from 0.04 to 11.5, with a limit set on the type's own healthy disks they stay between 0.9 and 1.7. Asked for was 1."></p>
 
 1. **A score that you can use on the first day.** Every disk counts its own errors (SMART attributes 5, 187, 188, 197, 198, 199). Twelve points, learned from 31,468 failures of 38 disk types, turn these counts and their rise within a week into one number. No failure of your own is needed.
 2. **A limit for each of your disk types.** You choose how many false alarms you accept, for example one in a hundred healthy disks within two weeks. Odunc reads the limit off your own healthy disks of the past three months. Until a type has 100 of them it uses the plainest rule: any error count is an alarm.
@@ -65,7 +65,7 @@ B01448: score 125.5, limit 23.3; 7 uncorrectable errors (+7 in a week), 9 pendin
 2026-07-02 41 of 57 failures called in time, 45 false alarms in 2883 healthy windows
 ```
 
-Of these invented disks 12 in 100 carry old error counts that mean nothing. In the first three months there is no limit yet, every error count is an alarm, and healthy disks are called 360 times. From then on it is about 45 times in three months, and as many failures are called.
+Of these invented disks 12 in 100 carry old error counts that mean nothing. In the first three months there is no limit yet, every error count is an alarm, and healthy disks are called 360 times. From then on it is about 45 times in three months, though a smaller share of the failures is called (63 and 72 of 100, against 81).
 
 ### With your own disks
 
@@ -120,7 +120,7 @@ The gain of 0.3 points has a 95 percent interval from -0.4 to +1.0, and no singl
 | only 100 of its own healthy disks | 1.95 | |
 | 1,000 of its own healthy disks | 1.4 | |
 
-**Part of the miss is age.** In the second year of a new type a limit from all other types was off by a factor of 4.3, one from disks of other types that were just as new by 2.7, and one from its own disks by 1.5. So age explains a part, and a borrowed limit still misses by more than two. If only one healthy disk in a thousand may be called in place of ten, the factors are 5.5 with other types and 1.9 with its own disks (18 types, counted after the tests).
+**Part of the miss is age.** In the second year of a new type a limit from all other types was off by a factor of 4.3, one from other types in their first year by 2.7, and one from its own disks by 1.5. So age explains a part, and a borrowed limit still misses by more than two. If only one healthy disk in a thousand may be called in place of ten, the factors are 5.5 with other types and 1.9 with its own disks (18 types, counted after the tests).
 
 A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter, 4.8 after three years. All tables: [`results_odunc/tables/tables.md`](results_odunc/tables/tables.md).
 
@@ -133,7 +133,7 @@ A limit that is set once grows old: 1.3 false alarms per 100 in the next quarter
 | own limit, equal weights in place of the score | 52.4 | 1.3 | 0.9 and 1.9 |
 | limit of all other disk types | 51.2 | 0.3 | 0.04 and 11.5 |
 
-Odunc begins with the plainest rule and changes to an own limit as soon as 100 healthy disks are known. Replayed over the first two years of 30 types this found 59 of 100 of their 4,860 failures, and in no type more than 2.4 false alarms per 100 came. The plainest rule alone found 60, with up to 20.
+Odunc begins with the plainest rule and changes to an own limit as soon as 100 healthy disks are known. Replayed over the first two years of 30 types, counted after the tests, this found 59 of 100 of their 4,860 failures, and in no type more than 2.4 false alarms per 100 came. The plainest rule alone found 60, with up to 20.
 
 Do not expect a score to find more. If it may call as many healthy disks as the plainest rule does, type by type, the borrowed score finds 60.6 of 100 failures, the rule 60.2 and equal weights 60.0. What you get from a score with a limit is a number of false alarms that you choose, and that you can plan for.
 
@@ -145,7 +145,7 @@ We asked both questions once more on the public record of ZTE, whose disks serve
 * **Which way it errs.** Inside a fleet a limit from other types mostly called too few disks, less than half of what was asked for in 13 of 20 types of the first operator and in 6 of 16 of the second. A limit carried from one operator to the other mostly called too many, more than twice as many in 9 of 16. Nobody can tell beforehand.
 * **The score: open.** The borrowed one found 25.3 of 100 failures, half as many as at home. One that had also learned from this operator's failures found 28.9. The gain of 3.7 points has an interval from -0.3 to +8.5, so it may be nothing or worth the trouble.
 
-What the rules gave, with the points of this package (they come from the first operator's whole record; none of its 38 types occurs here either):
+What the rules gave, with the points of this package (they come from the first operator's whole record; none of its 38 types occurs here either; counted after the tests):
 
 | rule | failures found, of 100 | false alarms per 100: middle type | lowest and highest type | off by |
 |---|---|---|---|---|
@@ -158,10 +158,10 @@ An own limit found no more there than the plainest rule. What it gave was fewer 
 
 ## Where it does not help
 
-* **Half of the failures come without a sign.** In five of the 20 types fewer than a third could be found, with or without failures of their own.
+* **Many failures are missed.** About half of the failures are missed at one false alarm per 100 healthy disks. In five of the 20 types fewer than a third could be found, with or without failures of their own.
 * **An alarm is a reason to look, not to replace.** Few disks fail, so many false alarms come with each right one: on the scale of the first table 45 in the median type. If you accept one false alarm in 1,000 healthy disks, it is 6.5, and 37 of 100 failures are still found.
 * **You may not need a learned score.** Equal weights with an own limit found 52.4 of 100 failures where the borrowed points found 54.5. On the scale of the first table they lost 35 points in one type, tested in 2014, when four of the six counters had just come into the record, and 0.3 points on average in the others.
-* **The first three months.** Before a type has healthy disks to set a limit on, any error count finds as many failures as the score does. In six of the 20 types this plain rule also calls fewer healthy disks than an own limit does, and there it stays the best; `print(alarm)` tells how many it would call.
+* **The first three months.** Before a type has healthy disks to set a limit on, any error count finds as many failures as the score does. In six of the 20 types this plain rule also calls fewer healthy disks than an own limit does, and in five of the six it also finds as many failures, to within three points; `print(alarm)` tells how many it would call.
 * **A maker that we have not seen.** Without lenders of the same maker the question stays open: own failures then added 1.2 points, with an interval from -1.2 to +3.4. The record holds HGST, Seagate, Toshiba and WDC, disks of 2 TB and more.
 * **All types as one fleet.** An own limit makes the false alarms of each type predictable. If you only care for the sum over many types, one limit for all is as good or slightly better: 49.5 of 100 failures at 0.43 false alarms per 100, against 47.1 at 0.44 with own limits of the same total.
 * **At the second operator most failures came without a sign:** of those with a scan in their last two weeks 48 of 100 showed one of the six counters above zero, and any error count found 36 of 100. For each right alarm of an own limit there were 115 false ones.
