@@ -8,6 +8,7 @@
 | `CHECKSUMS.txt` | SHA-256 of the plan, of the settings and of every program that ran | the main run |
 | `CHANGES.md` | what was changed after the plan was fixed, and what was added later | |
 | `PLAN_SECOND_OPERATOR.md`, `CHECKSUMS_SECOND_OPERATOR.txt` | the same two questions at a second operator, with bars, forecast and programs | the first score, limit or call on his disks |
+| `PLAN_SENSITIVITY.md` | how to read the analyses of the sensitivity of test 2, which were chosen after the tests; a cleaned copy, with what was changed afterwards | the first of these analyses |
 
 In these copies a few words are replaced: names of the working steps, and remarks that belong to a manuscript. The checksums belong to the files before that. `../PROVENANCE.txt` lists every changed file with both checksums. The working steps, the readers and the reviews that a plan names were sessions of an AI system inside the project, not those of a journal or a conference.
 

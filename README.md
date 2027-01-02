@@ -13,7 +13,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Odunc-demo)
 <!-- end -->
 
-**Odunc** (from Turkish *ödünç*, borrowed) is for people who run many hard disks. A failure alarm has two parts: a score that says which disk looks worst, and a limit above which somebody is called. Learning a score takes failures, and a new disk type has none: in the public record of Backblaze, in the median type, the fiftieth came about a year after the 500th disk. We tried on 24 disk types which part can be taken from others. At Backblaze, the score can. The limit cannot, because healthy disks of one type often count errors that healthy disks of another type hardly ever show. At a second operator the limit again had to come from the type itself; whether a borrowed score is enough there stayed open.
+**Odunc** (from Turkish *ödünç*, borrowed) is for people who run many hard disks. A failure alarm has two parts: a score that says which disk looks worst, and a limit above which somebody is called. Learning a score takes failures, and a new disk type has none: in the public record of Backblaze, in the median type, the fiftieth came about a year after the 500th disk. We tried on 24 disk types which part can be taken from others. At Backblaze, the score can. Limits from other types that we tried missed the asked rate by a typical factor of 2.8 to 4.1, because healthy disks of one type often count errors that healthy disks of another type hardly ever show. At a second operator a limit from the type itself again came much closer to the asked rate than a limit from the first operator; whether a borrowed score is enough there stayed open.
 
 <p align="center"><img src="results_odunc/figures/origins.png" width="760" alt="Left: failures found of 100 in 24 disk types, with and without failures of their own; all dots lie close to the diagonal. Right: false alarms per 100 healthy disks in two weeks. With a limit taken from other types they spread from 0.04 to 11.5, with a limit set on the type's own healthy disks they stay between 0.9 and 1.7. Asked for was 1."></p>
 
@@ -142,7 +142,7 @@ Do not expect a score to find more. If it may call as many healthy disks as the 
 We asked both questions once more on the public record of ZTE, whose disks serve its video business: 71,624 of them with a SATA connection, March 2017 to February 2018. The borrowed score had learned from the first operator's failures up to February 2017, and none of its types occurs here. Plan, bars and programs were fixed before a score was computed there. A failure is a disk on the operator's list of disks that went offline.
 
 * **The limit: the same answer.** The first operator's limit was off by a factor of 2.3, the type's own by 1.4. The ratio of both, 1.6, has a 95 percent interval from 1.2 to 2.0 (16 types).
-* **Which way it errs.** Inside a fleet a limit from other types mostly called too few disks, less than half of what was asked for in 13 of 20 types of the first operator and in 6 of 16 of the second. A limit carried from one operator to the other mostly called too many, more than twice as many in 9 of 16. Nobody can tell beforehand.
+* **Which way it errs.** Inside a fleet a limit from other types mostly called too few disks, less than half of what was asked for in 13 of 20 types of the first operator and in 6 of 16 of the second. A limit carried from one operator to the other mostly called too many, more than twice as many in 9 of 16. Counted after the tests: over the types, the false alarms of a borrowed limit rise with the share of healthy disks that show an error, with a rank correlation of 0.68 over 20 types of the first operator and 0.74 over 16 of the second. Both intervals are wide, and age was not held equal.
 * **The score: open.** The borrowed one found 25.3 of 100 failures, half as many as at home. One that had also learned from this operator's failures found 28.9. The gain of 3.7 points has an interval from -0.3 to +8.5, so it may be nothing or worth the trouble.
 
 What the rules gave, with the points of this package (they come from the first operator's whole record; none of its 38 types occurs here either; counted after the tests):
@@ -164,8 +164,31 @@ An own limit found no more there than the plainest rule. What it gave was fewer 
 * **The first three months.** Before a type has healthy disks to set a limit on, any error count finds as many failures as the score does. In six of the 20 types this plain rule also calls fewer healthy disks than an own limit does, and in five of the six it also finds as many failures, to within three points; `print(alarm)` tells how many it would call.
 * **A maker that we have not seen.** Without lenders of the same maker the question stays open: own failures then added 1.2 points, with an interval from -1.2 to +3.4. The record holds HGST, Seagate, Toshiba and WDC, disks of 2 TB and more.
 * **All types as one fleet.** An own limit makes the false alarms of each type predictable. If you only care for the sum over many types, one limit for all is as good or slightly better: 49.5 of 100 failures at 0.43 false alarms per 100, against 47.1 at 0.44 with own limits of the same total.
+* **What speaks for a borrowed limit** (counted after the tests). The limit of the first operator is mostly too strict, so it went above the asked rate in fewer quarters than an own limit, 18 against 74 in 100 (means over the types); as one limit for a whole fleet it found no fewer failures at equal false alarms, as said above. Nearness speaks the other way: within a factor of two of the asked rate lay 96 in 100 quarters of the own limit and 18 of the borrowed one. One borrowed limit matched closely in disk age was not tried.
+* **More failures found?** Over all types neither limit clearly finds more: own minus borrowed is +3.3 points (-2.4 to +8.1) at the first operator and -4.1 (-10.1 to +11.2) at the second. In the 13 types of the first where the borrowed limit called less than half of what was asked, the own limit found 8.3 points more (4.8 to 12.2). Counted after the tests.
+* **Earlier years and mixed limits** (counted after the tests). For quarters that start before 2020, with six types, the own limit was still nearer: the ratio of the two miss factors is 2.1, with an interval from 0.9 to 3.8 that reaches below one. Adding healthy disks of other types to a type's own did not bring the limit clearly nearer, at any number of own disks or weight that was tried.
 * **At the second operator most failures came without a sign:** of those with a scan in their last two weeks 48 of 100 showed one of the six counters above zero, and any error count found 36 of 100. For each right alarm of an own limit there were 115 false ones.
 * **Two operators, no more.** A failure is what they say it is. The first takes a disk out when it stops, or when its counters look bad. The second lists disks most often because they read or wrote slowly, but also for bad counters. Nothing was tried on solid-state disks and on disks with a SAS connection, which count other things.
+
+## Analyses added after the tests
+
+They were made when the results of both tests were known. They are exploratory and change no test, bar or verdict. All run inside `study/`.
+
+| program in `study/added_later/` | what it computes | needs | result in `study/results/` |
+|---|---|---|---|
+| `sensitivity.py` | the second test again at targets from 0.1 to 10 percent; other measures of how far a limit misses; own disks mixed with other types' disks; an exact conformal rank in place of ours; how the direction of a borrowed limit goes with the errors of healthy disks; split by quarter and year. Its plan: [`PLAN_SENSITIVITY.md`](study/plans/PLAN_SENSITIVITY.md) | numpy; the stored scores and rows | `sensitivity/` |
+| `sensitivity_recount.py` | the same 269 numbers again with own code | numpy, scipy | compares, writes nothing |
+| `limit_pairs.py` | failures found by one rule minus by another, with intervals | numpy; the stored rows | `limit_pairs.csv` |
+| `count_falls.py` | in how many healthy windows with a counter above zero that counter falls | the packed windows of the main run, which are not here | `falls.csv` |
+
+```bash
+cd study
+python added_later/sensitivity.py . out/sensitivity
+python added_later/sensitivity_recount.py . results/sensitivity/analyses.json
+python added_later/limit_pairs.py out/limit_pairs.csv
+```
+
+The first three take seconds and are part of `verify_odunc_harness.py`. `count_falls.py` cannot be run from the files of this repository: it needs the daily rows, that is the 46 archives (37 GB) and then `python -m newtype.windows fort && python -m newtype.pack fort pack && python added_later/count_falls.py pack`. What it found on the record: counters 5, 187, 188 and 199 fell in fewer than 0.2 of 100 such windows (at most 0.43 if every possible fall to zero is counted), 197 in 10.5 and 198 in 5.8.
 
 ## Notebooks for Google Colab
 

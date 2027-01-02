@@ -1,0 +1,10 @@
+operator,pair,types,points,low,high
+first,"own limit minus borrowed limit, all types",20,3.294113,-2.419032,8.120951
+first,"own limit minus borrowed limit, types where the borrowed limit is under half the target",13,8.272996,4.793131,12.220669
+first,"any error count minus own limit without ties, all types",20,5.824283,0.738516,13.558943
+first,"any error count minus own limit without ties, types where it calls more healthy disks",14,9.287791,2.799218,19.021772
+first,"borrowed points minus equal weights, both with own limits, all types",20,2.158545,0.150301,6.435103
+first,"borrowed points minus equal weights, both with own limits, without ST4000DM000",19,0.370869,0.08134,0.742793
+second,own limit minus borrowed limit of the first operator,16,-4.10093,-10.09,11.171081
+second,own limit minus any error count,16,-2.456193,-9.785779,15.595585
+second,borrowed limit of the first operator minus any error count,16,1.644737,-1.30449,9.260336

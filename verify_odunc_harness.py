@@ -32,6 +32,17 @@ def last(r):
     return (r.stdout.strip().split("\n") or [""])[-1] + (r.stdout[-900:] + r.stderr[-700:] if r.returncode else "")
 
 
+def near(a, b):
+    """the same numbers, apart from the last digits of a floating point sum"""
+    if isinstance(a, dict):
+        return isinstance(b, dict) and sorted(a) == sorted(b) and all(near(a[k], b[k]) for k in a)
+    if isinstance(a, list):
+        return isinstance(b, list) and len(a) == len(b) and all(map(near, a, b))
+    if isinstance(a, float):
+        return abs(a - b) <= 1e-8 * max(1.0, abs(a))
+    return a == b
+
+
 def main():
     r = run("-m", "odunc.selftest")
     check("self test", r.returncode == 0, last(r))
@@ -53,6 +64,17 @@ def main():
         here = sorted(f for f in os.listdir(d) if f.endswith(".csv"))
         off = [f for f in here if not filecmp.cmp(os.path.join(d, f), os.path.join(ROOT, "results_odunc", "tables", f), shallow=False)]
         check("tables made again from the stored rows equal the stored ones", r.returncode == 0 and here == sorted(t["source"] for t in json.loads(text("results_odunc", "tables", "tables.json"))) and not off, f"{len(here)} tables {off or ''}{r.stderr[-500:]}")
+        study = os.path.join(ROOT, "study")
+        r = run("added_later/sensitivity.py", ".", os.path.join(d, "sensitivity"), cwd=study)
+        again = r.returncode == 0 and near(json.loads(text("study", "results", "sensitivity", "analyses.json")), json.load(open(os.path.join(d, "sensitivity", "analyses.json"))))
+        check("sensitivity of test 2 again from the stored scores", again, r.stderr[-500:])
+        if importlib.util.find_spec("scipy"):
+            r = run("added_later/sensitivity_recount.py", ".", "results/sensitivity/analyses.json", cwd=study)
+            check("the same once more by a second program", r.returncode == 0, last(r)[:900])
+        else:
+            print("left out: the second count of the sensitivity analyses (pip install scipy)")
+        r = run("added_later/limit_pairs.py", os.path.join(d, "limit_pairs.csv"), cwd=study)
+        check("failures found by one rule minus another, with intervals, again from the stored rows", r.returncode == 0 and text("study", "results", "limit_pairs.csv") == open(os.path.join(d, "limit_pairs.csv"), encoding="utf-8").read(), r.stderr[-500:])
         r = run("export_odunc_tables.py", "--out", d)
         check("printed tables equal the stored ones", r.returncode == 0 and text("results_odunc", "tables", "tables.md") == open(os.path.join(d, "tables.md"), encoding="utf-8").read(), last(r))
         r = run("plot_odunc_figures.py", "--out", d)
